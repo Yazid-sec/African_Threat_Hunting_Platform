@@ -1,0 +1,6 @@
+# Journal de collecte
+
+| Date et heure | Membre | Objectif | Sources consultées | Résultat | Validation encadrant |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 08/11/2026, 20:49 à 21:27 | Yazid KABRE | Recherche 1 : test large « ransomware morocco » | Ahmia (page de résultats) via Whonix, Tor Browser en niveau Safest | 469 résultats, majorité de spam et de boutiques de cartes bancaires. Hors profil Industrie, non retenu. Aucun lien ouvert, aucun compte, aucun téléchargement | En attente |
+| 08/11/2026, 20:49 à 21:27 | Yazid KABRE | Recherche 2 : ciblée Industrie, « africa industry leak » | Ahmia (page de résultats) via Whonix, puis recoupement en sources ouvertes | 1 résultat retenu : « Sarcoma Group » (INT-2026-001), coté D2, score 12/27 (surveillance). Aucun lien ouvert, aucun compte, aucun téléchargement | En attente |
