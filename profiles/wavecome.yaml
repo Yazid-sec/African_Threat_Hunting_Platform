@@ -1,0 +1,27 @@
+entreprise: Wavecome
+fictive: true
+secteur: télécommunications
+sous_secteur: fournisseur de réseau mobile
+pays: [MA, BF, CD]
+taille_employes: 2000
+domaines: [wavecome.lab]
+marques: [Wavecome]
+applications:
+  - site web
+  - application mobile
+  - portail d'administration réseau
+technologies:
+  - services mobiles
+  - messagerie
+  - Linux Ubuntu
+utilisateurs:
+  nombre: 100
+  profils_sensibles: [direction, administrateurs réseau]
+  horaires: "08:00-17:00"
+fournisseurs: [ElecManager]
+donnees_sensibles_simulees: [données clients, localisation, identifiants de comptes de test]
+scenarios_prioritaires:
+  - accès suspect aux données clients
+  - hameçonnage ciblant les employés
+  - tentative de SIM swap simulée
+  - accès non autorisé au portail d'administration
