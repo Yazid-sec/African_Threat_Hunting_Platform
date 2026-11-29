@@ -1,0 +1,19 @@
+{
+  "id": "INT-SIM-001",
+  "statut": "SIMULÉ",
+  "famille_source": "dark_web",
+  "source_nom": "Forum fictif (simulation)",
+  "source_url": null,
+  "capture": null,
+  "date_collecte": "2026-11-29T15:00:00",
+  "collecte_par": "Yazid KABRE",
+  "resume": "[SIMULÉ] Vente d'un accès VPN à une entreprise industrielle (industrial.lab).",
+  "iocs": [
+    {"type": "domain", "valeur": "industrial.lab"}
+  ],
+  "cotation_amiraute": "C3",
+  "tlp": "TLP:AMBER",
+  "client_concerne": "industrial",
+  "score": null,
+  "hypothese_liee": null
+}
