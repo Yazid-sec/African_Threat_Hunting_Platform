@@ -1,0 +1,10 @@
+<group name="vpn_simulation,">
+  <rule id="110101" level="7">
+    <decoded_as>json</decoded_as>
+    <field name="simulation" type="pcre2">^true$</field>
+    <field name="event_type" type="pcre2">^vpn_login$</field>
+    <field name="result" type="pcre2">^success$</field>
+    <field name="heure_locale" type="pcre2">^(0[0-7]|1[7-9]|2[0-3]):[0-5][0-9]$</field>
+    <description>[SIMULE] Connexion VPN réussie hors horaires habituels</description>
+  </rule>
+</group>
