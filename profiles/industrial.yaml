@@ -17,7 +17,7 @@ technologies:
   - Ubuntu
   - OpenPLC  # simulateur éventuel, à confirmer
 utilisateurs:
-  nombre: 50
+  nombre: 25
   profils_sensibles: [direction, maintenance]
   horaires: "08:00-17:00"
 fournisseurs: [ScadaManager, PreMat]
