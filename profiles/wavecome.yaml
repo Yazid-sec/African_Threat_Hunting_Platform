@@ -15,7 +15,7 @@ technologies:
   - messagerie
   - Linux Ubuntu
 utilisateurs:
-  nombre: 100
+  nombre: 25
   profils_sensibles: [direction, administrateurs réseau]
   horaires: "08:00-17:00"
 fournisseurs: [ElecManager]
