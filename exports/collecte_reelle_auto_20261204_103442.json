@@ -141,5 +141,43 @@
     "tlp": "TLP:CLEAR",
     "score": null,
     "hypothese_liee": null
+  },
+  {
+    "id": "INT-TG-20261204-001",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "telegram",
+    "source_nom": "The Hacker News (Telegram public)",
+    "source_url": "https://t.me/s/thehackernews?q=africa+telecom",
+    "capture": "captures/tg-001.png",
+    "date_collecte": "2026-12-04T13:25:18",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication du 20/11/2024 sur le canal public The Hacker News : le groupe Liminal Panda cible les opérateurs télécoms en Afrique et en Asie du Sud avec les outils SIGTRANslator et PingPong pour intercepter les données mobiles.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null
+  },
+  {
+    "id": "INT-DW-20261108-001",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "dark_web",
+    "source_nom": "Ahmia (Tor)",
+    "source_url": "http://juhanurmihxlp77nkq76byazcldy2hlmovfu2epvl5ankdibsot4csyd.onion",
+    "capture": "captures/ahmia-001.png",
+    "date_collecte": "2026-11-08T21:15:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Recherche passive Ahmia (africa industry leak) : mention du groupe de rançongiciel Sarcoma Group recoupée en sources ouvertes, aucun lien .onion ouvert.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "D2",
+    "tlp": "TLP:AMBER",
+    "score": null,
+    "hypothese_liee": null
   }
 ]
