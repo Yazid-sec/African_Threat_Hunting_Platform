@@ -1,0 +1,108 @@
+{
+    "results": [
+        {
+            "publication_id": "PUB-001",
+            "entreprise": "Wavecome",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-02T09:46:48.371799+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI décrit un vendeur qui propose des identifiants VPN compromis pour accéder à une entreprise industrielle. Wavecomme, en tant que fournisseur de réseau mobile, utilise des technologies comme Linux Ubuntu et des services mobiles, ce qui rend la publication peu pertinente pour son environnement spécifique. Les technologies mentionnées (VPN) ne correspondent pas directement aux technologies de l'entreprise (services mobiles, messagerie, Linux Ubuntu), et le secteur industriel de la publication ne correspond pas au secteur télécom de Wavecomme.",
+                "faits_observes": [
+                    "La publication CTI décrit un vendeur proposant des identifiants VPN compromis pour accéder à une entreprise industrielle.",
+                    "Wavecomme est une entreprise de télécommunications fournissant des réseaux mobiles dans les pays MA, BF et CD.",
+                    "Wavecomme utilise des technologies comme Linux Ubuntu, services mobiles et messagerie, sans mention de VPN dans les technologies spécifiques.",
+                    "Le secteur de Wavecomme est le télécom, pas l'industrie, ce qui éloigne la publication CTI de son contexte."
+                ],
+                "hypothese": "Un vendeur pourrait proposer des identifiants VPN compromis pour accéant à des systèmes de Wavecomme, même si l'entreprise n'utilise pas de VPN traditionnels, en exploitant des services mobiles ou des infrastructures réseau pour créer un accès distant.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1078",
+                        "nom": "Valid Accounts",
+                        "justification": "L'offre de vente d'identifiants compromis suggère que des comptes valides pourraient être utilisés pour accéder à des systèmes, même si l'entreprise n'utilise pas de VPN traditionnels."
+                    },
+                    {
+                        "id": "T1133",
+                        "nom": "External Remote Services",
+                        "justification": "L'offre de vente d'identifiants pour accès distant pourrait impliquer l'utilisation d'external remote services pour accéder à des systèmes de Wavecomme."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérifier si des comptes utilisant des identifiants de test sont utilisés pour accéder à des systèmes de Wavecomme via des services externes.",
+                    "Analyser les accès à distance aux systèmes de gestion réseau (portail d'administration) avec des identifiants non autorisés."
+                ],
+                "sources_journaux": [
+                    "Journaux de sécurité des systèmes de gestion réseau (portail d'administration)",
+                    "Journaux de connexion des services mobiles"
+                ],
+                "indicateurs_recherche": [
+                    "Accès non autorisé à des portails d'administration réseau avec des identifiants de test",
+                    "Utilisation de comptes valides pour accéder à des services externes"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "La publication CTI ne mentionne pas de technologies spécifiques à Wavecomme (VPN), donc l'hypothèse est basée sur une interprétation.",
+                    "L'entreprise n'utilise pas de VPN traditionnels, donc l'hypothèse d'accès via des identifiants compromis est moins pertinente."
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "PUB-001",
+            "entreprise": "Industrial",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-04T10:20:51.187705+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI indique un vendeur qui propose des identifiants VPN compromis pour accéder à une entreprise industrielle. Cependant, l'entreprise 'Industrial' opère dans le secteur de la production de pièces automobiles avec des technologies spécifiques (VPN SSL, SCADA, ERP, Ubuntu) et des fournisseurs comme ScadaManager et PreMat. La publication ne fournit pas d'informations concrètes sur les identifiants réels ou des incidents confirmés, ce qui réduit sa pertinence pour cette entreprise.",
+                "faits_observes": [
+                    "La publication CTI décrit un vendeur qui propose des identifiants VPN compromis pour accéder à une entreprise industrielle.",
+                    "L'entreprise 'Industrial' est active dans le secteur de la production de pièces automobiles avec des technologies incluant VPN SSL, SC.ada, ERP et Ubuntu.",
+                    "Les fournisseurs clés de l'entreprise sont ScadaManager et PreMat, qui pourraient être des cibles de l'attaque ou des vecteurs d'exploitation.",
+                    "Les données sensibles simulées incluent la facturation, les réglages des pièces et des identifiants fictifs, ce qui suggère une configuration de sécurité simulee."
+                ],
+                "hypothese": "Un compte VPN SSL a été compromis ou revendu à un vendeur qui propose des identifiants à des parties externes, permettant un accès distant non autorisé à l'infrastructure SCADA de l'entreprise.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1078",
+                        "nom": "Valid Accounts",
+                        "justification": "La publication indique des identifiants VPN compromis, ce qui suggère que des comptes valides ont été obtenus par des méthodes non autorisées."
+                    },
+                    {
+                        "id": "T1133",
+                        "nom": "External Remote Services",
+                        "justification": "L'accès distant non autorisé à l'infrastructure SCADA pourrait impliquer l'utilisation d'external remote services pour accéder aux systèmes."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérifier les connexions réseau pour détecter des accès externes non autorisés à l'infrastructure SCADA via le portail VPN.",
+                    "Analyser les logs de l'ERP pour identifier des activités suspectes liées à la facturation ou aux réglages des pièces.",
+                    "Examiner les connexions SSL pour détecter des tentatives de connexion avec des identifiants non autorisés."
+                ],
+                "sources_journaux": [
+                    "Journaux de sécurité des systèmes SCADA",
+                    "Journaux de connexion du portail VPN",
+                    "Journaux de l'ERP pour les activités de facturation"
+                ],
+                "indicateurs_recherche": [
+                    "Connexions SSL avec des identifiants non autorisés",
+                    "Activités suspectes dans l'ERP liées à la facturation",
+                    "Accès distant non autorisé à l'infrastructure SCADA"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "La publication CTI ne fournit pas d'informations concrètes sur les identifiants réels ou des incidents confirmés, ce qui réduit la pertinence.",
+                    "L'absence d'indicateurs spécifiques dans les journaux de l'entreprise rend difficile la validation définitive.",
+                    "Les données sensibles simulées ne permettent pas de confirmer l'existence d'une menace réelle."
+                ],
+                "techniques_rejetees": []
+            }
+        }
+    ],
+    "module": "BF-16",
+    "description": "Génération locale d'hypothèses de Threat Hunting avec validation humaine obligatoire."
+}

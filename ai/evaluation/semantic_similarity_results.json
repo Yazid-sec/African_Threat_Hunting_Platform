@@ -1,0 +1,882 @@
+{
+    "module": "BF-15",
+    "description": "Comparaison entre la similarité sémantique et la pertinence évaluée par les règles analyste.",
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "thresholds": {
+        "faible": "< 0.40",
+        "moderee": "0.40 à 0.5999",
+        "elevee": ">= 0.60"
+    },
+    "methodology_note": "Les seuils et la conversion en pertinence IA sont expérimentaux et doivent être validés sur un jeu de données annoté.",
+    "statistics": {
+        "Industrial": {
+            "publications_analysees": 12,
+            "concordances_indicatives": 7,
+            "divergences_indicatives": 5,
+            "taux_concordance_indicatif": 0.5833,
+            "similarite_moyenne": 0.2811
+        },
+        "Wavecome": {
+            "publications_analysees": 12,
+            "concordances_indicatives": 8,
+            "divergences_indicatives": 4,
+            "taux_concordance_indicatif": 0.6667,
+            "similarite_moyenne": 0.2178
+        }
+    },
+    "results": [
+        {
+            "publication_id": "PUB-001",
+            "label": "vente_acces",
+            "simulated": true,
+            "texte": "Un vendeur affirme proposer des identifiants VPN compromis permettant un accès distant à une entreprise industrielle.",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.5817,
+            "interpretation_ia": "Similarité modérée",
+            "pertinence_ia_estimee": 2,
+            "pertinence_analyste": 3,
+            "ecart": 1,
+            "concordance_indicative": false,
+            "justification_analyste": "Scénario prioritaire correspondant et technologie ou application identifiée.",
+            "evidence_analyste": [
+                "Scénario prioritaire correspondant et technologie ou application identifiée."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": true,
+                "sector_match": true,
+                "matched_countries": [],
+                "matched_technologies": [
+                    {
+                        "value": "VPN SSL",
+                        "match_type": "partial",
+                        "matched_terms": [
+                            "vpn"
+                        ]
+                    }
+                ],
+                "matched_applications": [
+                    {
+                        "value": "portail VPN",
+                        "match_type": "partial",
+                        "matched_terms": [
+                            "vpn"
+                        ]
+                    }
+                ],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [
+                    {
+                        "scenario": "identifiants VPN potentiellement compromis ou revendus",
+                        "matched_terms": [
+                            "compromis",
+                            "vpn"
+                        ]
+                    }
+                ],
+                "explanations": [
+                    "Secteur correspondant : industrie.",
+                    "Technologie identifiée : VPN SSL (correspondance partial, termes : vpn).",
+                    "Application identifiée : portail VPN (correspondance partial, termes : vpn).",
+                    "Scénarios prioritaires présentant des termes communs : identifiants VPN potentiellement compromis ou revendus."
+                ],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "PUB-001",
+            "label": "vente_acces",
+            "simulated": true,
+            "texte": "Un vendeur affirme proposer des identifiants VPN compromis permettant un accès distant à une entreprise industrielle.",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.2761,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "PUB-002",
+            "label": "vente_acces",
+            "simulated": true,
+            "texte": "Un groupe fictif met en vente un accès RDP à un serveur Linux d'une entreprise au Maroc. Adresse IP mentionnée : 192.0.2.10.",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.3368,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil. Un pays commun a été identifié, mais cela ne suffit pas à augmenter la pertinence.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil.",
+                "Un pays commun a été identifié, mais cela ne suffit pas à augmenter la pertinence."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [
+                    "MA"
+                ],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [
+                    "Pays communs : MA."
+                ],
+                "context_match": true
+            }
+        },
+        {
+            "publication_id": "PUB-002",
+            "label": "vente_acces",
+            "simulated": true,
+            "texte": "Un groupe fictif met en vente un accès RDP à un serveur Linux d'une entreprise au Maroc. Adresse IP mentionnée : 192.0.2.10.",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.3422,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 2,
+            "ecart": 1,
+            "concordance_indicative": false,
+            "justification_analyste": "Correspondance partielle avec une technologie ou une application. Un pays commun a été identifié, mais cela ne suffit pas à augmenter la pertinence.",
+            "evidence_analyste": [
+                "Correspondance partielle avec une technologie ou une application.",
+                "Un pays commun a été identifié, mais cela ne suffit pas à augmenter la pertinence."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": true,
+                "sector_match": false,
+                "matched_countries": [
+                    "MA"
+                ],
+                "matched_technologies": [
+                    {
+                        "value": "Linux Ubuntu",
+                        "match_type": "partial",
+                        "matched_terms": [
+                            "linux"
+                        ]
+                    }
+                ],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [
+                    "Pays communs : MA.",
+                    "Technologie identifiée : Linux Ubuntu (correspondance partial, termes : linux)."
+                ],
+                "context_match": true
+            }
+        },
+        {
+            "publication_id": "PUB-003",
+            "label": "fuite",
+            "simulated": true,
+            "texte": "Publication d'un extrait de base de données contenant des informations fictives de clients d'un opérateur télécom.",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.1946,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "PUB-003",
+            "label": "fuite",
+            "simulated": true,
+            "texte": "Publication d'un extrait de base de données contenant des informations fictives de clients d'un opérateur télécom.",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.3437,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 2,
+            "ecart": 1,
+            "concordance_indicative": false,
+            "justification_analyste": "Correspondance avec le secteur d'activité. Correspondance avec un scénario prioritaire. Correspondance avec une donnée sensible.",
+            "evidence_analyste": [
+                "Correspondance avec le secteur d'activité.",
+                "Correspondance avec un scénario prioritaire.",
+                "Correspondance avec une donnée sensible."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": true,
+                "sector_match": true,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [
+                    {
+                        "value": "données clients",
+                        "match_type": "partial",
+                        "matched_terms": [
+                            "clients",
+                            "donnees"
+                        ]
+                    }
+                ],
+                "matched_scenarios": [
+                    {
+                        "scenario": "accès suspect aux données clients",
+                        "matched_terms": [
+                            "clients",
+                            "donnees"
+                        ]
+                    }
+                ],
+                "explanations": [
+                    "Secteur correspondant : télécommunications.",
+                    "Donnée sensible identifiée : données clients (correspondance partial, termes : clients, donnees).",
+                    "Scénarios prioritaires présentant des termes communs : accès suspect aux données clients."
+                ],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "PUB-004",
+            "label": "fuite",
+            "simulated": true,
+            "texte": "Un acteur affirme avoir divulgué des fichiers internes accessibles sur example.com.",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.2287,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "PUB-004",
+            "label": "fuite",
+            "simulated": true,
+            "texte": "Un acteur affirme avoir divulgué des fichiers internes accessibles sur example.com.",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.1907,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "PUB-005",
+            "label": "kit",
+            "simulated": true,
+            "texte": "Un vendeur propose un kit de phishing permettant de créer de fausses pages de connexion.",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.297,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "PUB-005",
+            "label": "kit",
+            "simulated": true,
+            "texte": "Un vendeur propose un kit de phishing permettant de créer de fausses pages de connexion.",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.174,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "PUB-006",
+            "label": "kit",
+            "simulated": true,
+            "texte": "Un kit fictif de phishing utilise le domaine login.example.com et une page imitant un portail de messagerie.",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.2623,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 2,
+            "ecart": 1,
+            "concordance_indicative": false,
+            "justification_analyste": "Correspondance partielle avec une technologie ou une application.",
+            "evidence_analyste": [
+                "Correspondance partielle avec une technologie ou une application."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": true,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [
+                    {
+                        "value": "portail VPN",
+                        "match_type": "partial",
+                        "matched_terms": [
+                            "portail"
+                        ]
+                    }
+                ],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [
+                    "Application identifiée : portail VPN (correspondance partial, termes : portail)."
+                ],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "PUB-006",
+            "label": "kit",
+            "simulated": true,
+            "texte": "Un kit fictif de phishing utilise le domaine login.example.com et une page imitant un portail de messagerie.",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.1723,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 3,
+            "ecart": 2,
+            "concordance_indicative": false,
+            "justification_analyste": "Correspondance exacte avec une technologie ou une application de l'entreprise.",
+            "evidence_analyste": [
+                "Correspondance exacte avec une technologie ou une application de l'entreprise."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": true,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [
+                    {
+                        "value": "messagerie",
+                        "match_type": "exact",
+                        "matched_terms": [
+                            "messagerie"
+                        ]
+                    }
+                ],
+                "matched_applications": [
+                    {
+                        "value": "portail d'administration réseau",
+                        "match_type": "partial",
+                        "matched_terms": [
+                            "portail"
+                        ]
+                    }
+                ],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [
+                    "Technologie identifiée : messagerie (correspondance exact, termes : messagerie).",
+                    "Application identifiée : portail d'administration réseau (correspondance partial, termes : portail)."
+                ],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "PUB-007",
+            "label": "revendication",
+            "simulated": true,
+            "texte": "Le groupe fictif RedDune revendique une attaque contre une entreprise industrielle en affirmant avoir perturbé ses opérations.",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.1005,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 2,
+            "ecart": 1,
+            "concordance_indicative": false,
+            "justification_analyste": "Correspondance avec le secteur d'activité.",
+            "evidence_analyste": [
+                "Correspondance avec le secteur d'activité."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": true,
+                "sector_match": true,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [
+                    "Secteur correspondant : industrie."
+                ],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "PUB-007",
+            "label": "revendication",
+            "simulated": true,
+            "texte": "Le groupe fictif RedDune revendique une attaque contre une entreprise industrielle en affirmant avoir perturbé ses opérations.",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.0704,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "PUB-008",
+            "label": "revendication",
+            "simulated": true,
+            "texte": "Un acteur fictif revendique une attaque contre une plateforme de télécommunications et mentionne le domaine telco.example.com.",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.1792,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "PUB-008",
+            "label": "revendication",
+            "simulated": true,
+            "texte": "Un acteur fictif revendique une attaque contre une plateforme de télécommunications et mentionne le domaine telco.example.com.",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.2134,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 2,
+            "ecart": 1,
+            "concordance_indicative": false,
+            "justification_analyste": "Correspondance avec le secteur d'activité.",
+            "evidence_analyste": [
+                "Correspondance avec le secteur d'activité."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": true,
+                "sector_match": true,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [
+                    "Secteur correspondant : télécommunications."
+                ],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "PUB-009",
+            "label": "inconnu",
+            "simulated": true,
+            "texte": "Une entreprise annonce une nouvelle politique de cybersécurité sans signaler d'incident ni de menace particulière.",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.2594,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "PUB-009",
+            "label": "inconnu",
+            "simulated": true,
+            "texte": "Une entreprise annonce une nouvelle politique de cybersécurité sans signaler d'incident ni de menace particulière.",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.0871,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "PUB-010",
+            "label": "inconnu",
+            "simulated": true,
+            "texte": "Un rapport présente les résultats d'un audit de sécurité et recommande de renforcer les politiques de mots de passe.",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.2558,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "PUB-010",
+            "label": "inconnu",
+            "simulated": true,
+            "texte": "Un rapport présente les résultats d'un audit de sécurité et recommande de renforcer les politiques de mots de passe.",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.1995,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "REAL-001",
+            "label": "inconnu",
+            "simulated": false,
+            "texte": "Selon le rapport Africa Cyberthreat Assessment Report 2025 d'INTERPOL, les donn?es de Trend Micro indiquent 631 d?tections de menaces li?es aux ransomwares au B?nin en 2024. Ce chiffre correspond ? des d?tection]s et non n?cessairement ? des attaques distinctes.",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.3452,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 3,
+            "ecart": 2,
+            "concordance_indicative": false,
+            "justification_analyste": "Correspondance exacte avec une technologie ou une application de l'entreprise.",
+            "evidence_analyste": [
+                "Correspondance exacte avec une technologie ou une application de l'entreprise."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": true,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [
+                    {
+                        "value": "ERP",
+                        "match_type": "exact",
+                        "matched_terms": [
+                            "erp"
+                        ]
+                    }
+                ],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [
+                    "Technologie identifiée : ERP (correspondance exact, termes : erp)."
+                ],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "REAL-001",
+            "label": "inconnu",
+            "simulated": false,
+            "texte": "Selon le rapport Africa Cyberthreat Assessment Report 2025 d'INTERPOL, les donn?es de Trend Micro indiquent 631 d?tections de menaces li?es aux ransomwares au B?nin en 2024. Ce chiffre correspond ? des d?tection]s et non n?cessairement ? des attaques distinctes.",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.2761,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "publication_id": "REAL-002",
+            "label": "inconnu",
+            "simulated": false,
+            "texte": "Dans sa contribution au rapport Africa Cyberthreat Assessment 2025 d'INTERPOL, Group-IB indique que les nombres les plus ?lev?s de violations publiques de donn?es observ?es en Afrique concernent l'?gypte, le Maroc et l'Afrique du Sud. L'?ducation et les fournisseurs d'acc?s ? Internet figurent parmi les secteurs les plus touch?s.",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.3322,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 3,
+            "ecart": 2,
+            "concordance_indicative": false,
+            "justification_analyste": "Correspondance exacte avec une technologie ou une application de l'entreprise. Un pays commun a été identifié, mais cela ne suffit pas à augmenter la pertinence.",
+            "evidence_analyste": [
+                "Correspondance exacte avec une technologie ou une application de l'entreprise.",
+                "Un pays commun a été identifié, mais cela ne suffit pas à augmenter la pertinence."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": true,
+                "sector_match": false,
+                "matched_countries": [
+                    "MA"
+                ],
+                "matched_technologies": [
+                    {
+                        "value": "ERP",
+                        "match_type": "exact",
+                        "matched_terms": [
+                            "erp"
+                        ]
+                    }
+                ],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [
+                    "Pays communs : MA.",
+                    "Technologie identifiée : ERP (correspondance exact, termes : erp)."
+                ],
+                "context_match": true
+            }
+        },
+        {
+            "publication_id": "REAL-002",
+            "label": "inconnu",
+            "simulated": false,
+            "texte": "Dans sa contribution au rapport Africa Cyberthreat Assessment 2025 d'INTERPOL, Group-IB indique que les nombres les plus ?lev?s de violations publiques de donn?es observ?es en Afrique concernent l'?gypte, le Maroc et l'Afrique du Sud. L'?ducation et les fournisseurs d'acc?s ? Internet figurent parmi les secteurs les plus touch?s.",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.2677,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil. Un pays commun a été identifié, mais cela ne suffit pas à augmenter la pertinence.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil.",
+                "Un pays commun a été identifié, mais cela ne suffit pas à augmenter la pertinence."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [
+                    "MA"
+                ],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [
+                    "Pays communs : MA."
+                ],
+                "context_match": true
+            }
+        }
+    ]
+}

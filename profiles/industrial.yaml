@@ -1,11 +1,16 @@
-entreprise: Industrial
+﻿entreprise: Industrial
 fictive: true
 secteur: industrie
 sous_secteur: production de pièces automobiles
-pays: [MA, BF, BN]
+pays:
+  - MA
+  - BF
+  - BN
 taille_employes: 700
-domaines: [industrial.lab]
-marques: [Industrial]
+domaines:
+  - industrial.lab
+marques:
+  - Industrial
 applications:
   - interface SCADA de supervision
   - portail VPN
@@ -15,13 +20,19 @@ technologies:
   - SCADA
   - ERP
   - Ubuntu
-  - OpenPLC  # simulateur éventuel, à confirmer
 utilisateurs:
   nombre: 50
-  profils_sensibles: [direction, maintenance]
+  profils_sensibles:
+    - direction
+    - maintenance
   horaires: "08:00-17:00"
-fournisseurs: [ScadaManager, PreMat]
-donnees_sensibles_simulees: [facturation, réglages des pièces, identifiants fictifs]
+fournisseurs:
+  - ScadaManager
+  - PreMat
+donnees_sensibles_simulees:
+  - facturation
+  - réglages des pièces
+  - identifiants fictifs
 scenarios_prioritaires:
   - identifiants VPN potentiellement compromis ou revendus
   - modification non autorisée des paramètres industriels
