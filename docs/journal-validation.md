@@ -1,4 +1,4 @@
-# Journal de validation — Collecte et éthique
+﻿# Journal de validation - Collecte et éthique
 
 | Objectif | Première version | Test réalisé | Résultat observé | Écart | Correction et apprentissage |
 | :--- | :--- | :--- | :--- | :--- | :--- |
