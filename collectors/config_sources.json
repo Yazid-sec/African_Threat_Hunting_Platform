@@ -1,0 +1,5 @@
+{
+  "flux_cti_ouverts": ["https://www.openphish.com/feed.txt"],
+  "sources_institutionnelles": ["https://www.cisa.gov/cybersecurity-advisories/all.xml"],
+  "tld_afrique": ["ma","bf","bj","cd","ng","sn","ci","eg","za","ke","gh","dz","tn"]
+}
