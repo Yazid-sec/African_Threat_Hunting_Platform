@@ -6,7 +6,7 @@ from ai.classifier import classify_publication
 from ai.ioc_extractor import extract_iocs
 
 
-# Chemin du dataset annoté.
+# Chemin du dataset.
 DATASET_PATH = Path("ai/datasets/publications.jsonl")
 
 
@@ -17,7 +17,10 @@ def analyze_dataset():
     Pour chaque publication :
     - prédit sa catégorie ;
     - extrait ses IOC ;
-    - compare la prédiction avec la catégorie annotée.
+    - compare la prédiction au label si celui-ci existe.
+
+    Les publications sans label sont analysées, mais ne sont
+    pas utilisées dans le calcul de l'accuracy.
     """
 
     if not DATASET_PATH.exists():
@@ -27,7 +30,7 @@ def analyze_dataset():
 
     publications = []
 
-    # Lecture du fichier JSONL.
+    # 1. Lecture du fichier JSONL.
     with DATASET_PATH.open("r", encoding="utf-8") as file:
 
         for line_number, line in enumerate(file, start=1):
@@ -47,13 +50,20 @@ def analyze_dataset():
     if not publications:
         raise ValueError("Le dataset ne contient aucune publication.")
 
+    # Compteurs de l'analyse.
+    analyzed_publications = 0
+
+    # Compteurs réservés à l'évaluation.
     correct_predictions = 0
     total_predictions = 0
 
-    print("\n" + "=" * 65)
-    print("ANALYSE DU DATASET CTI")
-    print("=" * 65)
+    print("\n" + "=" * 70)
+    print("ANALYSE DU DATASET CTI - DONNÉES SIMULÉES ET RÉELLES")
+    print("=" * 70)
 
+    print(f"\nPublications chargées : {len(publications)}")
+
+    # 2. Analyse de chaque publication.
     for publication in publications:
 
         publication_id = publication.get("id", "ID inconnu")
@@ -61,36 +71,56 @@ def analyze_dataset():
         expected_category = publication.get("label")
 
         if not isinstance(text, str) or not text.strip():
-            print(f"\nPublication ignorée : {publication_id} (texte vide)")
+            print(
+                f"\nPublication ignorée : {publication_id} "
+                "(texte vide)"
+            )
             continue
 
-        if not expected_category:
-            print(f"\nPublication ignorée : {publication_id} (label absent)")
-            continue
-
-        # 1. Classification automatique.
+        # 2.1 Classification automatique.
         classification = classify_publication(text)
-
         predicted_category = classification["category"]
 
-        # 2. Extraction automatique des IOC.
+        # 2.2 Extraction automatique des IOC.
         extracted_iocs = extract_iocs(text)
 
-        # 3. Comparaison avec la catégorie annotée.
-        is_correct = predicted_category == expected_category
+        analyzed_publications += 1
 
-        total_predictions += 1
+        # 2.3 Évaluation uniquement si un label existe.
+        has_reference = (
+            isinstance(expected_category, str)
+            and bool(expected_category.strip())
+        )
 
-        if is_correct:
-            correct_predictions += 1
+        if has_reference:
+            is_correct = predicted_category == expected_category
+            total_predictions += 1
 
-        print("\n" + "-" * 65)
+            if is_correct:
+                correct_predictions += 1
+        else:
+            is_correct = None
+
+        # 3. Affichage des résultats.
+        print("\n" + "-" * 70)
         print(f"IDENTIFIANT : {publication_id}")
+        print(f"TYPE : {publication.get('type', 'Non précisé')}")
+        print(f"STATUT : {publication.get('status', 'Non précisé')}")
         print(f"TEXTE : {text}")
-        print(f"CATÉGORIE ATTENDUE : {expected_category}")
-        print(f"CATÉGORIE PRÉDITE : {predicted_category}")
-        print(f"STATUT : {classification['status']}")
-        print(f"PRÉDICTION CORRECTE : {'OUI' if is_correct else 'NON'}")
+
+        if has_reference:
+            print(f"CATÉGORIE ATTENDUE : {expected_category}")
+            print(f"CATÉGORIE PRÉDITE : {predicted_category}")
+            print(
+                "PRÉDICTION CORRECTE : "
+                + ("OUI" if is_correct else "NON")
+            )
+        else:
+            print("CATÉGORIE ATTENDUE : Non annotée")
+            print(f"CATÉGORIE PRÉDITE : {predicted_category}")
+            print("ÉVALUATION : NON ÉVALUÉE (label absent)")
+
+        print(f"STATUT CLASSIFICATEUR : {classification['status']}")
 
         print("\nSCORES :")
         for category, score in classification["scores"].items():
@@ -107,20 +137,35 @@ def analyze_dataset():
         print("\nINDICES DE CLASSIFICATION :")
         print(classification["evidence"])
 
-    # 4. Résumé global.
-    if total_predictions == 0:
-        raise ValueError("Aucune publication exploitable dans le dataset.")
-
-    accuracy = (correct_predictions / total_predictions) * 100
-
-    print("\n" + "=" * 65)
+    # 4. Bilan global.
+    print("\n" + "=" * 70)
     print("BILAN GLOBAL")
-    print("=" * 65)
+    print("=" * 70)
 
-    print(f"Publications analysées : {total_predictions}")
-    print(f"Prédictions correctes : {correct_predictions}")
-    print(f"Prédictions incorrectes : {total_predictions - correct_predictions}")
-    print(f"Exactitude (accuracy) : {accuracy:.2f} %")
+    print(f"Publications dans le dataset : {len(publications)}")
+    print(f"Publications analysées : {analyzed_publications}")
+    print(
+        f"Publications évaluables (avec label) : "
+        f"{total_predictions}"
+    )
+    print(
+        f"Publications non annotées : "
+        f"{analyzed_publications - total_predictions}"
+    )
+
+    if total_predictions > 0:
+        accuracy = (correct_predictions / total_predictions) * 100
+
+        print(f"Prédictions correctes : {correct_predictions}")
+        print(
+            f"Prédictions incorrectes : "
+            f"{total_predictions - correct_predictions}"
+        )
+        print(f"Exactitude (accuracy) : {accuracy:.2f} %")
+    else:
+        print("\nAccuracy non calculable : aucun label de référence.")
+
+    print("=" * 70)
 
 
 if __name__ == "__main__":

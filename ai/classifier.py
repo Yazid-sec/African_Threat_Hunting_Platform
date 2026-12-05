@@ -7,6 +7,7 @@ import unicodedata
 # Les poids permettent de donner plus d'importance
 # aux expressions les plus représentatives.
 
+
 KEYWORDS = {
     "vente_acces": {
         "identifiants": 2,
@@ -51,12 +52,23 @@ KEYWORDS = {
 
     "kit": {
         "kit": 3,
-        "phishing": 3,
-        "hameconnage": 3,
         "fausse page de connexion": 3,
         "page de connexion": 1,
         "outil de phishing": 3,
-        "kit de phishing": 4,
+        "kit de phishing": 5,
+        "kit fictif de phishing": 5,
+    },
+
+    "phishing": {
+        "phishing": 3,
+        "hameconnage": 3,
+        "url de hameconnage": 4,
+        "url de phishing": 4,
+        "site de phishing": 4,
+        "site frauduleux": 3,
+        "page frauduleuse": 3,
+        "lien malveillant": 3,
+        "url malveillante": 3,
     },
 
     "revendication": {

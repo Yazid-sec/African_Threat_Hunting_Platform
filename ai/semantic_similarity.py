@@ -52,6 +52,37 @@ def repair_text_encoding(value):
 
 
 # =========================================================
+# 1.1. IDENTIFICATION DES TYPES DE PUBLICATIONS
+# =========================================================
+
+def get_publication_origin(publication):
+    """
+    Identifie l'origine d'une publication :
+    - simulée ;
+    - réelle ;
+    - non précisée.
+    """
+
+    simulated = publication.get("simulated")
+
+    if simulated is True:
+        return "simulee"
+
+    if simulated is False:
+        return "reelle"
+
+    status = str(publication.get("status", "")).lower()
+
+    if status in ("reel", "réel", "real"):
+        return "reelle"
+
+    if status in ("simule", "simulée", "simulated"):
+        return "simulee"
+
+    return "non_precisee"
+
+
+# =========================================================
 # 2. CHARGEMENT DU MODELE
 # =========================================================
 
@@ -407,6 +438,18 @@ def analyze_dataset(publications, profiles, model):
             profile_embeddings
         )
 
+        # Informations communes à cette publication.
+        publication_metadata = {
+            "origine": get_publication_origin(publication),
+            "statut_publication": publication.get("status"),
+            "type_publication": publication.get("type"),
+            "label_present": publication.get("label") is not None,
+            "publication_id": publication_id,
+            "label": publication.get("label"),
+            "simulated": publication.get("simulated"),
+            "texte": publication.get("text", ""),
+        }
+
         for result in results:
 
             print("\nEntreprise :", result["entreprise"])
@@ -443,25 +486,17 @@ def analyze_dataset(publications, profiles, model):
                 result["justification_analyste"]
             )
 
+            # On conserve les métadonnées ET la comparaison.
             all_results.append({
-
-                "publication_id": publication_id,
-
-                "label": publication.get("label"),
-
-                "simulated": publication.get("simulated"),
-
-                "texte": publication["text"],
-
+                **publication_metadata,
                 **result
-
             })
 
     return all_results
 
 
 # =========================================================
-# 10. STATISTIQUES DESCRIPTIVES
+# 10. STATISTIQUES DESCRIPTIVES PAR ENTREPRISE
 # =========================================================
 
 def calculate_statistics(results):
@@ -471,6 +506,7 @@ def calculate_statistics(results):
     companies = sorted({
         result["entreprise"]
         for result in results
+        if result.get("entreprise") is not None
     })
 
     for company in companies:
@@ -478,7 +514,7 @@ def calculate_statistics(results):
         company_results = [
             result
             for result in results
-            if result["entreprise"] == company
+            if result.get("entreprise") == company
         ]
 
         total = len(company_results)
@@ -520,10 +556,70 @@ def calculate_statistics(results):
 
 
 # =========================================================
+# 10.1. STATISTIQUES PAR ORIGINE DES PUBLICATIONS
+# =========================================================
+
+def calculate_origin_statistics(results):
+    """
+    Sépare les publications réelles, simulées et non précisées.
+
+    Une publication peut être comparée à plusieurs entreprises.
+    On utilise donc publication_id pour ne compter chaque
+    publication qu'une seule fois dans ces statistiques.
+    """
+
+    unique_publications = {}
+
+    for result in results:
+
+        publication_id = result.get("publication_id")
+
+        if publication_id is None:
+            continue
+
+        # Une seule entrée par publication.
+        if publication_id not in unique_publications:
+            unique_publications[publication_id] = {
+                "origine": result.get("origine", "non_precisee"),
+                "label_present": result.get("label_present", False)
+            }
+
+    statistics = {}
+
+    for origin in ("reelle", "simulee", "non_precisee"):
+
+        publications = [
+            publication
+            for publication in unique_publications.values()
+            if publication["origine"] == origin
+        ]
+
+        annotated = [
+            publication
+            for publication in publications
+            if publication["label_present"] is True
+        ]
+
+        unannotated = [
+            publication
+            for publication in publications
+            if publication["label_present"] is False
+        ]
+
+        statistics[origin] = {
+            "total": len(publications),
+            "annotees": len(annotated),
+            "non_annotees": len(unannotated),
+        }
+
+    return statistics
+
+
+# =========================================================
 # 11. EXPORT JSON
 # =========================================================
 
-def export_results(results, statistics):
+def export_results(results, statistics, origin_statistics):
 
     OUTPUT_DIR.mkdir(
         parents=True,
@@ -550,10 +646,15 @@ def export_results(results, statistics):
         "methodology_note": (
             "Les seuils et la conversion en pertinence IA "
             "sont expérimentaux et doivent être validés "
-            "sur un jeu de données annoté."
+            "sur un jeu de données annoté. "
+            "La référence analyste correspond à une évaluation "
+            "par règles déterministes et non à une annotation "
+            "effectuée par un analyste humain."
         ),
 
         "statistics": statistics,
+
+        "origin_statistics": origin_statistics,
 
         "results": results
 
@@ -626,8 +727,10 @@ def main():
 
     statistics = calculate_statistics(results)
 
+    origin_statistics = calculate_origin_statistics(results)
+
     print("\n" + "=" * 65)
-    print("STATISTIQUES BF-15")
+    print("STATISTIQUES BF-15 PAR ENTREPRISE")
     print("=" * 65)
 
     for company, stats in statistics.items():
@@ -654,9 +757,22 @@ def main():
             f"{stats['taux_concordance_indicatif'] * 100:.2f}%"
         )
 
+    print("\n" + "=" * 65)
+    print("STATISTIQUES BF-15 PAR ORIGINE")
+    print("=" * 65)
+
+    for origin, stats in origin_statistics.items():
+
+        print(f"\nOrigine : {origin}")
+
+        print("Total :", stats["total"])
+        print("Annotées :", stats["annotees"])
+        print("Non annotées :", stats["non_annotees"])
+
     export_results(
         results,
-        statistics
+        statistics,
+        origin_statistics
     )
 
 

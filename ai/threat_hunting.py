@@ -156,19 +156,28 @@ def build_publication_context(publication):
     }
 
 
+
 def build_prompt(publication_context, profile_context):
     techniques = {
-        technique_id: details["name"]
+        technique_id: {
+            "nom": details["name"],
+            "description": details["description"]
+        }
         for technique_id, details in ATTACK_CATALOG.items()
     }
 
     return f"""
-Tu es un analyste SOC senior spécialisé en Threat Intelligence et Threat Hunting.
+Tu es un analyste SOC senior spécialisé en Cyber Threat Intelligence,
+Threat Hunting et MITRE ATT&CK.
 
 OBJECTIF :
-Produire une analyse de sécurité pour l'entreprise décrite dans le profil.
-Tu dois analyser la publication CTI et proposer une hypothèse de recherche
-défensive, concrète et vérifiable.
+Analyser une publication CTI en fonction du profil d'une entreprise.
+Produire une analyse défensive, prudente, factuelle et exploitable
+par un analyste humain.
+
+============================================================
+1. DONNEES A ANALYSER
+============================================================
 
 PUBLICATION CTI :
 {json.dumps(publication_context, ensure_ascii=False)}
@@ -176,35 +185,237 @@ PUBLICATION CTI :
 PROFIL ENTREPRISE :
 {json.dumps(profile_context, ensure_ascii=False)}
 
-TECHNIQUES MITRE AUTORISÉES :
+CATALOGUE MITRE ATT&CK AUTORISE :
 {json.dumps(techniques, ensure_ascii=False)}
 
-INSTRUCTIONS :
-- Analyse la relation entre la publication et les technologies de l'entreprise.
-- Ne recopie jamais la publication comme réponse.
-- Sépare les faits observés des hypothèses.
-- Une offre de vente d'identifiants ne prouve pas qu'un compte a été compromis ou utilisé.
-- Ne présente aucune attaque comme confirmée.
-- Les techniques MITRE doivent être choisies exclusivement dans le catalogue.
-- Si une technique n'est pas suffisamment justifiée, ne la propose pas.
-- Les pistes de recherche doivent être défensives et non destructives.
-- N'invente ni adresse IP, ni compte, ni événement, ni incident.
-- La validation humaine reste obligatoire.
+============================================================
+2. REGLES FONDAMENTALES DE RAISONNEMENT
+============================================================
 
-PRODUIS UNE ANALYSE COMPLÈTE :
-1. Pertinence de la publication pour cette entreprise.
-2. Résumé de la menace.
-3. Faits explicitement observés.
-4. Hypothèse de Threat Hunting vérifiable.
-5. Techniques MITRE pertinentes et justification.
-6. Événements et comportements à rechercher.
-7. Journaux à examiner.
-8. Indicateurs à vérifier.
-9. Niveau de confiance.
-10. Limites de l'analyse.
+REGLE 1 - DISTINGUER LES FAITS DES HYPOTHESES
 
-Retourne uniquement le résultat JSON demandé. Ne retourne pas les données
-d'entrée, ne les résume pas à leur place.
+Tu dois impérativement distinguer :
+
+- Les faits observés : informations explicitement présentes dans
+  la publication CTI.
+- Le contexte : informations provenant du profil de l'entreprise.
+- Les hypothèses : scénarios possibles déduits du rapprochement
+  entre la publication et le profil.
+- Les éléments non confirmés : informations qui nécessitent
+  une vérification complémentaire.
+
+Ne présente jamais une hypothèse comme un fait.
+
+REGLE 2 - NE JAMAIS INVENTER UNE COMPROMISSION
+
+La présence d'une entreprise dans un secteur ou un pays ciblé
+par une menace ne prouve pas qu'elle a été attaquée.
+
+Tu ne dois jamais affirmer que :
+
+- L'entreprise a été compromise.
+- Un compte de l'entreprise a été volé.
+- Un attaquant a accédé à son réseau.
+- Ses données ont été interceptées ou exfiltrées.
+- Ses systèmes industriels ou télécoms ont été attaqués.
+
+Ces affirmations nécessitent des preuves directes.
+
+Même lorsqu'une menace concerne le même secteur ou la même
+région géographique, le ciblage direct de l'entreprise reste
+à démontrer.
+
+REGLE 3 - EVALUER LA PERTINENCE REELLE
+
+Evalue la relation entre la publication et l'entreprise selon :
+
+- La correspondance sectorielle.
+- La correspondance géographique.
+- Les technologies et infrastructures concernées.
+- Les scénarios prioritaires du profil.
+- L'existence ou non d'un lien direct avec l'entreprise.
+
+Utilise les niveaux suivants :
+
+FAIBLE :
+La publication présente peu de correspondances avec l'entreprise
+ou ne fournit aucun lien concret avec son environnement.
+
+MOYENNE :
+La menace concerne un secteur, une région ou une technologie
+pertinente pour l'entreprise, mais aucun ciblage direct n'est établi.
+
+ELEVEE :
+La publication contient des éléments concrets et vérifiables
+concernant l'entreprise, ses infrastructures, ses fournisseurs
+ou ses technologies.
+
+Une simple correspondance géographique ou sectorielle ne suffit
+jamais à attribuer une pertinence élevée.
+
+REGLE 4 - CONSTRUIRE UNE HYPOTHESE PRUDENTE
+
+Une hypothèse doit :
+
+- Être directement liée aux faits observés.
+- Tenir compte des technologies réellement présentes dans le profil.
+- Décrire un comportement que l'analyste peut rechercher.
+- Préciser ce qui reste à confirmer.
+- Ne pas supposer qu'un incident a déjà eu lieu.
+
+Utilise des formulations prudentes :
+
+- "Il serait pertinent de rechercher..."
+- "Une activité de ce type pourrait..."
+- "Aucune compromission n'est établie..."
+- "Cette hypothèse nécessite une vérification..."
+
+Si aucune relation exploitable n'existe entre la publication
+et le profil, indique clairement cette limite.
+
+REGLE 5 - UTILISER MITRE ATT&CK AVEC RIGUEUR
+
+Les techniques proposées doivent obligatoirement appartenir
+au catalogue fourni.
+
+Une technique ne doit être proposée que si les faits de la
+publication permettent de justifier le comportement correspondant.
+
+Exemples :
+
+- T1566 : ne pas la proposer simplement parce qu'un domaine
+  est suspect. La publication doit fournir des éléments
+  justifiant un comportement de phishing.
+
+- T1078 : ne pas la proposer simplement parce que des identifiants
+  sont mentionnés. Il faut des éléments concernant l'utilisation
+  ou la compromission de comptes valides.
+
+- T1133 : ne pas la proposer simplement parce qu'une entreprise
+  utilise un VPN. Il faut des éléments justifiant l'utilisation
+  de services d'accès distant dans le scénario observé.
+
+- T1021 : ne pas la proposer simplement parce qu'une menace
+  implique des communications réseau. Il faut des éléments
+  justifiant l'utilisation de services distants.
+
+N'invente pas de relation entre une technique et un événement.
+
+Si aucune technique ne peut être suffisamment justifiée,
+retourne une liste vide pour techniques_mitre.
+
+REGLE 6 - PISTES DE RECHERCHE DEFENSIVES
+
+Les pistes doivent être adaptées au profil de l'entreprise.
+
+Privilégie :
+
+- Les journaux d'authentification.
+- Les connexions VPN.
+- Les journaux réseau.
+- Les événements de sécurité.
+- Les journaux des applications concernées.
+- Les comportements inhabituels sur les infrastructures.
+
+Ne propose pas de recherche dans un système ou une technologie
+qui n'apparaît pas dans le profil ou qui n'est pas justifiée
+par la publication.
+
+Les pistes sont des vérifications à effectuer, pas des événements
+déjà détectés.
+
+REGLE 7 - INDICATEURS DE COMPROMISSION
+
+Utilise uniquement les indicateurs explicitement présents
+dans la publication CTI.
+
+N'invente aucune adresse IP, URL, adresse e-mail, empreinte
+cryptographique, domaine ou identifiant.
+
+Si aucun indicateur exploitable n'est disponible,
+retourne une liste vide.
+
+REGLE 8 - NIVEAU DE CONFIANCE
+
+FAIBLE :
+Informations limitées, absence de lien direct ou hypothèse
+reposant principalement sur un contexte général.
+
+MOYEN :
+Plusieurs éléments concordants, mais absence de preuve directe
+d'une activité affectant l'entreprise.
+
+ELEVE :
+Éléments techniques concrets et vérifiables établissant
+une relation forte avec l'environnement de l'entreprise.
+
+Le niveau de confiance concerne la solidité de l'analyse
+et non la gravité potentielle de la menace.
+
+============================================================
+3. FORMAT DE L'ANALYSE ATTENDUE
+============================================================
+
+Produis les champs suivants :
+
+1. pertinence_entreprise :
+   faible, moyenne ou elevee.
+
+2. resume_analyse :
+   Résumé factuel de la publication et de sa relation
+   avec le profil de l'entreprise.
+
+3. faits_observes :
+   Liste des faits explicitement présents dans la publication.
+   Ne mélange pas les faits avec les hypothèses.
+
+4. hypothese :
+   Hypothèse de Threat Hunting prudente, contextualisée,
+   vérifiable et non présentée comme un incident confirmé.
+
+5. techniques_mitre :
+   Liste des techniques MITRE justifiées par les faits.
+   Chaque technique doit comporter son identifiant,
+   son nom et une justification précise.
+   Une liste vide est autorisée.
+
+6. pistes_recherche :
+   Actions de recherche défensives adaptées à l'entreprise.
+
+7. sources_journaux :
+   Sources de journaux pertinentes pour vérifier l'hypothèse.
+
+8. indicateurs_recherche :
+   Uniquement les indicateurs réellement présents dans
+   la publication CTI. Liste vide si aucun.
+
+9. niveau_confiance :
+   faible, moyen ou eleve.
+
+10. limites :
+    Liste des informations manquantes, incertitudes et
+    éléments qui empêchent de confirmer l'hypothèse.
+
+============================================================
+4. DERNIER CONTROLE AVANT DE REPONDRE
+============================================================
+
+Avant de produire le résultat :
+
+- Vérifie que chaque fait est présent dans la publication.
+- Vérifie que chaque hypothèse est clairement présentée
+  comme non confirmée.
+- Vérifie que tu n'attribues aucune compromission à l'entreprise
+  sans preuve directe.
+- Vérifie que chaque technique MITRE est justifiée.
+- Vérifie que chaque indicateur provient de la publication.
+- Vérifie que les pistes de recherche correspondent au profil.
+
+La validation finale appartient obligatoirement à un analyste humain.
+
+Retourne uniquement un objet JSON conforme au schéma demandé.
+N'ajoute aucun commentaire en dehors du JSON.
+
  /no_think
 """
 

@@ -7,25 +7,46 @@
         "moderee": "0.40 à 0.5999",
         "elevee": ">= 0.60"
     },
-    "methodology_note": "Les seuils et la conversion en pertinence IA sont expérimentaux et doivent être validés sur un jeu de données annoté.",
+    "methodology_note": "Les seuils et la conversion en pertinence IA sont expérimentaux et doivent être validés sur un jeu de données annoté. La référence analyste correspond à une évaluation par règles déterministes et non à une annotation effectuée par un analyste humain.",
     "statistics": {
         "Industrial": {
-            "publications_analysees": 12,
-            "concordances_indicatives": 7,
-            "divergences_indicatives": 5,
-            "taux_concordance_indicatif": 0.5833,
-            "similarite_moyenne": 0.2811
+            "publications_analysees": 21,
+            "concordances_indicatives": 14,
+            "divergences_indicatives": 7,
+            "taux_concordance_indicatif": 0.6667,
+            "similarite_moyenne": 0.2794
         },
         "Wavecome": {
-            "publications_analysees": 12,
-            "concordances_indicatives": 8,
-            "divergences_indicatives": 4,
-            "taux_concordance_indicatif": 0.6667,
-            "similarite_moyenne": 0.2178
+            "publications_analysees": 21,
+            "concordances_indicatives": 15,
+            "divergences_indicatives": 6,
+            "taux_concordance_indicatif": 0.7143,
+            "similarite_moyenne": 0.2177
+        }
+    },
+    "origin_statistics": {
+        "reelle": {
+            "total": 11,
+            "annotees": 2,
+            "non_annotees": 9
+        },
+        "simulee": {
+            "total": 10,
+            "annotees": 10,
+            "non_annotees": 0
+        },
+        "non_precisee": {
+            "total": 0,
+            "annotees": 0,
+            "non_annotees": 0
         }
     },
     "results": [
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-001",
             "label": "vente_acces",
             "simulated": true,
@@ -85,6 +106,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-001",
             "label": "vente_acces",
             "simulated": true,
@@ -115,6 +140,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-002",
             "label": "vente_acces",
             "simulated": true,
@@ -150,6 +179,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-002",
             "label": "vente_acces",
             "simulated": true,
@@ -194,6 +227,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-003",
             "label": "fuite",
             "simulated": true,
@@ -224,6 +261,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-003",
             "label": "fuite",
             "simulated": true,
@@ -277,6 +318,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-004",
             "label": "fuite",
             "simulated": true,
@@ -307,6 +352,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-004",
             "label": "fuite",
             "simulated": true,
@@ -337,6 +386,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-005",
             "label": "kit",
             "simulated": true,
@@ -367,6 +420,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-005",
             "label": "kit",
             "simulated": true,
@@ -397,6 +454,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-006",
             "label": "kit",
             "simulated": true,
@@ -437,6 +498,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-006",
             "label": "kit",
             "simulated": true,
@@ -486,6 +551,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-007",
             "label": "revendication",
             "simulated": true,
@@ -518,6 +587,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-007",
             "label": "revendication",
             "simulated": true,
@@ -548,6 +621,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-008",
             "label": "revendication",
             "simulated": true,
@@ -578,6 +655,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-008",
             "label": "revendication",
             "simulated": true,
@@ -610,6 +691,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-009",
             "label": "inconnu",
             "simulated": true,
@@ -640,6 +725,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-009",
             "label": "inconnu",
             "simulated": true,
@@ -670,6 +759,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-010",
             "label": "inconnu",
             "simulated": true,
@@ -700,6 +793,10 @@
             }
         },
         {
+            "origine": "simulee",
+            "statut_publication": null,
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "PUB-010",
             "label": "inconnu",
             "simulated": true,
@@ -730,6 +827,10 @@
             }
         },
         {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "REAL-001",
             "label": "inconnu",
             "simulated": false,
@@ -770,6 +871,10 @@
             }
         },
         {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "REAL-001",
             "label": "inconnu",
             "simulated": false,
@@ -800,6 +905,10 @@
             }
         },
         {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "REAL-002",
             "label": "inconnu",
             "simulated": false,
@@ -844,6 +953,10 @@
             }
         },
         {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": null,
+            "label_present": true,
             "publication_id": "REAL-002",
             "label": "inconnu",
             "simulated": false,
@@ -876,6 +989,686 @@
                     "Pays communs : MA."
                 ],
                 "context_match": true
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-CTI-20261204-001",
+            "label": null,
+            "simulated": false,
+            "texte": "URL de hameçonnage signalée par le flux public : hxxps://aramex[.]qj-track-au[.]com/ (hors filtre Afrique : aucun domaine africain dans le flux aujourd'hui)",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.1958,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-CTI-20261204-001",
+            "label": null,
+            "simulated": false,
+            "texte": "URL de hameçonnage signalée par le flux public : hxxps://aramex[.]qj-track-au[.]com/ (hors filtre Afrique : aucun domaine africain dans le flux aujourd'hui)",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.0676,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-CTI-20261204-002",
+            "label": null,
+            "simulated": false,
+            "texte": "URL de hameçonnage signalée par le flux public : hxxp://aramex[.]qg-track-au[.]com/ (hors filtre Afrique : aucun domaine africain dans le flux aujourd'hui)",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.1895,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-CTI-20261204-002",
+            "label": null,
+            "simulated": false,
+            "texte": "URL de hameçonnage signalée par le flux public : hxxp://aramex[.]qg-track-au[.]com/ (hors filtre Afrique : aucun domaine africain dans le flux aujourd'hui)",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.0629,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-INST-20261204-001",
+            "label": null,
+            "simulated": false,
+            "texte": "Bulletin institutionnel : CISA Adds One Known Exploited Vulnerability to Catalog",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.3247,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-INST-20261204-001",
+            "label": null,
+            "simulated": false,
+            "texte": "Bulletin institutionnel : CISA Adds One Known Exploited Vulnerability to Catalog",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.2771,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-INST-20261204-002",
+            "label": null,
+            "simulated": false,
+            "texte": "Bulletin institutionnel : Defense Critical Infrastructure Community Coordination Guide",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.3175,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-INST-20261204-002",
+            "label": null,
+            "simulated": false,
+            "texte": "Bulletin institutionnel : Defense Critical Infrastructure Community Coordination Guide",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.2657,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-INST-20261204-003",
+            "label": null,
+            "simulated": false,
+            "texte": "Rapport INTERPOL 2026 sur les cybermenaces en Afrique (36 pays répondants) : l’IA est liée à plus de la moitié des cybercrimes déclarés. La cybercriminalité devient industrialisée et transfrontalière.",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.3224,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 3,
+            "ecart": 2,
+            "concordance_indicative": false,
+            "justification_analyste": "Correspondance exacte avec une technologie ou une application de l'entreprise.",
+            "evidence_analyste": [
+                "Correspondance exacte avec une technologie ou une application de l'entreprise."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": true,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [
+                    {
+                        "value": "ERP",
+                        "match_type": "exact",
+                        "matched_terms": [
+                            "erp"
+                        ]
+                    }
+                ],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [
+                    "Technologie identifiée : ERP (correspondance exact, termes : erp)."
+                ],
+                "context_match": false
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-INST-20261204-003",
+            "label": null,
+            "simulated": false,
+            "texte": "Rapport INTERPOL 2026 sur les cybermenaces en Afrique (36 pays répondants) : l’IA est liée à plus de la moitié des cybercrimes déclarés. La cybercriminalité devient industrialisée et transfrontalière.",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.2384,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-OSINT-20261204-001",
+            "label": null,
+            "simulated": false,
+            "texte": "Article de presse sur le rapport INTERPOL 2026 : hausse de la fraude au SIM swap au Kenya en 2025 et ciblage des services de mobile money.",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.2959,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 3,
+            "ecart": 2,
+            "concordance_indicative": false,
+            "justification_analyste": "Correspondance exacte avec une technologie ou une application de l'entreprise.",
+            "evidence_analyste": [
+                "Correspondance exacte avec une technologie ou une application de l'entreprise."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": true,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [
+                    {
+                        "value": "ERP",
+                        "match_type": "exact",
+                        "matched_terms": [
+                            "erp"
+                        ]
+                    }
+                ],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [
+                    "Technologie identifiée : ERP (correspondance exact, termes : erp)."
+                ],
+                "context_match": false
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-OSINT-20261204-001",
+            "label": null,
+            "simulated": false,
+            "texte": "Article de presse sur le rapport INTERPOL 2026 : hausse de la fraude au SIM swap au Kenya en 2025 et ciblage des services de mobile money.",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.3468,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 3,
+            "ecart": 2,
+            "concordance_indicative": false,
+            "justification_analyste": "Scénario prioritaire correspondant et technologie ou application identifiée.",
+            "evidence_analyste": [
+                "Scénario prioritaire correspondant et technologie ou application identifiée."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": true,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [
+                    {
+                        "value": "services mobiles",
+                        "match_type": "partial",
+                        "matched_terms": [
+                            "services"
+                        ]
+                    }
+                ],
+                "matched_applications": [
+                    {
+                        "value": "application mobile",
+                        "match_type": "partial",
+                        "matched_terms": [
+                            "mobile"
+                        ]
+                    }
+                ],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [
+                    {
+                        "scenario": "tentative de SIM swap simulée",
+                        "matched_terms": [
+                            "sim",
+                            "swap"
+                        ]
+                    }
+                ],
+                "explanations": [
+                    "Technologie identifiée : services mobiles (correspondance partial, termes : services).",
+                    "Application identifiée : application mobile (correspondance partial, termes : mobile).",
+                    "Scénarios prioritaires présentant des termes communs : tentative de SIM swap simulée."
+                ],
+                "context_match": false
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-OSINT-20261204-002",
+            "label": null,
+            "simulated": false,
+            "texte": "Article du 30/09/2025 sur les cybermenaces du secteur manufacturier africain : rançongiciels, vente d’accès aux réseaux industriels et moyenne annoncée de 1 872 attaques par semaine selon le fournisseur cité.",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.3164,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-OSINT-20261204-002",
+            "label": null,
+            "simulated": false,
+            "texte": "Article du 30/09/2025 sur les cybermenaces du secteur manufacturier africain : rançongiciels, vente d’accès aux réseaux industriels et moyenne annoncée de 1 872 attaques par semaine selon le fournisseur cité.",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.2223,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-TG-20261204-001",
+            "label": null,
+            "simulated": false,
+            "texte": "Publication du 20/11/2024 sur le canal public The Hacker News : le groupe Liminal Panda cible les opérateurs télécoms en Afrique et en Asie du Sud avec les outils SIGTRANslator et PingPong pour intercepter les données mobiles.",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.2294,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-TG-20261204-001",
+            "label": null,
+            "simulated": false,
+            "texte": "Publication du 20/11/2024 sur le canal public The Hacker News : le groupe Liminal Panda cible les opérateurs télécoms en Afrique et en Asie du Sud avec les outils SIGTRANslator et PingPong pour intercepter les données mobiles.",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.2931,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 2,
+            "ecart": 1,
+            "concordance_indicative": false,
+            "justification_analyste": "Correspondance partielle avec une technologie ou une application. Correspondance avec une donnée sensible.",
+            "evidence_analyste": [
+                "Correspondance partielle avec une technologie ou une application.",
+                "Correspondance avec une donnée sensible."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": true,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [
+                    {
+                        "value": "services mobiles",
+                        "match_type": "partial",
+                        "matched_terms": [
+                            "mobiles"
+                        ]
+                    }
+                ],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [
+                    {
+                        "value": "données clients",
+                        "match_type": "partial",
+                        "matched_terms": [
+                            "donnees"
+                        ]
+                    }
+                ],
+                "matched_scenarios": [],
+                "explanations": [
+                    "Technologie identifiée : services mobiles (correspondance partial, termes : mobiles).",
+                    "Donnée sensible identifiée : données clients (correspondance partial, termes : donnees)."
+                ],
+                "context_match": false
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-DW-20261108-001",
+            "label": null,
+            "simulated": false,
+            "texte": "Recherche passive Ahmia (africa industry leak) : mention du groupe de rançongiciel Sarcoma Group recoupée en sources ouvertes, aucun lien .onion ouvert.",
+            "entreprise": "Industrial",
+            "similarite_ia": 0.3014,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Industrial",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
+            }
+        },
+        {
+            "origine": "reelle",
+            "statut_publication": "reel",
+            "type_publication": "collecte_reelle",
+            "label_present": false,
+            "publication_id": "INT-DW-20261108-001",
+            "label": null,
+            "simulated": false,
+            "texte": "Recherche passive Ahmia (africa industry leak) : mention du groupe de rançongiciel Sarcoma Group recoupée en sources ouvertes, aucun lien .onion ouvert.",
+            "entreprise": "Wavecome",
+            "similarite_ia": 0.1849,
+            "interpretation_ia": "Similarité faible",
+            "pertinence_ia_estimee": 1,
+            "pertinence_analyste": 1,
+            "ecart": 0,
+            "concordance_indicative": true,
+            "justification_analyste": "Aucune correspondance significative avec le profil.",
+            "evidence_analyste": [
+                "Aucune correspondance significative avec le profil."
+            ],
+            "correspondances": {
+                "company": "Wavecome",
+                "has_match": false,
+                "sector_match": false,
+                "matched_countries": [],
+                "matched_technologies": [],
+                "matched_applications": [],
+                "matched_suppliers": [],
+                "matched_sensitive_data": [],
+                "matched_scenarios": [],
+                "explanations": [],
+                "context_match": false
             }
         }
     ]

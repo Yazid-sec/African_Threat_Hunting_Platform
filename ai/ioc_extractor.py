@@ -37,6 +37,37 @@ PATTERNS = {
 }
 
 
+def normalize_defanged_text(text):
+    """
+    Normalise une copie du texte pour reconnaître les IOC désamorcés.
+
+    Exemples :
+    hxxps://example[.]com -> https://example.com
+    hxxp://example[.]com  -> http://example.com
+
+    Le texte original du dataset n'est jamais modifié.
+    """
+
+    normalized = re.sub(
+        r"\bhxxps(?=://)",
+        "https",
+        text,
+        flags=re.IGNORECASE
+    )
+
+    normalized = re.sub(
+        r"\bhxxp(?=://)",
+        "http",
+        normalized,
+        flags=re.IGNORECASE
+    )
+
+    normalized = normalized.replace("[.]", ".")
+    normalized = normalized.replace("(.)", ".")
+
+    return normalized
+
+
 def extract_iocs(text):
     """
     Extrait les indicateurs de compromission (IOC)
@@ -51,6 +82,8 @@ def extract_iocs(text):
     - IPv4
     - Domaine
 
+    Les URL désamorcées sont également reconnues.
+
     Retourne une liste de dictionnaires :
     [
         {"type": "ipv4", "value": "192.0.2.10"}
@@ -58,7 +91,12 @@ def extract_iocs(text):
     """
 
     if not isinstance(text, str):
-        raise TypeError("Le texte à analyser doit être une chaîne de caractères.")
+        raise TypeError(
+            "Le texte à analyser doit être une chaîne de caractères."
+        )
+
+    # On travaille sur une copie normalisée.
+    analysis_text = normalize_defanged_text(text)
 
     results = []
     seen = set()
@@ -66,46 +104,59 @@ def extract_iocs(text):
 
     def add_ioc(ioc_type, value):
         """Ajoute un IOC sans créer de doublon."""
+
         key = (ioc_type, value.lower())
 
         if key not in seen:
             seen.add(key)
+
             results.append({
                 "type": ioc_type,
                 "value": value
             })
 
     # 1. Détection des URL.
-    for match in PATTERNS["url"].finditer(text):
+    for match in PATTERNS["url"].finditer(analysis_text):
+
         value = match.group(0).rstrip(".,;:!?)]}")
 
         if value:
             add_ioc("url", value)
-            excluded_domain_spans.append(match.span())
+            excluded_domain_spans.append(
+                (match.start(), match.start() + len(value))
+            )
 
     # 2. Détection des adresses e-mail.
-    for match in PATTERNS["email"].finditer(text):
+    for match in PATTERNS["email"].finditer(analysis_text):
+
         add_ioc("email", match.group(0))
         excluded_domain_spans.append(match.span())
 
     # 3. Détection des empreintes de fichiers.
     for ioc_type in ("md5", "sha1", "sha256"):
-        for match in PATTERNS[ioc_type].finditer(text):
-            add_ioc(ioc_type, match.group(0).lower())
+
+        for match in PATTERNS[ioc_type].finditer(analysis_text):
+
+            add_ioc(
+                ioc_type,
+                match.group(0).lower()
+            )
 
     # 4. Détection des adresses IPv4.
-    for match in PATTERNS["ipv4"].finditer(text):
+    for match in PATTERNS["ipv4"].finditer(analysis_text):
+
         value = match.group(0)
 
         try:
             ipaddress.IPv4Address(value)
             add_ioc("ipv4", value)
+
         except ipaddress.AddressValueError:
-            # Ignore les adresses IPv4 invalides.
             continue
 
     # 5. Détection des domaines.
-    for match in PATTERNS["domain"].finditer(text):
+    for match in PATTERNS["domain"].finditer(analysis_text):
+
         # Évite de compter une URL ou un e-mail
         # une deuxième fois comme un domaine.
         if any(
@@ -114,18 +165,25 @@ def extract_iocs(text):
         ):
             continue
 
-        add_ioc("domain", match.group(0).lower())
+        add_ioc(
+            "domain",
+            match.group(0).lower()
+        )
 
     return results
 
 
 if __name__ == "__main__":
+
     example = """
     Un acteur affirme vendre un accès distant.
     Serveur : 192.0.2.10
     Site : https://login.example.com
     Contact : security@example.org
     Hash : d41d8cd98f00b204e9800998ecf8427e
+
+    URL désamorcée :
+    hxxps://aramex[.]qj-track-au[.]com/
     """
 
     for ioc in extract_iocs(example):

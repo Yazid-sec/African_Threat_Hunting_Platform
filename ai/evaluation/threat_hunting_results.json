@@ -53,51 +53,149 @@
             "publication_id": "PUB-001",
             "entreprise": "Industrial",
             "modele": "qwen3:4b",
-            "date_analyse": "2026-12-04T10:20:51.187705+00:00",
+            "date_analyse": "2026-12-04T21:28:13.648308+00:00",
             "statut_validation": "en_attente",
             "validation_analyste": null,
             "resultat": {
                 "pertinence_entreprise": "faible",
-                "resume_analyse": "La publication CTI indique un vendeur qui propose des identifiants VPN compromis pour accéder à une entreprise industrielle. Cependant, l'entreprise 'Industrial' opère dans le secteur de la production de pièces automobiles avec des technologies spécifiques (VPN SSL, SCADA, ERP, Ubuntu) et des fournisseurs comme ScadaManager et PreMat. La publication ne fournit pas d'informations concrètes sur les identifiants réels ou des incidents confirmés, ce qui réduit sa pertinence pour cette entreprise.",
+                "resume_analyse": "La publication CTI indique un vendeur qui propose des identifiants VPN compromis pour accéder à une entreprise industrielle. Cependant, l'entreprise 'Industrial' opère dans le secteur de la production de pièces automobiles avec des technologies spécifiques (VPN SSL, SCADA, ERP, Ubuntu) et des fournisseurs comme ScadaManager et PreMat. La publication ne fournit pas d'informations sur les identifiants réels ou des indices de compromission, ce qui réduit sa pertinence pour cette entreprise.",
                 "faits_observes": [
-                    "La publication CTI décrit un vendeur qui propose des identifiants VPN compromis pour accéder à une entreprise industrielle.",
-                    "L'entreprise 'Industrial' est active dans le secteur de la production de pièces automobiles avec des technologies incluant VPN SSL, SC.ada, ERP et Ubuntu.",
-                    "Les fournisseurs clés de l'entreprise sont ScadaManager et PreMat, qui pourraient être des cibles de l'attaque ou des vecteurs d'exploitation.",
-                    "Les données sensibles simulées incluent la facturation, les réglages des pièces et des identifiants fictifs, ce qui suggère une configuration de sécurité simulee."
+                    "La publication CTI décrit une offre de vente d'identifiants VPN compromis pour accéder à une entreprise industrielle.",
+                    "L'entreprise 'Industrial' opère dans le secteur de la production de pièces automobiles avec des technologies incluant VPN SSL, SC.ADA, ERP et Ubuntu.",
+                    "Les fournisseurs clés de l'entreprise sont ScadaManager et PreMat, qui pourraient être des cibles de l'offre de vente.",
+                    "Les données sensibles simulées incluent des identifiants fictifs, ce qui indique que l'entreprise utilise des identifiants temporaires ou testés."
                 ],
-                "hypothese": "Un compte VPN SSL a été compromis ou revendu à un vendeur qui propose des identifiants à des parties externes, permettant un accès distant non autorisé à l'infrastructure SCADA de l'entreprise.",
+                "hypothese": "Un vendeur a peut-être revendu des identifiants VPN compromis pour accéder à l'interface SCADA de supervision ou au portail VPN de l'entreprise, mais ces identifiants n'ont pas été utilisés pour accéder aux systèmes SCADA ou aux applications ERP.",
                 "techniques_mitre": [
                     {
                         "id": "T1078",
                         "nom": "Valid Accounts",
-                        "justification": "La publication indique des identifiants VPN compromis, ce qui suggère que des comptes valides ont été obtenus par des méthodes non autorisées."
+                        "justification": "L'offre de vente d'identifiants VPN compromis suggère que des comptes valides ont été compromis ou revendus, ce qui correspond à la technique T1078."
                     },
                     {
                         "id": "T1133",
                         "nom": "External Remote Services",
-                        "justification": "L'accès distant non autorisé à l'infrastructure SCADA pourrait impliquer l'utilisation d'external remote services pour accéder aux systèmes."
+                        "justification": "L'offre de vente d'identifiants VPN compromis pourrait permettre l'accès distant aux systèmes SCADA via des services externes, ce qui correspond à T1133."
                     }
                 ],
                 "pistes_recherche": [
-                    "Vérifier les connexions réseau pour détecter des accès externes non autorisés à l'infrastructure SCADA via le portail VPN.",
-                    "Analyser les logs de l'ERP pour identifier des activités suspectes liées à la facturation ou aux réglages des pièces.",
-                    "Examiner les connexions SSL pour détecter des tentatives de connexion avec des identifiants non autorisés."
+                    "Vérifier les connexions réseau pour détecter des accès externes à l'interface SCADA de supervision ou au portail VPN.",
+                    "Analyser les logs de l'application ERP pour identifier des connexions non autorisées ou des accès suspects.",
+                    "Rechercher des signes d'activité de compromission des comptes VPN (ex: connexions multiples, accès à des ressources non autorisées)."
                 ],
                 "sources_journaux": [
                     "Journaux de sécurité des systèmes SCADA",
                     "Journaux de connexion du portail VPN",
-                    "Journaux de l'ERP pour les activités de facturation"
+                    "Journaux d'activité de l'ERP"
                 ],
                 "indicateurs_recherche": [
-                    "Connexions SSL avec des identifiants non autorisés",
-                    "Activités suspectes dans l'ERP liées à la facturation",
-                    "Accès distant non autorisé à l'infrastructure SCADA"
+                    "Nombre d'accès externes à l'interface SCADA de supervision",
+                    "Activité de connexion non autorisée au portail VPN",
+                    "Signes d'activité de compromission des comptes VPN (ex: connexions multiples, accès à des ressources non autorisées)"
                 ],
                 "niveau_confiance": "faible",
                 "limites": [
-                    "La publication CTI ne fournit pas d'informations concrètes sur les identifiants réels ou des incidents confirmés, ce qui réduit la pertinence.",
-                    "L'absence d'indicateurs spécifiques dans les journaux de l'entreprise rend difficile la validation définitive.",
-                    "Les données sensibles simulées ne permettent pas de confirmer l'existence d'une menace réelle."
+                    "La publication CTI ne fournit pas d'informations sur les identifiants réels ou des indices de compromission, ce qui réduit la pertinence.",
+                    "L'entreprise utilise des identifiants fictifs pour les données sensibles, ce qui complique la détection des comptes compromis.",
+                    "Les techniques MITRE T1078 et T1133 sont basées sur des hypothèses et ne peuvent être confirmées sans données supplémentaires."
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-TG-20261204-001",
+            "entreprise": "Wavecome",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-04T22:00:45.247895+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "Le groupe Liminal Panda cible les opérateurs télécoms en Afrique et en Asie du Sud avec les outils SIGTRANslator et PingPong pour intercepter les données mobiles. Wavecome, fournisseur de réseau mobile en Maroc, Burkina Faso et Congo, est potentiellement ciblé en raison de sa présence géographique et de ses technologies de services mobiles.",
+                "faits_observes": [
+                    "Wavecome opère dans les pays ciblés par Liminal Panda (Maroc, Burkina Faso, Congo)",
+                    "Liminal Panda utilise des outils SIGTRANslator et PingPong pour intercepter les données mobiles",
+                    "Wavecome utilise des technologies de services mobiles, messagerie et Linux Ubuntu"
+                ],
+                "hypothese": "L'outil SIGTRANslator a été utilisé pour intercepter les communications mobiles de Wavecome, entraînant une tentative d'accès non autorisé au portail d'administration réseau ou à des données clients.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1078",
+                        "nom": "Valid Accounts",
+                        "justification": "L'interception des données mobiles pourrait permettre d'obtenir des identifiants de comptes valides pour accéder au portail d'administration réseau."
+                    },
+                    {
+                        "id": "T1021",
+                        "nom": "Remote Services",
+                        "justification": "L'outil SIGTRANslator pourrait être utilisé pour établir des services réseau externes pour intercepter les données mobiles de Wavecome."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des connexions réseau à l'adresse IP des serveurs de Wavecome utilisant le protocole SIGTRAN",
+                    "Analyse des logs de l'application mobile et du portail d'administration réseau pour détecter des accès non autorisés",
+                    "Recherche d'activités de phishing ciblant les employés de Wavecome via des messages de messagerie"
+                ],
+                "sources_journaux": [
+                    "Journaux de sécurité des serveurs Linux Ubuntu",
+                    "Journaux d'activité du portail d'administration réseau",
+                    "Journaux de messagerie interne"
+                ],
+                "indicateurs_recherche": [
+                    "Connexions réseau avec le protocole SIGTRAN",
+                    "Accès non autorisé au portail d'administration réseau",
+                    "Messages de phishing ciblant les employés"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "La publication CTI ne fournit pas d'indications précises sur l'utilisation des outils SIGTRANslator et PingPong par Liminal Panda",
+                    "L'absence de données sur les activités récentes de Wavecome pour valider l'hypothèse",
+                    "Les techniques MITRE T1078 et T1021 sont hypothétiques et nécessitent une vérification supplémentaire"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-CTI-20261204-001",
+            "entreprise": "Industrial",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-04T22:19:19.543716+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI identifie un domaine hameçonnage : hxxps://aramex[.]qj-track-au[.]com/ (hors filtre Afrique). Ce domaine n'est pas présent dans le profil de l'entreprise, qui opère en Maroc (MA), Burkina Faso (BF) et Benin (BN). L'entreprise utilise des technologies comme le VPN SSL, SCADA et Ubuntu, mais le domaine signalé n'est pas lié à ses fournisseurs (ScadaManager, PreMat) ou à ses applications spécifiques (interface SCADA, portail VPN, ERP). Aucun lien direct avec ses infrastructures ou données sensibles simulées n'est établi.",
+                "faits_observes": [
+                    "URL de hameçonnage signalée : hxxps://aramex[.]qj-track-au[.]com/",
+                    "Hors filtre Afrique : aucun domaine africain dans le flux aujourd'hui",
+                    "Source : OpenPhish Community Feed"
+                ],
+                "hypothese": "Il serait pertinent de rechercher si ce domaine hameçonnage a été utilisé pour cibler les identifiants VPN de l'entreprise, en particulier dans le contexte de ses fournisseurs de services (ScadaManager, PreMat) ou de ses applications de supervision SCADA, en raison de la présence de technologies comme le VPN SSL et les systèmes SCADA dans son profil.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1566",
+                        "nom": "Phishing",
+                        "justification": "La publication identifie un domaine hameçonnage (URL de phishing) qui pourrait être utilisé pour cibler les identifiants VPN de l'entreprise, en particulier dans le contexte de ses technologies de VPN SSL et de SCADA."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des connexions VPN récentes pour détecter des tentatives d'accès à des identifiants VPN",
+                    "Analyse des journaux d'authentification pour identifier des connexions suspectes liées aux identifiants VPN",
+                    "Recherche d'activités de phishing ciblant les systèmes SCADA via les fournisseurs ScadaManager ou PreMat"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification des systèmes VPN",
+                    "Journaux des applications SCADA",
+                    "Journaux des fournisseurs ScadaManager et PreMat"
+                ],
+                "indicateurs_recherche": [
+                    "https://aramex.qj-track-au.com/"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "Aucun lien direct entre le domaine signalé et les fournisseurs ou applications spécifiques de l'entreprise",
+                    "Aucune preuve de compromission des identifiants VPN ou des systèmes SCADA",
+                    "Le domaine hameçonnage n'est pas présent dans les pays ou secteurs ciblés de l'entreprise (MA, BF, BN)",
+                    "Aucun indicateur de compromission direct pour les systèmes SCADA ou les identifiants VPN n'est disponible"
                 ],
                 "techniques_rejetees": []
             }
