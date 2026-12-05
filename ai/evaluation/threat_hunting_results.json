@@ -1,0 +1,206 @@
+{
+    "results": [
+        {
+            "publication_id": "PUB-001",
+            "entreprise": "Wavecome",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-02T09:46:48.371799+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI décrit un vendeur qui propose des identifiants VPN compromis pour accéder à une entreprise industrielle. Wavecomme, en tant que fournisseur de réseau mobile, utilise des technologies comme Linux Ubuntu et des services mobiles, ce qui rend la publication peu pertinente pour son environnement spécifique. Les technologies mentionnées (VPN) ne correspondent pas directement aux technologies de l'entreprise (services mobiles, messagerie, Linux Ubuntu), et le secteur industriel de la publication ne correspond pas au secteur télécom de Wavecomme.",
+                "faits_observes": [
+                    "La publication CTI décrit un vendeur proposant des identifiants VPN compromis pour accéder à une entreprise industrielle.",
+                    "Wavecomme est une entreprise de télécommunications fournissant des réseaux mobiles dans les pays MA, BF et CD.",
+                    "Wavecomme utilise des technologies comme Linux Ubuntu, services mobiles et messagerie, sans mention de VPN dans les technologies spécifiques.",
+                    "Le secteur de Wavecomme est le télécom, pas l'industrie, ce qui éloigne la publication CTI de son contexte."
+                ],
+                "hypothese": "Un vendeur pourrait proposer des identifiants VPN compromis pour accéant à des systèmes de Wavecomme, même si l'entreprise n'utilise pas de VPN traditionnels, en exploitant des services mobiles ou des infrastructures réseau pour créer un accès distant.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1078",
+                        "nom": "Valid Accounts",
+                        "justification": "L'offre de vente d'identifiants compromis suggère que des comptes valides pourraient être utilisés pour accéder à des systèmes, même si l'entreprise n'utilise pas de VPN traditionnels."
+                    },
+                    {
+                        "id": "T1133",
+                        "nom": "External Remote Services",
+                        "justification": "L'offre de vente d'identifiants pour accès distant pourrait impliquer l'utilisation d'external remote services pour accéder à des systèmes de Wavecomme."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérifier si des comptes utilisant des identifiants de test sont utilisés pour accéder à des systèmes de Wavecomme via des services externes.",
+                    "Analyser les accès à distance aux systèmes de gestion réseau (portail d'administration) avec des identifiants non autorisés."
+                ],
+                "sources_journaux": [
+                    "Journaux de sécurité des systèmes de gestion réseau (portail d'administration)",
+                    "Journaux de connexion des services mobiles"
+                ],
+                "indicateurs_recherche": [
+                    "Accès non autorisé à des portails d'administration réseau avec des identifiants de test",
+                    "Utilisation de comptes valides pour accéder à des services externes"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "La publication CTI ne mentionne pas de technologies spécifiques à Wavecomme (VPN), donc l'hypothèse est basée sur une interprétation.",
+                    "L'entreprise n'utilise pas de VPN traditionnels, donc l'hypothèse d'accès via des identifiants compromis est moins pertinente."
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "PUB-001",
+            "entreprise": "Industrial",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-04T21:28:13.648308+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI indique un vendeur qui propose des identifiants VPN compromis pour accéder à une entreprise industrielle. Cependant, l'entreprise 'Industrial' opère dans le secteur de la production de pièces automobiles avec des technologies spécifiques (VPN SSL, SCADA, ERP, Ubuntu) et des fournisseurs comme ScadaManager et PreMat. La publication ne fournit pas d'informations sur les identifiants réels ou des indices de compromission, ce qui réduit sa pertinence pour cette entreprise.",
+                "faits_observes": [
+                    "La publication CTI décrit une offre de vente d'identifiants VPN compromis pour accéder à une entreprise industrielle.",
+                    "L'entreprise 'Industrial' opère dans le secteur de la production de pièces automobiles avec des technologies incluant VPN SSL, SC.ADA, ERP et Ubuntu.",
+                    "Les fournisseurs clés de l'entreprise sont ScadaManager et PreMat, qui pourraient être des cibles de l'offre de vente.",
+                    "Les données sensibles simulées incluent des identifiants fictifs, ce qui indique que l'entreprise utilise des identifiants temporaires ou testés."
+                ],
+                "hypothese": "Un vendeur a peut-être revendu des identifiants VPN compromis pour accéder à l'interface SCADA de supervision ou au portail VPN de l'entreprise, mais ces identifiants n'ont pas été utilisés pour accéder aux systèmes SCADA ou aux applications ERP.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1078",
+                        "nom": "Valid Accounts",
+                        "justification": "L'offre de vente d'identifiants VPN compromis suggère que des comptes valides ont été compromis ou revendus, ce qui correspond à la technique T1078."
+                    },
+                    {
+                        "id": "T1133",
+                        "nom": "External Remote Services",
+                        "justification": "L'offre de vente d'identifiants VPN compromis pourrait permettre l'accès distant aux systèmes SCADA via des services externes, ce qui correspond à T1133."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérifier les connexions réseau pour détecter des accès externes à l'interface SCADA de supervision ou au portail VPN.",
+                    "Analyser les logs de l'application ERP pour identifier des connexions non autorisées ou des accès suspects.",
+                    "Rechercher des signes d'activité de compromission des comptes VPN (ex: connexions multiples, accès à des ressources non autorisées)."
+                ],
+                "sources_journaux": [
+                    "Journaux de sécurité des systèmes SCADA",
+                    "Journaux de connexion du portail VPN",
+                    "Journaux d'activité de l'ERP"
+                ],
+                "indicateurs_recherche": [
+                    "Nombre d'accès externes à l'interface SCADA de supervision",
+                    "Activité de connexion non autorisée au portail VPN",
+                    "Signes d'activité de compromission des comptes VPN (ex: connexions multiples, accès à des ressources non autorisées)"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "La publication CTI ne fournit pas d'informations sur les identifiants réels ou des indices de compromission, ce qui réduit la pertinence.",
+                    "L'entreprise utilise des identifiants fictifs pour les données sensibles, ce qui complique la détection des comptes compromis.",
+                    "Les techniques MITRE T1078 et T1133 sont basées sur des hypothèses et ne peuvent être confirmées sans données supplémentaires."
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-TG-20261204-001",
+            "entreprise": "Wavecome",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-04T22:00:45.247895+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "Le groupe Liminal Panda cible les opérateurs télécoms en Afrique et en Asie du Sud avec les outils SIGTRANslator et PingPong pour intercepter les données mobiles. Wavecome, fournisseur de réseau mobile en Maroc, Burkina Faso et Congo, est potentiellement ciblé en raison de sa présence géographique et de ses technologies de services mobiles.",
+                "faits_observes": [
+                    "Wavecome opère dans les pays ciblés par Liminal Panda (Maroc, Burkina Faso, Congo)",
+                    "Liminal Panda utilise des outils SIGTRANslator et PingPong pour intercepter les données mobiles",
+                    "Wavecome utilise des technologies de services mobiles, messagerie et Linux Ubuntu"
+                ],
+                "hypothese": "L'outil SIGTRANslator a été utilisé pour intercepter les communications mobiles de Wavecome, entraînant une tentative d'accès non autorisé au portail d'administration réseau ou à des données clients.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1078",
+                        "nom": "Valid Accounts",
+                        "justification": "L'interception des données mobiles pourrait permettre d'obtenir des identifiants de comptes valides pour accéder au portail d'administration réseau."
+                    },
+                    {
+                        "id": "T1021",
+                        "nom": "Remote Services",
+                        "justification": "L'outil SIGTRANslator pourrait être utilisé pour établir des services réseau externes pour intercepter les données mobiles de Wavecome."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des connexions réseau à l'adresse IP des serveurs de Wavecome utilisant le protocole SIGTRAN",
+                    "Analyse des logs de l'application mobile et du portail d'administration réseau pour détecter des accès non autorisés",
+                    "Recherche d'activités de phishing ciblant les employés de Wavecome via des messages de messagerie"
+                ],
+                "sources_journaux": [
+                    "Journaux de sécurité des serveurs Linux Ubuntu",
+                    "Journaux d'activité du portail d'administration réseau",
+                    "Journaux de messagerie interne"
+                ],
+                "indicateurs_recherche": [
+                    "Connexions réseau avec le protocole SIGTRAN",
+                    "Accès non autorisé au portail d'administration réseau",
+                    "Messages de phishing ciblant les employés"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "La publication CTI ne fournit pas d'indications précises sur l'utilisation des outils SIGTRANslator et PingPong par Liminal Panda",
+                    "L'absence de données sur les activités récentes de Wavecome pour valider l'hypothèse",
+                    "Les techniques MITRE T1078 et T1021 sont hypothétiques et nécessitent une vérification supplémentaire"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-CTI-20261204-001",
+            "entreprise": "Industrial",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-04T22:19:19.543716+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI identifie un domaine hameçonnage : hxxps://aramex[.]qj-track-au[.]com/ (hors filtre Afrique). Ce domaine n'est pas présent dans le profil de l'entreprise, qui opère en Maroc (MA), Burkina Faso (BF) et Benin (BN). L'entreprise utilise des technologies comme le VPN SSL, SCADA et Ubuntu, mais le domaine signalé n'est pas lié à ses fournisseurs (ScadaManager, PreMat) ou à ses applications spécifiques (interface SCADA, portail VPN, ERP). Aucun lien direct avec ses infrastructures ou données sensibles simulées n'est établi.",
+                "faits_observes": [
+                    "URL de hameçonnage signalée : hxxps://aramex[.]qj-track-au[.]com/",
+                    "Hors filtre Afrique : aucun domaine africain dans le flux aujourd'hui",
+                    "Source : OpenPhish Community Feed"
+                ],
+                "hypothese": "Il serait pertinent de rechercher si ce domaine hameçonnage a été utilisé pour cibler les identifiants VPN de l'entreprise, en particulier dans le contexte de ses fournisseurs de services (ScadaManager, PreMat) ou de ses applications de supervision SCADA, en raison de la présence de technologies comme le VPN SSL et les systèmes SCADA dans son profil.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1566",
+                        "nom": "Phishing",
+                        "justification": "La publication identifie un domaine hameçonnage (URL de phishing) qui pourrait être utilisé pour cibler les identifiants VPN de l'entreprise, en particulier dans le contexte de ses technologies de VPN SSL et de SCADA."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des connexions VPN récentes pour détecter des tentatives d'accès à des identifiants VPN",
+                    "Analyse des journaux d'authentification pour identifier des connexions suspectes liées aux identifiants VPN",
+                    "Recherche d'activités de phishing ciblant les systèmes SCADA via les fournisseurs ScadaManager ou PreMat"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification des systèmes VPN",
+                    "Journaux des applications SCADA",
+                    "Journaux des fournisseurs ScadaManager et PreMat"
+                ],
+                "indicateurs_recherche": [
+                    "https://aramex.qj-track-au.com/"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "Aucun lien direct entre le domaine signalé et les fournisseurs ou applications spécifiques de l'entreprise",
+                    "Aucune preuve de compromission des identifiants VPN ou des systèmes SCADA",
+                    "Le domaine hameçonnage n'est pas présent dans les pays ou secteurs ciblés de l'entreprise (MA, BF, BN)",
+                    "Aucun indicateur de compromission direct pour les systèmes SCADA ou les identifiants VPN n'est disponible"
+                ],
+                "techniques_rejetees": []
+            }
+        }
+    ],
+    "module": "BF-16",
+    "description": "Génération locale d'hypothèses de Threat Hunting avec validation humaine obligatoire."
+}

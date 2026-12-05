@@ -1,11 +1,16 @@
-entreprise: Wavecome
+﻿entreprise: Wavecome
 fictive: true
 secteur: télécommunications
 sous_secteur: fournisseur de réseau mobile
-pays: [MA, BF, CD]
+pays:
+  - MA
+  - BF
+  - CD
 taille_employes: 2000
-domaines: [wavecome.lab]
-marques: [Wavecome]
+domaines:
+  - wavecome.lab
+marques:
+  - Wavecome
 applications:
   - site web
   - application mobile
@@ -18,8 +23,12 @@ utilisateurs:
   nombre: 25
   profils_sensibles: [direction, administrateurs réseau]
   horaires: "08:00-17:00"
-fournisseurs: [ElecManager]
-donnees_sensibles_simulees: [données clients, localisation, identifiants de comptes de test]
+fournisseurs:
+  - ElecManager
+donnees_sensibles_simulees:
+  - données clients
+  - localisation
+  - identifiants de comptes de test
 scenarios_prioritaires:
   - accès suspect aux données clients
   - hameçonnage ciblant les employés
