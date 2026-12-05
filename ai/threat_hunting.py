@@ -68,20 +68,63 @@ ATTACK_CATALOG = {
 # CHARGEMENT DES DONNEES
 # ============================================================
 
-def load_publications():
-    publications = []
 
-    with open(DATASET_PATH, "r", encoding="utf-8-sig") as file:
-        for line_number, line in enumerate(file, start=1):
-            if not line.strip():
-                continue
+def load_publications(source_path=None):
+    """
+    Charge les publications depuis :
+    - un fichier JSONL (format du dataset interne)
+    - un fichier JSON (format de l'export des collectes réelles)
+    """
 
+    file_path = Path(source_path) if source_path else DATASET_PATH
+
+    if not file_path.is_absolute():
+        file_path = ROOT_DIR / file_path
+
+    if not file_path.exists():
+        raise FileNotFoundError(
+            f"Fichier de publications introuvable : {file_path}"
+        )
+
+    print(f"Fichier utilisé : {file_path}")
+
+    with open(file_path, "r", encoding="utf-8-sig") as file:
+
+        # Format JSON : une liste contenant plusieurs collectes
+        if file_path.suffix.lower() == ".json":
             try:
-                publications.append(json.loads(line))
+                publications = json.load(file)
             except json.JSONDecodeError as error:
                 raise ValueError(
-                    f"Erreur JSON ligne {line_number} : {error}"
+                    f"Erreur dans le fichier JSON : {error}"
                 )
+
+            if not isinstance(publications, list):
+                raise ValueError(
+                    "Le fichier JSON doit contenir une liste de publications."
+                )
+
+        # Format JSONL : une publication par ligne
+        else:
+            publications = []
+
+            for line_number, line in enumerate(file, start=1):
+                if not line.strip():
+                    continue
+
+                try:
+                    publications.append(json.loads(line))
+                except json.JSONDecodeError as error:
+                    raise ValueError(
+                        f"Erreur JSON ligne {line_number} : {error}"
+                    )
+
+    if not all(isinstance(item, dict) for item in publications):
+        raise ValueError(
+            "Chaque publication doit être représentée par un objet JSON."
+        )
+
+    print(f"Publications chargées : {len(publications)}")
 
     return publications
 
@@ -139,21 +182,91 @@ def build_profile_context(profile):
     return context
 
 
+
 def build_publication_context(publication):
+    """
+    Normalise les différents formats de publications
+    pour fournir un contexte homogène à Qwen3.
+    """
+
+    entities = publication.get("entities") or {}
+
+    if not isinstance(entities, dict):
+        entities = {}
+
+    source = publication.get("source")
+
+    if isinstance(source, dict):
+        source_context = source
+    else:
+        source_context = {
+            "nom": publication.get("source_nom", source),
+            "url": publication.get("source_url")
+        }
+
     return {
         "id": publication.get("id"),
-        "texte": publication.get("text", ""),
-        "categorie": publication.get("label", "inconnu"),
-        "pays": publication.get("entities", {}).get("countries", []),
-        "secteurs": publication.get("entities", {}).get("sectors", []),
-        "technologies": publication.get("entities", {}).get("technologies", []),
+
+        "texte": (
+            publication.get("text")
+            or publication.get("resume")
+            or publication.get("description")
+            or ""
+        ),
+
+        "categorie": (
+            publication.get("label")
+            or publication.get("famille_source")
+            or "inconnu"
+        ),
+
+        "pays": entities.get("countries", publication.get("pays", [])),
+
+        "secteurs": entities.get("sectors", publication.get("secteurs", [])),
+
+        "technologies": entities.get(
+            "technologies",
+            publication.get("technologies", [])
+        ),
+
         "iocs": publication.get("iocs", []),
-        "source": publication.get("source"),
-        "statut": publication.get(
-            "status",
-            "simule" if publication.get("simulated") else "non_precise"
+
+        "source": source_context,
+
+        "statut": (
+            publication.get("status")
+            or publication.get("statut")
+            or (
+                "simule"
+                if publication.get("simulated")
+                else "non_precise"
+            )
+        ),
+
+        "niveau": publication.get("niveau"),
+
+        "date_collecte": publication.get("date_collecte"),
+
+        "collecte_par": publication.get("collecte_par"),
+
+        "fiabilite_source": (
+            publication.get("cotation_amiraute")
+            or publication.get("admiralty")
+        ),
+
+        "tlp": publication.get("tlp"),
+
+        "client_concerne": (
+            publication.get("client_concerne")
+            or publication.get("client")
+        ),
+
+        "actif_concerne": (
+            publication.get("actif_concerne")
+            or publication.get("asset")
         )
     }
+
 
 
 
@@ -758,6 +871,7 @@ def display_result(record):
 # POINT D'ENTREE
 # ============================================================
 
+
 def main():
     parser = argparse.ArgumentParser(
         description="BF-16 - Threat Hunting assisté par IA locale"
@@ -765,8 +879,20 @@ def main():
 
     parser.add_argument(
         "--id",
-        required=True,
-        help="Identifiant de la publication, exemple PUB-001"
+        required=False,
+        help="Identifiant de la publication à analyser"
+    )
+
+    parser.add_argument(
+        "--source",
+        required=False,
+        help="Chemin du fichier JSON ou JSONL à analyser"
+    )
+
+    parser.add_argument(
+        "--all",
+        action="store_true",
+        help="Analyser toutes les publications du fichier"
     )
 
     parser.add_argument(
@@ -778,21 +904,34 @@ def main():
 
     args = parser.parse_args()
 
+    if args.all and args.id:
+        parser.error("--all et --id ne peuvent pas être utilisés ensemble.")
+
+    if not args.all and not args.id:
+        parser.error("Tu dois préciser --id ou --all.")
+
     print("=" * 65)
     print("INITIALISATION DU MODULE BF-16")
     print("=" * 65)
 
-    print("\nChargement du dataset...")
-    publications = load_publications()
+    print("\nChargement des publications...")
 
-    publication = find_publication(
-        publications,
-        args.id
+    publications = load_publications(args.source)
+
+    if args.all:
+        selected_publications = publications
+    else:
+        selected_publications = [
+            find_publication(publications, args.id)
+        ]
+
+    print(
+        f"\nNombre de publications à analyser : "
+        f"{len(selected_publications)}"
     )
 
-    print(f"Publication trouvée : {args.id}")
-
     print("\nChargement du profil...")
+
     profile = load_profile(args.profile)
 
     print(
@@ -802,17 +941,50 @@ def main():
     print("\nVérification de la disponibilité du modèle...")
     print(f"Modèle utilisé : {MODEL_NAME}")
 
-    record = analyze_publication(
-        publication,
-        profile,
-        args.profile
-    )
+    successful = 0
+    failed = 0
 
-    display_result(record)
+    for index, publication in enumerate(selected_publications, start=1):
 
-    output = export_result(record)
+        publication_id = publication.get("id", "sans_identifiant")
 
-    print(f"\nRésultat exporté : {output}")
+        print("\n" + "#" * 65)
+        print(
+            f"ANALYSE {index}/{len(selected_publications)}"
+        )
+        print(f"Publication : {publication_id}")
+        print("#" * 65)
+
+        try:
+            record = analyze_publication(
+                publication,
+                profile,
+                args.profile
+            )
+
+            display_result(record)
+
+            output = export_result(record)
+
+            print(f"\nRésultat exporté : {output}")
+
+            successful += 1
+
+        except Exception as error:
+            failed += 1
+
+            print(f"\nERREUR sur {publication_id} : {error}")
+
+    print("\n" + "=" * 65)
+    print("BILAN DES ANALYSES BF-16")
+    print("=" * 65)
+
+    print(f"Publications sélectionnées : {len(selected_publications)}")
+    print(f"Analyses réussies : {successful}")
+    print(f"Analyses échouées : {failed}")
+    print(f"Profil utilisé : {args.profile}")
+
+    print(f"\nRésultats disponibles dans : {OUTPUT_PATH}")
 
 
 if __name__ == "__main__":
