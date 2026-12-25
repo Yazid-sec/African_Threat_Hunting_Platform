@@ -2,7 +2,7 @@ entreprise: Industrial
 fictive: true
 secteur: industrie
 sous_secteur: production de pièces automobiles
-pays: [MA, BF, BN]
+pays: [MA, BF, BJ]
 taille_employes: 700
 domaines: [industrial.lab]
 marques: [Industrial]
