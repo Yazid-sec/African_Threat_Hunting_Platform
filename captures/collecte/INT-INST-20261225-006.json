@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261225-006",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "79b744536845f6e23cd7303cb343ea7abbb1958ef000acd43a648fda0aa03e2e",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : OFFIS DCMTK. View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 Vulnerabilities Out-of-bounds Read, Allocation of Resources Without Limits or Throttling Ba",
+  "ioc_defang": [],
+  "details": {
+    "titre": "OFFIS DCMTK",
+    "extrait_sanitise": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 Vulnerabilities Out-of-bounds Read, Allocation of Resources Without Limits or Throttling Background Critical Infrastructure Sectors: Healthcare and Pub"
+  }
+}

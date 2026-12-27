@@ -1,0 +1,154 @@
+{
+  "date_execution": "2026-12-26T13:31:49+01:00",
+  "objectif_elements_uniques": 50,
+  "elements_uniques_collectes": 0,
+  "objectif_atteint": false,
+  "export_fiches": null,
+  "sources": [
+    {
+      "nom": "OpenPhish",
+      "resultat": "échec"
+    },
+    {
+      "nom": "CISA KEV",
+      "resultat": "échec"
+    },
+    {
+      "nom": "CISA Cybersecurity Advisories",
+      "resultat": "échec"
+    },
+    {
+      "nom": "Help Net Security",
+      "resultat": "échec"
+    },
+    {
+      "nom": "BleepingComputer",
+      "resultat": "échec"
+    },
+    {
+      "nom": "The Hacker News",
+      "resultat": "échec"
+    },
+    {
+      "nom": "Dark Reading",
+      "resultat": "échec"
+    },
+    {
+      "nom": "SecurityWeek",
+      "resultat": "échec"
+    },
+    {
+      "nom": "Krebs on Security",
+      "resultat": "échec"
+    },
+    {
+      "nom": "Cisco Talos",
+      "resultat": "échec"
+    },
+    {
+      "nom": "Unit 42 Palo Alto",
+      "resultat": "échec"
+    },
+    {
+      "nom": "Google Threat Intelligence",
+      "resultat": "échec"
+    },
+    {
+      "nom": "Microsoft Security Blog",
+      "resultat": "échec"
+    },
+    {
+      "nom": "Securelist",
+      "resultat": "échec"
+    },
+    {
+      "nom": "WeLiveSecurity ESET",
+      "resultat": "échec"
+    },
+    {
+      "nom": "Check Point Research",
+      "resultat": "échec"
+    },
+    {
+      "nom": "Sophos Threat Research",
+      "resultat": "échec"
+    },
+    {
+      "nom": "SentinelLabs",
+      "resultat": "échec"
+    },
+    {
+      "nom": "Project Zero Google",
+      "resultat": "échec"
+    },
+    {
+      "nom": "SANS Internet Storm Center",
+      "resultat": "échec"
+    },
+    {
+      "nom": "Malwarebytes Labs",
+      "resultat": "échec"
+    },
+    {
+      "nom": "AWS Security Blog",
+      "resultat": 0
+    },
+    {
+      "nom": "The Record",
+      "resultat": "échec"
+    },
+    {
+      "nom": "CyberScoop",
+      "resultat": "échec"
+    },
+    {
+      "nom": "Ars Technica Security",
+      "resultat": 0
+    },
+    {
+      "nom": "The Register Security",
+      "resultat": "échec"
+    },
+    {
+      "nom": "Security Affairs",
+      "resultat": "échec"
+    },
+    {
+      "nom": "Infosecurity Magazine",
+      "resultat": "échec"
+    },
+    {
+      "nom": "Shodan InternetDB (enrichissement)",
+      "resultat": 0
+    }
+  ],
+  "erreurs": [
+    "OpenPhish: ConnectionError: HTTPSConnectionPool(host='www.openphish.com', port=443): Max retries exceeded with url: /feed.txt (Caused by NameResolutionError(\"HTTPSConnection(host='www.openphish.com', port=443): Failed to resolve 'www.openphish.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "CISA KEV: ConnectionError: HTTPSConnectionPool(host='www.cisa.gov', port=443): Max retries exceeded with url: /sites/default/files/feeds/known_exploited_vulnerabilities.json (Caused by NameResolutionError(\"HTTPSConnection(host='www.cisa.gov', port=443): Failed to resolve 'www.cisa.gov' ([Errno 11001] getaddrinfo failed)\"))",
+    "CISA Cybersecurity Advisories: ConnectionError: HTTPSConnectionPool(host='www.cisa.gov', port=443): Max retries exceeded with url: /cybersecurity-advisories/all.xml (Caused by NameResolutionError(\"HTTPSConnection(host='www.cisa.gov', port=443): Failed to resolve 'www.cisa.gov' ([Errno 11001] getaddrinfo failed)\"))",
+    "Help Net Security: ConnectionError: HTTPSConnectionPool(host='www.helpnetsecurity.com', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.helpnetsecurity.com', port=443): Failed to resolve 'www.helpnetsecurity.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "BleepingComputer: ConnectionError: HTTPSConnectionPool(host='www.bleepingcomputer.com', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.bleepingcomputer.com', port=443): Failed to resolve 'www.bleepingcomputer.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "The Hacker News: ConnectionError: HTTPSConnectionPool(host='feeds.feedburner.com', port=443): Max retries exceeded with url: /TheHackersNews (Caused by NameResolutionError(\"HTTPSConnection(host='feeds.feedburner.com', port=443): Failed to resolve 'feeds.feedburner.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "Dark Reading: ConnectionError: HTTPSConnectionPool(host='www.darkreading.com', port=443): Max retries exceeded with url: /rss.xml (Caused by NameResolutionError(\"HTTPSConnection(host='www.darkreading.com', port=443): Failed to resolve 'www.darkreading.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "SecurityWeek: ConnectionError: HTTPSConnectionPool(host='www.securityweek.com', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.securityweek.com', port=443): Failed to resolve 'www.securityweek.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "Krebs on Security: ConnectionError: HTTPSConnectionPool(host='krebsonsecurity.com', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='krebsonsecurity.com', port=443): Failed to resolve 'krebsonsecurity.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "Cisco Talos: ConnectionError: HTTPSConnectionPool(host='blog.talosintelligence.com', port=443): Max retries exceeded with url: /rss/ (Caused by NameResolutionError(\"HTTPSConnection(host='blog.talosintelligence.com', port=443): Failed to resolve 'blog.talosintelligence.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "Unit 42 Palo Alto: ConnectionError: HTTPSConnectionPool(host='unit42.paloaltonetworks.com', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='unit42.paloaltonetworks.com', port=443): Failed to resolve 'unit42.paloaltonetworks.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "Google Threat Intelligence: ConnectionError: HTTPSConnectionPool(host='cloudblog.withgoogle.com', port=443): Max retries exceeded with url: /topics/threat-intelligence/rss/ (Caused by NameResolutionError(\"HTTPSConnection(host='cloudblog.withgoogle.com', port=443): Failed to resolve 'cloudblog.withgoogle.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "Microsoft Security Blog: ConnectionError: HTTPSConnectionPool(host='www.microsoft.com', port=443): Max retries exceeded with url: /en-us/security/blog/feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.microsoft.com', port=443): Failed to resolve 'www.microsoft.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "Securelist: ConnectionError: HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='securelist.com', port=443): Failed to resolve 'securelist.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "WeLiveSecurity ESET: ConnectionError: HTTPSConnectionPool(host='www.welivesecurity.com', port=443): Max retries exceeded with url: /en/rss/feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.welivesecurity.com', port=443): Failed to resolve 'www.welivesecurity.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "Check Point Research: ConnectionError: HTTPSConnectionPool(host='research.checkpoint.com', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='research.checkpoint.com', port=443): Failed to resolve 'research.checkpoint.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "Sophos Threat Research: ConnectionError: HTTPSConnectionPool(host='www.sophos.com', port=443): Max retries exceeded with url: /en-us/category/threat-research/feed (Caused by NameResolutionError(\"HTTPSConnection(host='www.sophos.com', port=443): Failed to resolve 'www.sophos.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "SentinelLabs: ConnectionError: HTTPSConnectionPool(host='www.sentinelone.com', port=443): Max retries exceeded with url: /labs/feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.sentinelone.com', port=443): Failed to resolve 'www.sentinelone.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "Project Zero Google: ConnectionError: HTTPSConnectionPool(host='projectzero.google', port=443): Max retries exceeded with url: /feed.xml (Caused by NameResolutionError(\"HTTPSConnection(host='projectzero.google', port=443): Failed to resolve 'projectzero.google' ([Errno 11001] getaddrinfo failed)\"))",
+    "SANS Internet Storm Center: ConnectionError: HTTPSConnectionPool(host='isc.sans.edu', port=443): Max retries exceeded with url: /rssfeed.xml (Caused by NameResolutionError(\"HTTPSConnection(host='isc.sans.edu', port=443): Failed to resolve 'isc.sans.edu' ([Errno 11001] getaddrinfo failed)\"))",
+    "Malwarebytes Labs: ConnectionError: HTTPSConnectionPool(host='www.malwarebytes.com', port=443): Max retries exceeded with url: /blog/feed/index.xml (Caused by NameResolutionError(\"HTTPSConnection(host='www.malwarebytes.com', port=443): Failed to resolve 'www.malwarebytes.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "The Record: ConnectionError: HTTPSConnectionPool(host='therecord.media', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError(\"HTTPSConnection(host='therecord.media', port=443): Failed to resolve 'therecord.media' ([Errno 11001] getaddrinfo failed)\"))",
+    "CyberScoop: ConnectionError: HTTPSConnectionPool(host='cyberscoop.com', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='cyberscoop.com', port=443): Failed to resolve 'cyberscoop.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "The Register Security: ConnectionError: HTTPSConnectionPool(host='www.theregister.com', port=443): Max retries exceeded with url: /security/headlines.atom (Caused by NameResolutionError(\"HTTPSConnection(host='www.theregister.com', port=443): Failed to resolve 'www.theregister.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "Security Affairs: ConnectionError: HTTPSConnectionPool(host='securityaffairs.com', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError(\"HTTPSConnection(host='securityaffairs.com', port=443): Failed to resolve 'securityaffairs.com' ([Errno 11002] getaddrinfo failed)\"))",
+    "Infosecurity Magazine: ConnectionError: HTTPSConnectionPool(host='www.infosecurity-magazine.com', port=443): Max retries exceeded with url: /rss/news/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.infosecurity-magazine.com', port=443): Failed to resolve 'www.infosecurity-magazine.com' ([Errno 11002] getaddrinfo failed)\"))"
+  ],
+  "note": "Le volume dépend des publications réellement disponibles et des filtres de pertinence; aucun élément n'est fabriqué."
+}

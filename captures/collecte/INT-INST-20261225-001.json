@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261225-001",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "37c9e6241a035e42d493608ede34f8b6d5f20f2a16b5689107f132d6bd6ef6aa",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : DPS Telecom NetGuardian832-G5. View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745",
+  "ioc_defang": [],
+  "details": {
+    "titre": "DPS Telecom NetGuardian832-G5",
+    "extrait_sanitise": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469, CVE-2026"
+  }
+}

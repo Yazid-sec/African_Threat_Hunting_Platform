@@ -1,0 +1,40 @@
+{
+  "id": "INT-SA-20261225-014",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.64.147.209",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "74e0b2ead4c2136d09d7f1df368278cedc9fe8faa7045d8c1b93080893f13375",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine io-docs--trzor.gitbook.io : 172.64.147.209; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]64[.]147[.]209"
+    },
+    {
+      "type": "domain",
+      "valeur": "io-docs--trzor[.]gitbook[.]io"
+    }
+  ],
+  "details": {
+    "adresse": "172.64.147.209",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-008",
+  "source_nom": "Google Threat Intelligence",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "9e91e1f4bfec67c1300cca679caea065b25e8118fa887321eefeb8e0e85fe607",
+  "resume_sanitise": "Publication de Google Threat Intelligence : COLD RELIC: A Case Study in Impersonation and Compromise. Written by: Josh Murchie, John Wolfram, Joseph Spero, Peter Ukhanov, Fernando Tomlinson, Jr., Wesley Shields Introduction Over the past year, Mandiant has responded to a series of linked intrusions demonstrating how Russian cyber espionage group COLD RELIC (formerly tracked as COLDRIVER and UNC4057; also known as Star Blizzard, Callisto, and Gossamer Bear) turns a single cloud compromise into a ",
+  "ioc_defang": [],
+  "details": {
+    "titre": "COLD RELIC: A Case Study in Impersonation and Compromise",
+    "extrait_sanitise": "Written by: Josh Murchie, John Wolfram, Joseph Spero, Peter Ukhanov, Fernando Tomlinson, Jr., Wesley Shields Introduction Over the past year, Mandiant has responded to a series of linked intrusions demonstrating how Russian cyber espionage group COLD RELIC (formerly tracked as COLDRIVER and UNC4057; also known as Star Blizzard, Callisto, and Gossamer Bear) turns a single cloud compromise into a springboard for ongoing third party compromise and espionage. Most recently, Mandiant investigated a 2"
+  }
+}

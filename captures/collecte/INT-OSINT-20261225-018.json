@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-018",
+  "source_nom": "Google Threat Intelligence",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/financially-motivated-threat-actor-breeze-comet-targets-brazil/",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "7eed14c098e7775108a04663d5310fe8775e7df77520332f078aed83706bb837",
+  "resume_sanitise": "Publication de Google Threat Intelligence : Financially Motivated Threat Actor BREEZE COMET Targets Brazil. Introduction Beginning in 2024 Mandiant investigated a string of compromises affecting Brazilian financial services, retail, and eCommerce organizations. Google Threat Intelligence Group (GTIG) tracks this activity as BREEZE COMET (formerly UNC5669), a financially motivated threat actor specializing in manipulating payment systems and banking software in Brazil to conduct fraudulent transf",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Financially Motivated Threat Actor BREEZE COMET Targets Brazil",
+    "extrait_sanitise": "Introduction Beginning in 2024 Mandiant investigated a string of compromises affecting Brazilian financial services, retail, and eCommerce organizations. Google Threat Intelligence Group (GTIG) tracks this activity as BREEZE COMET (formerly UNC5669), a financially motivated threat actor specializing in manipulating payment systems and banking software in Brazil to conduct fraudulent transfers. This activity overlaps with operations publicly reported as Plump Spider and SHADOW-AETHER-064 . In thi"
+  }
+}

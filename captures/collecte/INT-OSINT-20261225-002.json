@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-002",
+  "source_nom": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "a89bd3ee0134458df397e24c237ca55e2e2d4fc242f530f69ba6ba89e1208d09",
+  "resume_sanitise": "Publication de The Hacker News : Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets. A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supp",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+    "extrait_sanitise": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,"
+  }
+}

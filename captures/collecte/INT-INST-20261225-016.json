@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261225-016",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "82c1c4d08f6da2911cb23fb0b15c2887414824d72655a99cf84353729b48db61",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : Siemens WIBU CodeMeter Runtime. View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS n",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Siemens WIBU CodeMeter Runtime",
+    "extrait_sanitise": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81"
+  }
+}

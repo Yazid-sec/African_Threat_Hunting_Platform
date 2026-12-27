@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261225-008",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "4c1aea91918616fa215ed28e3532c9b3029fbd4feb75f3a5c6e31590edf4de99",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : Netis Systems MW5360. View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE-2026-144285) CVSS Vendor Equipment v3 10 Netis Systems MW5360 Router 1 Vulnerability Hidden Functionality Background Critical Infr",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Netis Systems MW5360",
+    "extrait_sanitise": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE-2026-144285) CVSS Vendor Equipment v3 10 Netis Systems MW5360 Router 1 Vulnerability Hidden Functionality Background Critical Infrastructure Sectors: Commercial Facilities, Information Technology Cou"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261225-003",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "2b3bab5fb45d6dc7423f201dc224306b92ac55daec0d5155938015df9f6fd5b6",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : Tenda Technology Co. HG15. View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT <=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410) CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda HG15 AX1500 W",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Tenda Technology Co. HG15",
+    "extrait_sanitise": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT <=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410) CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT 2 Vulnerabilities Use of Hard-coded Credentials, Hidden"
+  }
+}

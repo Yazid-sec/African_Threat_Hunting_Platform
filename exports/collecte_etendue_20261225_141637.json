@@ -1,0 +1,1003 @@
+[
+  {
+    "id": "INT-INST-20261225-011",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CISA Cybersecurity Advisories",
+    "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+    "capture": "captures/collecte/INT-INST-20261225-011.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de CISA Cybersecurity Advisories : Siemens SICAM FCM Configurator. View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affected: SICAM FCM Configurator vers:all/* (CVE-2026-121879) CVSS",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "ics",
+      "Industrial",
+      "industrial control",
+      "manufacturing",
+      "phishing",
+      "remote access",
+      "vpn",
+      "vulnerability"
+    ],
+    "empreinte_sha256": "f09587c919f9633c6d56898035d1831a8e61a7324e9871a2a76a57bd72a46bee"
+  },
+  {
+    "id": "INT-INST-20261225-012",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CISA Cybersecurity Advisories",
+    "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+    "capture": "captures/collecte/INT-INST-20261225-012.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de CISA Cybersecurity Advisories : Siemens SIMATIC S7-1500. View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating to the latest versions. Siemens",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "ics",
+      "Industrial",
+      "industrial control",
+      "manufacturing",
+      "phishing",
+      "plc",
+      "remote access",
+      "vpn"
+    ],
+    "empreinte_sha256": "099c5ce35a649d6c70ba6eb0f28d054cbf7e0f7a4f7ab0a2a483b15990ec1425"
+  },
+  {
+    "id": "INT-INST-20261225-013",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CISA Cybersecurity Advisories",
+    "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+    "capture": "captures/collecte/INT-INST-20261225-013.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de CISA Cybersecurity Advisories : Siemens SIMATIC S7 PLCs Web Server. View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the web server is acce",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "ics",
+      "Industrial",
+      "industrial control",
+      "manufacturing",
+      "phishing",
+      "remote access",
+      "vpn",
+      "vulnerability"
+    ],
+    "empreinte_sha256": "3c104e72cfe9c15df85621b62893a430dcc730d988fd29ff61f40d4594d4b57f"
+  },
+  {
+    "id": "INT-INST-20261225-014",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CISA Cybersecurity Advisories",
+    "source_url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+    "capture": "captures/collecte/INT-INST-20261225-014.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de CISA Cybersecurity Advisories : Advance Care IP Nurse Call System. View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3 5.3 Advance Care IP Nurse Call System (web management interface) 1 Vulnerability Missing Authorizati",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "ics",
+      "Industrial",
+      "industrial control",
+      "phishing",
+      "remote access",
+      "vpn",
+      "vulnerability"
+    ],
+    "empreinte_sha256": "5e00a650353a4fb3de02061e1623282278320a8912c5c6e340c0b695b4f7d539"
+  },
+  {
+    "id": "INT-INST-20261225-015",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CISA Cybersecurity Advisories",
+    "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+    "capture": "captures/collecte/INT-INST-20261225-015.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de CISA Cybersecurity Advisories : Siemens Building X Access for Android/iOS. View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of ",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "ics",
+      "Industrial",
+      "industrial control",
+      "manufacturing",
+      "phishing",
+      "remote access",
+      "vpn"
+    ],
+    "empreinte_sha256": "f789831046e83abff8153d70ce8f158e41dc71bfc9d58057dc179c1d27c79719"
+  },
+  {
+    "id": "INT-INST-20261225-016",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CISA Cybersecurity Advisories",
+    "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+    "capture": "captures/collecte/INT-INST-20261225-016.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de CISA Cybersecurity Advisories : Siemens WIBU CodeMeter Runtime. View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS n",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "credentials",
+      "ics",
+      "Industrial",
+      "industrial control",
+      "manufacturing",
+      "phishing",
+      "remote access",
+      "vpn",
+      "vulnerability"
+    ],
+    "empreinte_sha256": "82c1c4d08f6da2911cb23fb0b15c2887414824d72655a99cf84353729b48db61"
+  },
+  {
+    "id": "INT-INST-20261225-017",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CISA Cybersecurity Advisories",
+    "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+    "capture": "captures/collecte/INT-INST-20261225-017.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de CISA Cybersecurity Advisories : Siemens Polarion. View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion are affected: Polarion V2506 vers:intdot/<2506.2610, vers:intdot/<2506.2512 (CVE-2026-33860, CVE-2026-103861, CVE-2",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "denial of service",
+      "exploit",
+      "ics",
+      "Industrial",
+      "industrial control",
+      "manufacturing",
+      "phishing",
+      "remote access",
+      "vpn",
+      "vulnerability"
+    ],
+    "empreinte_sha256": "dcc0c2a5af2c60d409aeb53afacd1ed02107dc999ebdd75c1904194d5c38e09d"
+  },
+  {
+    "id": "INT-INST-20261225-018",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CISA Cybersecurity Advisories",
+    "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+    "capture": "captures/collecte/INT-INST-20261225-018.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de CISA Cybersecurity Advisories : Siemens Tecnomatix Plant Simulation. View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected products and recommends to update to the latest versions. The ",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "ics",
+      "Industrial",
+      "industrial control",
+      "manufacturing",
+      "phishing",
+      "remote access",
+      "vpn"
+    ],
+    "empreinte_sha256": "aa64262f6ab96285b1828db14d8490bd227ed9167027bc840c89219240aa08cc"
+  },
+  {
+    "id": "INT-INST-20261225-019",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CISA Cybersecurity Advisories",
+    "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+    "capture": "captures/collecte/INT-INST-20261225-019.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de CISA Cybersecurity Advisories : Siemens SIMATIC S7 PLCs Web Server. View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions fo",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "exploit",
+      "ics",
+      "Industrial",
+      "industrial control",
+      "manufacturing",
+      "phishing",
+      "plc",
+      "remote access",
+      "vpn"
+    ],
+    "empreinte_sha256": "e76c5e13ff3fe18a44dc680e272c9715d814812db29a3fa2983babfee12e3242"
+  },
+  {
+    "id": "INT-INST-20261225-020",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CISA Cybersecurity Advisories",
+    "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+    "capture": "captures/collecte/INT-INST-20261225-020.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de CISA Cybersecurity Advisories : Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System. View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "exploit",
+      "ics",
+      "Industrial",
+      "industrial control",
+      "manufacturing",
+      "phishing",
+      "remote access",
+      "remote code execution",
+      "vpn",
+      "vulnerability"
+    ],
+    "empreinte_sha256": "15dce364f0ee03df57b5ff3a25f529c54ae408bb0049200f926f8d4febd45b65"
+  },
+  {
+    "id": "INT-OSINT-20261225-030",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "osint",
+    "source_nom": "Google Threat Intelligence",
+    "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/hardening-code-pipelines-and-ci-cd-infrastructure/",
+    "capture": "captures/collecte/INT-OSINT-20261225-030.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de Google Threat Intelligence : Proactive Defense: Hardening Code Pipelines and CI/CD Infrastructure. Introduction The landscape of software supply chain security has undergone a significant shift. Recent campaigns demonstrate that sophisticated threat actors are systematically targeting the engineering lifecycle by compromising trusted security and programming tools. These intrusions reveal three key tactics: Attackers target trusted security scanners, utility libraries, and AI deve",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "C2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "credential",
+      "credentials",
+      "exploit",
+      "malware",
+      "phishing",
+      "supply chain",
+      "vulnerability"
+    ],
+    "empreinte_sha256": "555b96a5c2a494c8b987523f0ceb8621ced716d07f2f87d632f2c87b46d5b981"
+  },
+  {
+    "id": "INT-OSINT-20261225-031",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "osint",
+    "source_nom": "Google Threat Intelligence",
+    "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/from-prompting-to-autonomy-the-evolution-of-adversarial-ai/",
+    "capture": "captures/collecte/INT-OSINT-20261225-031.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de Google Threat Intelligence : GTIG AI Threat Tracker: From Prompting to Autonomy – The Evolution of Adversarial AI. Executive Summary Since the release of our May 2026 report detailing adversarial misuse of artificial intelligence (AI), Google Threat Intelligence Group (GTIG) has observed forward leaning adversaries transition from basic prompting to agentic AI workflows and AI-enabled automation. In these operations, human-in-the-loop latency is dramatically reduced, compressing t",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "C2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "credential",
+      "credential theft",
+      "credentials",
+      "data theft",
+      "exploit",
+      "Industrial",
+      "initial access",
+      "malware",
+      "phishing",
+      "ransomware",
+      "remote access",
+      "security incident",
+      "supply chain",
+      "vulnerability",
+      "zero-day"
+    ],
+    "empreinte_sha256": "1be450a8dac62b668e5c6b2db3ba5bf4cdca86b2cddce2c8a2d6dc5ee0d2a70d"
+  },
+  {
+    "id": "INT-OSINT-20261225-032",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "osint",
+    "source_nom": "Google Threat Intelligence",
+    "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/distinct-clusters-target-individuals-of-interest-to-russia/",
+    "capture": "captures/collecte/INT-OSINT-20261225-032.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de Google Threat Intelligence : Going with the Flow(s): Distinct Clusters Target Individuals of Interest to Russia. Written by: Gabby Roncone, Wesley Shields Overview Google Threat Intelligence Group (GTIG) is tracking three distinct suspected Russian cyber espionage threat clusters abusing legitimate authentication flows to target individuals working in academia, aerospace and defense, governments and think tanks across Europe, as well as academia and think tanks within the United S",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "C2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "credentials",
+      "Industrial",
+      "initial access",
+      "malware",
+      "phishing",
+      "sms"
+    ],
+    "empreinte_sha256": "bcbdf0a7247765b3de564f7b6cbbe0a7139e04ed9a857b392ac43106e2ee041a"
+  },
+  {
+    "id": "INT-OSINT-20261225-033",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "osint",
+    "source_nom": "Google Threat Intelligence",
+    "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments/",
+    "capture": "captures/collecte/INT-OSINT-20261225-033.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de Google Threat Intelligence : UNC6671 Rebrands: Multi-Brand Vishing Extortion Targets Financial Services and Enterprise Cloud Environments. Written by: Tyler McLellan, Austin Larsen Introduction Google Threat Intelligence Group (GTIG) continues to track UNC6671 actively conducting compromises leading to data theft extortion, despite the alleged announced retirement of the BlackFile extortion brand in May 2026. Telemetry and infrastructure analysis reveal that rather than disbanding",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "C2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "credential",
+      "credentials",
+      "data leak",
+      "data theft",
+      "ddos",
+      "initial access",
+      "manufacturing",
+      "phishing",
+      "Ubuntu",
+      "vpn"
+    ],
+    "empreinte_sha256": "613cab79b98c40a57d86d8a3d08d75d10026683c9752d70631e3d8b6d4495470"
+  },
+  {
+    "id": "INT-OSINT-20261225-034",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "osint",
+    "source_nom": "Google Threat Intelligence",
+    "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/mitigation-guidance-for-supply-chain-compromise/",
+    "capture": "captures/collecte/INT-OSINT-20261225-034.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de Google Threat Intelligence : Batten Down Your Packages: Mitigation Guidance for Supply Chain Compromise. Written by: Kelli Vanderlee, Stuart Carrera For years, the cybersecurity industry's understanding of software supply chain compromise has been anchored by a few watershed events, including Russian cyber espionage actor ICE RELIC’s (formerly known as APT29) 2020 compromise of SolarWinds and North Korean cyber espionage actor UNC4736's 2023 compromise of 3CX . However, Google Thr",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "C2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "automotive",
+      "credential",
+      "credential theft",
+      "credentials",
+      "data theft",
+      "exploit",
+      "ransomware",
+      "supply chain",
+      "vulnerability",
+      "zero-day"
+    ],
+    "empreinte_sha256": "6112795187b9fd6d173a9a2893ac0768ab6ebe98a7a8e70b3cefc114a77d6c36"
+  },
+  {
+    "id": "INT-SA-20261225-016",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.46.220",
+    "capture": "captures/collecte/INT-SA-20261225-016.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine rulvuko-kavmari-zermelo.pages.dev : 172.66.46.220; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.46.220"
+      },
+      {
+        "type": "domain",
+        "valeur": "rulvuko-kavmari-zermelo.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "557509d81504468565ad1662eb497f5f90faf1b354c497cb5cdda977395387bf"
+  },
+  {
+    "id": "INT-SA-20261225-017",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/216.198.79.131",
+    "capture": "captures/collecte/INT-SA-20261225-017.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine www.verification-portal-center.vercel.app : 216.198.79.131; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "216.198.79.131"
+      },
+      {
+        "type": "domain",
+        "valeur": "www.verification-portal-center.vercel.app"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "bc6a4cf0d6af9416a2c1981312039344d851673cc5258adccbde7cc2ed3e8b56"
+  },
+  {
+    "id": "INT-SA-20261225-018",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.47.4",
+    "capture": "captures/collecte/INT-SA-20261225-018.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine prevaqf-6021318891-2d6dmpnn-3202855.pages.dev : 172.66.47.4; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.47.4"
+      },
+      {
+        "type": "domain",
+        "valeur": "prevaqf-6021318891-2d6dmpnn-3202855.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "83d141579111d12717ff34966bf8ca5cdf9cfa163529cf5581637b69eaf2ee60"
+  },
+  {
+    "id": "INT-SA-20261225-019",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.44.192",
+    "capture": "captures/collecte/INT-SA-20261225-019.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine qdnsm-qhy-8cwf-1cw47-02-10-2026-hh.pages.dev : 172.66.44.192; ports répertoriés : 80, 443, 2053, 2082, 2083, 2086, 2087, 8080, 8443, 8880; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.44.192"
+      },
+      {
+        "type": "domain",
+        "valeur": "qdnsm-qhy-8cwf-1cw47-02-10-2026-hh.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "ef7a8a0ef4fc552c85b38ce575044c7f04761dc73c6a9e1f11d3f7f19b52c263"
+  },
+  {
+    "id": "INT-SA-20261225-020",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.47.130",
+    "capture": "captures/collecte/INT-SA-20261225-020.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine kervkari-velzuko-ruldoro.pages.dev : 172.66.47.130; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : http3, cdn, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.47.130"
+      },
+      {
+        "type": "domain",
+        "valeur": "kervkari-velzuko-ruldoro.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "1a596679c7e5c7e6a147d8ecce770ca28ff74658a0555b33452127c6a50a46a0"
+  },
+  {
+    "id": "INT-SA-20261225-021",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.67.150.203",
+    "capture": "captures/collecte/INT-SA-20261225-021.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine luxbase.shop : 172.67.150.203; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.67.150.203"
+      },
+      {
+        "type": "domain",
+        "valeur": "luxbase.shop"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "5788082d83433f19b27abee1f19d7ebce58b6c2497804fc4a7dd2de22e5974ff"
+  },
+  {
+    "id": "INT-SA-20261225-022",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.67.211.102",
+    "capture": "captures/collecte/INT-SA-20261225-022.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine midqg3.eventzones.de : 172.67.211.102; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.67.211.102"
+      },
+      {
+        "type": "domain",
+        "valeur": "midqg3.eventzones.de"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "47440292d7fedc801b868dc51f279d891dd514fab3e3e26f165dbfa40805b13b"
+  },
+  {
+    "id": "INT-SA-20261225-023",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/92.255.111.71",
+    "capture": "captures/collecte/INT-SA-20261225-023.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine ww7130.craftum.io : 92.255.111.71; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : aucune.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "92.255.111.71"
+      },
+      {
+        "type": "domain",
+        "valeur": "ww7130.craftum.io"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "16ed6dfc10e45b10c5d879cf827557500143cddeca2e915212ebefb878b386af"
+  },
+  {
+    "id": "INT-SA-20261225-024",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.46.249",
+    "capture": "captures/collecte/INT-SA-20261225-024.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine dorkelo-rulmari-zavdani.pages.dev : 172.66.46.249; ports répertoriés : 80, 443, 2052, 2082, 2083, 2086, 2087, 2095, 2096, 8080; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.46.249"
+      },
+      {
+        "type": "domain",
+        "valeur": "dorkelo-rulmari-zavdani.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "a49366eb917af5ef71237350d2bd3a476171788d66bcd29093dca6553e758aee"
+  },
+  {
+    "id": "INT-SA-20261225-025",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/77.216.244.20",
+    "capture": "captures/collecte/INT-SA-20261225-025.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine www.soporte-lclouds.com : 77.216.244.20; ports répertoriés : 53, 80, 110, 111, 143, 443, 587, 993, 995, 2082; CVE répertoriées : aucune; étiquettes : self-signed, starttls.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "77.216.244.20"
+      },
+      {
+        "type": "domain",
+        "valeur": "www.soporte-lclouds.com"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "adee94b1e490172f38875093efba3ac923d7933c906a937327974545b752fd2b"
+  },
+  {
+    "id": "INT-SA-20261225-026",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/104.21.32.1",
+    "capture": "captures/collecte/INT-SA-20261225-026.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine cf-1-3p4.pages.dev : 104.21.32.1; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "104.21.32.1"
+      },
+      {
+        "type": "domain",
+        "valeur": "cf-1-3p4.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "33d403306ac8a6d291b498517bc204e86dba2923b8396edab4a182fc3be9d246"
+  },
+  {
+    "id": "INT-SA-20261225-027",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.44.149",
+    "capture": "captures/collecte/INT-SA-20261225-027.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine bavlavo-sorrani-morlori.pages.dev : 172.66.44.149; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.44.149"
+      },
+      {
+        "type": "domain",
+        "valeur": "bavlavo-sorrani-morlori.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "d26187bf0869ad60808d3a71bbff3fd111d422ea3d7a21a5d246026d324aa91f"
+  },
+  {
+    "id": "INT-SA-20261225-028",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/141.94.10.243",
+    "capture": "captures/collecte/INT-SA-20261225-028.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine leager-ensu-live.wasmer.app : 141.94.10.243; ports répertoriés : 22, 53, 80, 111, 443, 2222, 9051; CVE répertoriées : aucune; étiquettes : pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "141.94.10.243"
+      },
+      {
+        "type": "domain",
+        "valeur": "leager-ensu-live.wasmer.app"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "18342830ab0ae57a80630a403bdcd7e74e24041b6fda94d2c0724aa98cf98b39"
+  },
+  {
+    "id": "INT-SA-20261225-029",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.46.214",
+    "capture": "captures/collecte/INT-SA-20261225-029.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine io-trez-eng.pages.dev : 172.66.46.214; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.46.214"
+      },
+      {
+        "type": "domain",
+        "valeur": "io-trez-eng.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "c0ad19dbc88cd90afb796cc9a7f517ccfac1da09d78fd3b7385e23fa2d56b79b"
+  },
+  {
+    "id": "INT-SA-20261225-030",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.44.178",
+    "capture": "captures/collecte/INT-SA-20261225-030.json",
+    "date_collecte": "2026-12-25T14:16:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine eng-start-trezer.pages.dev : 172.66.44.178; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 8080, 8443; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.44.178"
+      },
+      {
+        "type": "domain",
+        "valeur": "eng-start-trezer.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "db5643578964890bd95ffcff83295fbd585a0935a883648cc923efb807879afd"
+  }
+]

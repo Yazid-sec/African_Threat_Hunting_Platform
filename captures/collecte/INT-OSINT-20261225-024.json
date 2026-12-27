@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-024",
+  "source_nom": "The Register Security",
+  "source_url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "c87753ad169a442b25a225d93682e54366bdf988924e1badaeadca7d9510fd77",
+  "resume_sanitise": "Publication de The Register Security : Mailbird tells Windows users to reinstall OS after malware found in official downloads. Email client maker patches supply chain compromise but can't rule out data theft",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+    "extrait_sanitise": "Email client maker patches supply chain compromise but can't rule out data theft"
+  }
+}

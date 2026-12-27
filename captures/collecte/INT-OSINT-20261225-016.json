@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-016",
+  "source_nom": "Google Threat Intelligence",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/defending-against-active-exploitation-of-citrix-netscaler-adc-and-gateway-appliances/",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "af95b0049b7c09b28c9862ddaafe713376e6708c4922d95bc5ab635fa3a59b90",
+  "resume_sanitise": "Publication de Google Threat Intelligence : Defending Against Active Exploitation of Citrix NetScaler ADC and Gateway Appliances. Introduction In late September 2026, Mandiant Consulting and Google Threat Intelligence Group (GTIG) identified active, in-the-wild exploitation of a zero-day vulnerability (CVE-2026-88772) affecting Citrix NetScaler ADC and NetScaler Gateway appliances. We have observed evidence that organizations in North America and Europe in the government, financial services, tec",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Defending Against Active Exploitation of Citrix NetScaler ADC and Gateway Appliances",
+    "extrait_sanitise": "Introduction In late September 2026, Mandiant Consulting and Google Threat Intelligence Group (GTIG) identified active, in-the-wild exploitation of a zero-day vulnerability (CVE-2026-88772) affecting Citrix NetScaler ADC and NetScaler Gateway appliances. We have observed evidence that organizations in North America and Europe in the government, financial services, technology, education, and legal and professional services sectors were likely impacted by this exploitation campaign, which has been"
+  }
+}

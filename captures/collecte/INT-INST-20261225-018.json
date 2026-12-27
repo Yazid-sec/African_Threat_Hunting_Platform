@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261225-018",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "aa64262f6ab96285b1828db14d8490bd227ed9167027bc840c89219240aa08cc",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : Siemens Tecnomatix Plant Simulation. View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected products and recommends to update to the latest versions. The ",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Siemens Tecnomatix Plant Simulation",
+    "extrait_sanitise": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Tecnomatix Plant Simulation are affected: Tecnomatix P"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261225-017",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "dcc0c2a5af2c60d409aeb53afacd1ed02107dc999ebdd75c1904194d5c38e09d",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : Siemens Polarion. View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion are affected: Polarion V2506 vers:intdot/<2506.2610, vers:intdot/<2506.2512 (CVE-2026-33860, CVE-2026-103861, CVE-2",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Siemens Polarion",
+    "extrait_sanitise": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion are affected: Polarion V2506 vers:intdot/<2506.2610, vers:intdot/<2506.2512 (CVE-2026-33860, CVE-2026-103861, CVE-2026-103862, CVE-2026-33859, CVE-2026-33861) CVSS Vendor Equipment"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-022",
+  "source_nom": "The Register Security",
+  "source_url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "5725179db2ef3ce143fe4abc3289f33f978729b27bc1b39ae7f68effc9657e93",
+  "resume_sanitise": "Publication de The Register Security : Never-before-seen cyberweapon used in US water system attacks. Turntag is the tenth known strain of ICS malware",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Never-before-seen cyberweapon used in US water system attacks",
+    "extrait_sanitise": "Turntag is the tenth known strain of ICS malware"
+  }
+}

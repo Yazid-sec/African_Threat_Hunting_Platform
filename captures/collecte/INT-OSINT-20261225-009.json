@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-009",
+  "source_nom": "Google Threat Intelligence",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "c699e78decdd27af56f58ff5b132e2e5433cf68bb9d973cf60c09a04ee520e1e",
+  "resume_sanitise": "Publication de Google Threat Intelligence : GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold. Written by: Aurora Blum, Kelli Vanderlee, Jess Xia, David Mainor Executive Summary As threat actors increasingly move beyond basic prompting to deploying autonomous multi-agent frameworks , automated vulnerability exploitation pipelines, and alternative monetization schemes like LLMJacking , the adversarial AI landscape has reached a critical inflection point. In this upda",
+  "ioc_defang": [],
+  "details": {
+    "titre": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
+    "extrait_sanitise": "Written by: Aurora Blum, Kelli Vanderlee, Jess Xia, David Mainor Executive Summary As threat actors increasingly move beyond basic prompting to deploying autonomous multi-agent frameworks , automated vulnerability exploitation pipelines, and alternative monetization schemes like LLMJacking , the adversarial AI landscape has reached a critical inflection point. In this update, Google Threat Intelligence Group (GTIG) and Mandiant examine how adversaries across the cyber crime, espionage, and infor"
+  }
+}

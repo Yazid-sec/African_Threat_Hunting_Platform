@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-004",
+  "source_nom": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "3c746bce81e2aff96f02d1bdb1ca7b7f786658f170ac91e709699447508ceb7c",
+  "resume_sanitise": "Publication de The Hacker News : Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks. A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capa",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+    "extrait_sanitise": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The"
+  }
+}

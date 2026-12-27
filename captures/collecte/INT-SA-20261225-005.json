@@ -1,0 +1,30 @@
+{
+  "id": "INT-SA-20261225-005",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/216.198.79.195",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "05c2f8e85f7a8a6159bbded213ea8fa30ce03b9513f1730d788d5919b81513dd",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine www.verification-portal-center.vercel.app : 216.198.79.195; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : mptcp, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "216[.]198[.]79[.]195"
+    },
+    {
+      "type": "domain",
+      "valeur": "www[.]verification-portal-center[.]vercel[.]app"
+    }
+  ],
+  "details": {
+    "adresse": "216.198.79.195",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "mptcp",
+      "pqc"
+    ]
+  }
+}

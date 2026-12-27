@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-006",
+  "source_nom": "Unit 42 Palo Alto",
+  "source_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "9ee31f7ac984c0a57f85cebd04bde3a2f5bf2e5f75ff131922a01c70a537cac5",
+  "resume_sanitise": "Publication de Unit 42 Palo Alto : Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems. We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42 .",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+    "extrait_sanitise": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42 ."
+  }
+}

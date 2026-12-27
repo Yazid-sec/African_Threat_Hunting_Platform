@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261225-020",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "15dce364f0ee03df57b5ff3a25f529c54ae408bb0049200f926f8d4febd45b65",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System. View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+    "extrait_sanitise": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system operations and compromise of the affected systems. Schneider Electric has identified potentially affected products and is providing remedi"
+  }
+}

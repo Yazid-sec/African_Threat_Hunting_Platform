@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-023",
+  "source_nom": "The Register Security",
+  "source_url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "02add8535856e44188e6361158897ffe1714ddce218bd66d38e39b244b3beb34",
+  "resume_sanitise": "Publication de The Register Security : Redis recovering after attackers creamed creds, boosted backups. Database outfit confident this didn’t escalate to a supply chain attack",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Redis recovering after attackers creamed creds, boosted backups",
+    "extrait_sanitise": "Database outfit confident this didn’t escalate to a supply chain attack"
+  }
+}

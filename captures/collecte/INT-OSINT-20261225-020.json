@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-020",
+  "source_nom": "Securelist",
+  "source_url": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "a4df4b730aa8cfae499f98ea266811db86101ce600e163ec7d83a1c3a3c24184",
+  "resume_sanitise": "Publication de Securelist : Threat landscape for industrial automation systems. Q3 2026. The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Threat landscape for industrial automation systems. Q3 2026",
+    "extrait_sanitise": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing."
+  }
+}

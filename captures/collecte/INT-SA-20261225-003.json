@@ -1,0 +1,42 @@
+{
+  "id": "INT-SA-20261225-003",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.45.36",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "ed75d6b334f888a8afdf1d7a36f67da5c5511037fa6a8501ba6ab5981bba3c01",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine rulvuko-kavmari-zermelo.pages.dev : 172.66.45.36; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]45[.]36"
+    },
+    {
+      "type": "domain",
+      "valeur": "rulvuko-kavmari-zermelo[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.45.36",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn",
+      "pqc",
+      "http3"
+    ]
+  }
+}

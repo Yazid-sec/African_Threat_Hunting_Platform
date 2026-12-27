@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-013",
+  "source_nom": "Google Threat Intelligence",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-beyondtrust/",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "0cdaf50aadf2534154ae362126e8d28582941a4c569499350c9801edb1da232e",
+  "resume_sanitise": "Publication de Google Threat Intelligence : ARMORY CASTLE Exploits BeyondTrust. Written by: Jayson Frost, Bryce Greathouse, Brian Meyer, John Palmisano, Rajesh Rajeshirke, Steve Rasch, John Wolfram Introduction On October 15, BeyondTrust disclosed a vulnerability, CVE-2026-102764, impacting BeyondTrust Remote Support (formerly Bomgar) appliances. BeyondTrust Remote Support is an enterprise secure remote access solution that enables IT teams to securely access and troubleshoot remote endpoints. T",
+  "ioc_defang": [],
+  "details": {
+    "titre": "ARMORY CASTLE Exploits BeyondTrust",
+    "extrait_sanitise": "Written by: Jayson Frost, Bryce Greathouse, Brian Meyer, John Palmisano, Rajesh Rajeshirke, Steve Rasch, John Wolfram Introduction On October 15, BeyondTrust disclosed a vulnerability, CVE-2026-102764, impacting BeyondTrust Remote Support (formerly Bomgar) appliances. BeyondTrust Remote Support is an enterprise secure remote access solution that enables IT teams to securely access and troubleshoot remote endpoints. The successful exploitation of this vulnerability results in the arbitrary upload"
+  }
+}

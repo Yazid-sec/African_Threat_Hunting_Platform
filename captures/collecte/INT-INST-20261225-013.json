@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261225-013",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "3c104e72cfe9c15df85621b62893a430dcc730d988fd29ff61f40d4594d4b57f",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : Siemens SIMATIC S7 PLCs Web Server. View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the web server is acce",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Siemens SIMATIC S7 PLCs Web Server",
+    "extrait_sanitise": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the web server is accessed directly without an intermediate HTTP proxy are not affected. Siemens has rele"
+  }
+}

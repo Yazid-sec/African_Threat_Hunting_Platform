@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261225-002",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "f5573b2d67524162a146cb66e965576e0b8878f6c4a830b16021cb93970fcc30",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : Crebri Technologies ERP. View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password Recovery Mechanism for Forgotten Password Background Critical Infrastructure Sectors: Critical Manufacturing Countri",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Crebri Technologies ERP",
+    "extrait_sanitise": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password Recovery Mechanism for Forgotten Password Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: India Vulner"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261225-011",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "f09587c919f9633c6d56898035d1831a8e61a7324e9871a2a76a57bd72a46bee",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : Siemens SICAM FCM Configurator. View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affected: SICAM FCM Configurator vers:all/* (CVE-2026-121879) CVSS",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Siemens SICAM FCM Configurator",
+    "extrait_sanitise": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affected: SICAM FCM Configurator vers:all/* (CVE-2026-121879) CVSS Vendor Equipment v3 9.8 Siemens SICAM FCM Configurator 1 Vulnerability Relativ"
+  }
+}

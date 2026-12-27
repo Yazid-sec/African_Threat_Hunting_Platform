@@ -1,0 +1,41 @@
+{
+  "id": "INT-SA-20261225-007",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/188.114.96.3",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "856a6d994fc8fdff6096bcf24f4e4adb55ff4f4eb339e2ce2bbada5e0368bf68",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine qwe-9zc.pages.dev : 188.114.96.3; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "188[.]114[.]96[.]3"
+    },
+    {
+      "type": "domain",
+      "valeur": "qwe-9zc[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "188.114.96.3",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn",
+      "pqc"
+    ]
+  }
+}

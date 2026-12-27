@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261225-015",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "f789831046e83abff8153d70ce8f158e41dc71bfc9d58057dc179c1d27c79719",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : Siemens Building X Access for Android/iOS. View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of ",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Siemens Building X Access for Android/iOS",
+    "extrait_sanitise": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Building X Access for Android/iOS are affected: Building X Access for Android vers"
+  }
+}

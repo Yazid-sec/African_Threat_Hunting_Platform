@@ -1,0 +1,39 @@
+{
+  "id": "INT-SA-20261225-019",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.44.192",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "ef7a8a0ef4fc552c85b38ce575044c7f04761dc73c6a9e1f11d3f7f19b52c263",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine qdnsm-qhy-8cwf-1cw47-02-10-2026-hh.pages.dev : 172.66.44.192; ports répertoriés : 80, 443, 2053, 2082, 2083, 2086, 2087, 8080, 8443, 8880; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]44[.]192"
+    },
+    {
+      "type": "domain",
+      "valeur": "qdnsm-qhy-8cwf-1cw47-02-10-2026-hh[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.44.192",
+    "ports": [
+      80,
+      443,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn",
+      "pqc",
+      "http3"
+    ]
+  }
+}

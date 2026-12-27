@@ -1,0 +1,29 @@
+{
+  "id": "INT-SA-20261225-010",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/216.198.79.3",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "40ce2710d481b38f1109acb960ae441832c2f1904f4bcd354edc66c1e3b52fef",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine netflix-clone-nine-ashy.vercel.app : 216.198.79.3; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "216[.]198[.]79[.]3"
+    },
+    {
+      "type": "domain",
+      "valeur": "netflix-clone-nine-ashy[.]vercel[.]app"
+    }
+  ],
+  "details": {
+    "adresse": "216.198.79.3",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "pqc"
+    ]
+  }
+}

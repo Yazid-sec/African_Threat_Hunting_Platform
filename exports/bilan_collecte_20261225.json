@@ -1,0 +1,129 @@
+{
+  "date_execution": "2026-12-25T14:16:37+01:00",
+  "objectif_elements_uniques": 50,
+  "elements_uniques_collectes": 30,
+  "objectif_atteint": false,
+  "export_fiches": "collecte_etendue_20261225_141637.json",
+  "sources": [
+    {
+      "nom": "OpenPhish",
+      "resultat": 0
+    },
+    {
+      "nom": "CISA KEV",
+      "resultat": 0
+    },
+    {
+      "nom": "CISA Cybersecurity Advisories",
+      "resultat": 10
+    },
+    {
+      "nom": "Help Net Security",
+      "resultat": 0
+    },
+    {
+      "nom": "BleepingComputer",
+      "resultat": 0
+    },
+    {
+      "nom": "The Hacker News",
+      "resultat": 0
+    },
+    {
+      "nom": "Dark Reading",
+      "resultat": 0
+    },
+    {
+      "nom": "SecurityWeek",
+      "resultat": 0
+    },
+    {
+      "nom": "Krebs on Security",
+      "resultat": 0
+    },
+    {
+      "nom": "Cisco Talos",
+      "resultat": 0
+    },
+    {
+      "nom": "Unit 42 Palo Alto",
+      "resultat": 0
+    },
+    {
+      "nom": "Google Threat Intelligence",
+      "resultat": 5
+    },
+    {
+      "nom": "Microsoft Security Blog",
+      "resultat": 0
+    },
+    {
+      "nom": "Securelist",
+      "resultat": 0
+    },
+    {
+      "nom": "WeLiveSecurity ESET",
+      "resultat": 0
+    },
+    {
+      "nom": "Check Point Research",
+      "resultat": 0
+    },
+    {
+      "nom": "Sophos Threat Research",
+      "resultat": "échec"
+    },
+    {
+      "nom": "SentinelLabs",
+      "resultat": 0
+    },
+    {
+      "nom": "Project Zero Google",
+      "resultat": 0
+    },
+    {
+      "nom": "SANS Internet Storm Center",
+      "resultat": 0
+    },
+    {
+      "nom": "Malwarebytes Labs",
+      "resultat": 0
+    },
+    {
+      "nom": "AWS Security Blog",
+      "resultat": 0
+    },
+    {
+      "nom": "The Record",
+      "resultat": 0
+    },
+    {
+      "nom": "CyberScoop",
+      "resultat": 0
+    },
+    {
+      "nom": "Ars Technica Security",
+      "resultat": 0
+    },
+    {
+      "nom": "The Register Security",
+      "resultat": 0
+    },
+    {
+      "nom": "Security Affairs",
+      "resultat": 0
+    },
+    {
+      "nom": "Infosecurity Magazine",
+      "resultat": 0
+    },
+    {
+      "nom": "Shodan InternetDB (enrichissement)",
+      "resultat": 15
+    }
+  ],
+  "erreurs": [
+    "Sophos Threat Research: ConnectionError: HTTPSConnectionPool(host='www.sophos.com', port=443): Max retries exceeded with url: /en-us/category/threat-research/feed (Caused by ProtocolError('Connection aborted.', ConnectionResetError(10054, 'Une connexion existante a dû être fermée par l’hôte distant', None, 10054, None)))"
+  ],
+  "note": "Le volume dépend des publications réellement disponibles et des filtres de pertinence; aucun élément n'est fabriqué."
+}

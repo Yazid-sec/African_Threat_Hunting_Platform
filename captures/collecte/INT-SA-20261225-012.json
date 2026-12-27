@@ -1,0 +1,28 @@
+{
+  "id": "INT-SA-20261225-012",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/13.210.89.195",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "5ca7e8790919b22c561c0e708f0ebd1a6e7e7c2151af4dceb42d35b168eb77a8",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine webmail.careerpostings.org : 13.210.89.195; ports répertoriés : 80; CVE répertoriées : aucune; étiquettes : cloud.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "13[.]210[.]89[.]195"
+    },
+    {
+      "type": "domain",
+      "valeur": "webmail[.]careerpostings[.]org"
+    }
+  ],
+  "details": {
+    "adresse": "13.210.89.195",
+    "ports": [
+      80
+    ],
+    "cve": [],
+    "tags": [
+      "cloud"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261225-009",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "7d347a8564e82cb9197ade9346d2fd84987e63a4222acd772d9b2760b87d56ff",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : Oxford Instruments Imaris Viewer. View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background C",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Oxford Instruments Imaris Viewer",
+    "extrait_sanitise": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Depl"
+  }
+}

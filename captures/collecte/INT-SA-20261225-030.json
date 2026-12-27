@@ -1,0 +1,40 @@
+{
+  "id": "INT-SA-20261225-030",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.44.178",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "db5643578964890bd95ffcff83295fbd585a0935a883648cc923efb807879afd",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine eng-start-trezer.pages.dev : 172.66.44.178; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 8080, 8443; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]44[.]178"
+    },
+    {
+      "type": "domain",
+      "valeur": "eng-start-trezer[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.44.178",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn",
+      "pqc",
+      "http3"
+    ]
+  }
+}

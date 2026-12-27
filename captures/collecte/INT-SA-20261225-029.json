@@ -1,0 +1,40 @@
+{
+  "id": "INT-SA-20261225-029",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.46.214",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "c0ad19dbc88cd90afb796cc9a7f517ccfac1da09d78fd3b7385e23fa2d56b79b",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine io-trez-eng.pages.dev : 172.66.46.214; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]46[.]214"
+    },
+    {
+      "type": "domain",
+      "valeur": "io-trez-eng[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.46.214",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn"
+    ]
+  }
+}

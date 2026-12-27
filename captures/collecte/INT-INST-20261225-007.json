@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261225-007",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "d0d2b675098581e62004b1de2f212adc26f3026ac62c487de6370f8b7d72032f",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : LPD-MAX LPD-503. View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1 Vulnerability Exposed Dangerous Method or Function Background Critical Infrastructure Sectors: Critical Manufacturing, Chemica",
+  "ioc_defang": [],
+  "details": {
+    "titre": "LPD-MAX LPD-503",
+    "extrait_sanitise": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1 Vulnerability Exposed Dangerous Method or Function Background Critical Infrastructure Sectors: Critical Manufacturing, Chemical Countries/Areas Deployed: Worldwide Company Headquarters Locat"
+  }
+}

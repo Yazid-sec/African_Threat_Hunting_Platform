@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-029",
+  "source_nom": "Infosecurity Magazine",
+  "source_url": "https://www.infosecurity-magazine.com/news/supply-chain-attack-thousands/",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "005f5108adf408d8d1d9837af1e637505cd655d9728e863320ce3527d2809504",
+  "resume_sanitise": "Publication de Infosecurity Magazine : New Supply Chain Attack Compromises Tens of Thousands of GitHub Repositories. Security researchers have detected a malicious workflow affecting tens of thousands of GitHub repositories, including Uber-owned ones",
+  "ioc_defang": [],
+  "details": {
+    "titre": "New Supply Chain Attack Compromises Tens of Thousands of GitHub Repositories",
+    "extrait_sanitise": "Security researchers have detected a malicious workflow affecting tens of thousands of GitHub repositories, including Uber-owned ones"
+  }
+}

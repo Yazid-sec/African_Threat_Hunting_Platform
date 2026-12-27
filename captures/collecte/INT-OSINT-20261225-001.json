@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-001",
+  "source_nom": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "c41e161ef42c415615dab72222e94cf90849dee4c4b83fbe66bfaf8aa2151f4c",
+  "resume_sanitise": "Publication de The Hacker News : Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware. Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lai",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+    "extrait_sanitise": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,"
+  }
+}

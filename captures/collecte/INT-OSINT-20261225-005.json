@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-005",
+  "source_nom": "Dark Reading",
+  "source_url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "aacf2c191b66c851881da566211e21cbe93dfb2c3511f14320a4a8e66a890f99",
+  "resume_sanitise": "Publication de Dark Reading : Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain. Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+    "extrait_sanitise": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations."
+  }
+}

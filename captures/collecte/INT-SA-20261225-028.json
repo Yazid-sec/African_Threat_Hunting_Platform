@@ -1,0 +1,34 @@
+{
+  "id": "INT-SA-20261225-028",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/141.94.10.243",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "18342830ab0ae57a80630a403bdcd7e74e24041b6fda94d2c0724aa98cf98b39",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine leager-ensu-live.wasmer.app : 141.94.10.243; ports répertoriés : 22, 53, 80, 111, 443, 2222, 9051; CVE répertoriées : aucune; étiquettes : pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "141[.]94[.]10[.]243"
+    },
+    {
+      "type": "domain",
+      "valeur": "leager-ensu-live[.]wasmer[.]app"
+    }
+  ],
+  "details": {
+    "adresse": "141.94.10.243",
+    "ports": [
+      22,
+      53,
+      80,
+      111,
+      443,
+      2222,
+      9051
+    ],
+    "cve": [],
+    "tags": [
+      "pqc"
+    ]
+  }
+}
