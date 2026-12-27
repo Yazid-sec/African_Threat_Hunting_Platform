@@ -566,16 +566,14 @@ def ajouter_au_journal(sortie, bilan, total):
 
 
 
-def ecrire_bilan_quotidien(bilan, total, objectif, erreurs, sortie):
-    """Écrit un bilan machine-readable dans exports/, même si aucune fiche n'a été créée."""
-    dossier = RACINE / "exports"
+def ecrire_bilan_quotidien(bilan, total, erreurs, sortie):
+    """Écrit un bilan machine-readable dans reports/, même si aucune fiche n'a été créée."""
+    dossier = RACINE / "reports"
     dossier.mkdir(parents=True, exist_ok=True)
     chemin = dossier / f"bilan_collecte_{MAINTENANT.strftime('%Y%m%d')}.json"
     donnees = {
         "date_execution": HORODATAGE,
-        "objectif_elements_uniques": objectif,
         "elements_uniques_collectes": total,
-        "objectif_atteint": total >= objectif,
         "export_fiches": sortie.name if sortie else None,
         "sources": [{"nom": nom, "resultat": resultat} for nom, resultat in bilan],
         "erreurs": erreurs,
@@ -620,12 +618,9 @@ def self_test():
     mots_secteur, mots_afrique = mots_des_profils(profils)
     if not CONFIG.get("flux_rss"):
         raise SystemExit("Aucun flux RSS configuré.")
-    if CONFIG.get("objectif_quotidien_elements_uniques", 0) < 50:
-        raise SystemExit("L'objectif configuré doit être au moins égal à 50.")
     print("TEST LOCAL RÉUSSI (aucune collecte réseau exécutée)")
     print(f"Profils YAML valides : {len(profils)}")
     print(f"Flux RSS configurés : {len(CONFIG['flux_rss'])}")
-    print(f"Objectif quotidien : {CONFIG['objectif_quotidien_elements_uniques']} éléments uniques")
     print(f"Mots sectoriels chargés : {len(mots_secteur)} | termes régionaux : {len(mots_afrique)}")
     print(f"Telegram activé : {'oui' if CONFIG.get('telegram', {}).get('actif', False) else 'non'}")
 
@@ -691,10 +686,8 @@ def main():
         print("Aucun nouvel élément unique : aucun export de fiches créé.")
 
     ajouter_au_journal(sortie, bilan, len(resultats))
-    objectif = int(CONFIG.get("objectif_quotidien_elements_uniques", 50))
-    bilan_path = ecrire_bilan_quotidien(bilan, len(resultats), objectif, erreurs, sortie)
+    bilan_path = ecrire_bilan_quotidien(bilan, len(resultats), erreurs, sortie)
     print(f"Bilan quotidien : {bilan_path.relative_to(RACINE)}")
-    print(f"OBJECTIF {objectif}/jour : {'ATTEINT' if len(resultats) >= objectif else 'NON ATTEINT'} ({len(resultats)}/{objectif}).")
     print("InternetDB est compté comme enrichissement, pas comme source indépendante de découverte.")
     print(f"Preuves de provenance créées : {len(registre.preuves_creees)}")
     afficher_familles()

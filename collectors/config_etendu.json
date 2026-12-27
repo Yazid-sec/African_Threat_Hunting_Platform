@@ -433,7 +433,6 @@
     "tentatives_max": 100,
     "cotation": "B3"
   },
-  "objectif_quotidien_elements_uniques": 50,
   "flux_rss_timeout_secondes": 25,
   "tentatives_http": 3
 }

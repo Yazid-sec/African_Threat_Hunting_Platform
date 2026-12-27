@@ -1,8 +1,6 @@
 {
   "date_execution": "2026-12-25T14:16:37+01:00",
-  "objectif_elements_uniques": 50,
   "elements_uniques_collectes": 30,
-  "objectif_atteint": false,
   "export_fiches": "collecte_etendue_20261225_141637.json",
   "sources": [
     {
