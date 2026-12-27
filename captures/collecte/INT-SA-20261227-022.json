@@ -1,0 +1,30 @@
+{
+  "id": "INT-SA-20261227-022",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/108.157.113.118",
+  "date_collecte": "2026-12-27T17:44:39+01:00",
+  "empreinte_sha256": "b01894ccd9c8c557aa90608b08d26bd8f6ba2909abd874e91529cbf6e081ab6d",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine starteed-neo.systeme.io : 108.157.113.118; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : cdn, cloud.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "108[.]157[.]113[.]118"
+    },
+    {
+      "type": "domain",
+      "valeur": "starteed-neo[.]systeme[.]io"
+    }
+  ],
+  "details": {
+    "adresse": "108.157.113.118",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "cdn",
+      "cloud"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "INT-SA-20261227-026",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/46.151.182.13",
+  "date_collecte": "2026-12-27T17:44:39+01:00",
+  "empreinte_sha256": "a55b5f7cc36c9c2ec54821f5503b673e8241c57fe569c227ed4748c34ef7b428",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine dijiitallbbvvaaa7853.top : 46.151.182.13; ports répertoriés : 21, 22, 53, 80, 110, 143, 443, 465, 8443, 8880; CVE répertoriées : aucune; étiquettes : starttls, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "46[.]151[.]182[.]13"
+    },
+    {
+      "type": "domain",
+      "valeur": "dijiitallbbvvaaa7853[.]top"
+    }
+  ],
+  "details": {
+    "adresse": "46.151.182.13",
+    "ports": [
+      21,
+      22,
+      53,
+      80,
+      110,
+      143,
+      443,
+      465,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "starttls",
+      "pqc"
+    ]
+  }
+}

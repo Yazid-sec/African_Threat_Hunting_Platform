@@ -1,0 +1,30 @@
+{
+  "id": "INT-SA-20261227-028",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/216.150.16.193",
+  "date_collecte": "2026-12-27T17:44:39+01:00",
+  "empreinte_sha256": "932fb9164272f14367b77bf6854bd13c5ba21a4ef53d399493958de1558b9928",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine www.ledger-web.app : 216.150.16.193; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : mptcp, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "216[.]150[.]16[.]193"
+    },
+    {
+      "type": "domain",
+      "valeur": "www[.]ledger-web[.]app"
+    }
+  ],
+  "details": {
+    "adresse": "216.150.16.193",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "mptcp",
+      "pqc"
+    ]
+  }
+}

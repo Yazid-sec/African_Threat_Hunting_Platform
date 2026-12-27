@@ -1,0 +1,29 @@
+{
+  "id": "INT-SA-20261227-019",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/185.199.108.153",
+  "date_collecte": "2026-12-27T17:44:39+01:00",
+  "empreinte_sha256": "7b8fc42e9a40b880264a49e751ab4619df8a1dd5aaa14df3cea686c72a39376c",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine naincy-virk.github.io : 185.199.108.153; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "185[.]199[.]108[.]153"
+    },
+    {
+      "type": "domain",
+      "valeur": "naincy-virk[.]github[.]io"
+    }
+  ],
+  "details": {
+    "adresse": "185.199.108.153",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "pqc"
+    ]
+  }
+}

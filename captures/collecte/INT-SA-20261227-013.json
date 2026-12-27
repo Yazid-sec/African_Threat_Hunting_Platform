@@ -1,0 +1,30 @@
+{
+  "id": "INT-SA-20261227-013",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/64.29.17.131",
+  "date_collecte": "2026-12-27T15:14:56+01:00",
+  "empreinte_sha256": "6f9f88e3fb509c7852b2e636c9e34de70ceac2b018947427454bb54eb78aa4cf",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine battery-support-ledger-livelogin-e7.vercel.app : 64.29.17.131; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : mptcp, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "64[.]29[.]17[.]131"
+    },
+    {
+      "type": "domain",
+      "valeur": "battery-support-ledger-livelogin-e7[.]vercel[.]app"
+    }
+  ],
+  "details": {
+    "adresse": "64.29.17.131",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "mptcp",
+      "pqc"
+    ]
+  }
+}

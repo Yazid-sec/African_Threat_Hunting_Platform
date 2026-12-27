@@ -1,0 +1,30 @@
+{
+  "id": "INT-SA-20261227-025",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/170.33.96.17",
+  "date_collecte": "2026-12-27T17:44:39+01:00",
+  "empreinte_sha256": "624bffa9af1e2fb0fbcc2cbecff788ea4d4fc15661ca0fe45c9e2194dacf47b0",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine accounts.binancezh.info : 170.33.96.17; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : mptcp, cloud.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "170[.]33[.]96[.]17"
+    },
+    {
+      "type": "domain",
+      "valeur": "accounts[.]binancezh[.]info"
+    }
+  ],
+  "details": {
+    "adresse": "170.33.96.17",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "mptcp",
+      "cloud"
+    ]
+  }
+}

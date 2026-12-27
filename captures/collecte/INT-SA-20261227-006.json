@@ -1,0 +1,30 @@
+{
+  "id": "INT-SA-20261227-006",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/47.79.91.184",
+  "date_collecte": "2026-12-27T15:14:56+01:00",
+  "empreinte_sha256": "64c0be2acc6e71486d5c1d450f276ec1a8dbfb2674663c9f43e928e1f23a0bb5",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine aramex.track-ej.com : 47.79.91.184; ports répertoriés : 443; CVE répertoriées : aucune; étiquettes : mptcp, cloud, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "47[.]79[.]91[.]184"
+    },
+    {
+      "type": "domain",
+      "valeur": "aramex[.]track-ej[.]com"
+    }
+  ],
+  "details": {
+    "adresse": "47.79.91.184",
+    "ports": [
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "mptcp",
+      "cloud",
+      "pqc"
+    ]
+  }
+}

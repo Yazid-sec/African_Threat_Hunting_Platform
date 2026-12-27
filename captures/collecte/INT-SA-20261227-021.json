@@ -1,0 +1,46 @@
+{
+  "id": "INT-SA-20261227-021",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.67.184.123",
+  "date_collecte": "2026-12-27T17:44:39+01:00",
+  "empreinte_sha256": "2881def16cf1ce7029a956804bf89c5f2ade49f3d31dd2b9efe9215a344cb491",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine declaration-confirmation-f51d.90348956.workers.dev : 172.67.184.123; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : CVE-2019-11358, CVE-2020-11022, CVE-2020-11023; étiquettes : cdn, pqc, http3.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]67[.]184[.]123"
+    },
+    {
+      "type": "domain",
+      "valeur": "declaration-confirmation-f51d[.]90348956[.]workers[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.67.184.123",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [
+      "CVE-2019-11358",
+      "CVE-2020-11022",
+      "CVE-2020-11023"
+    ],
+    "tags": [
+      "cdn",
+      "pqc",
+      "http3"
+    ]
+  }
+}

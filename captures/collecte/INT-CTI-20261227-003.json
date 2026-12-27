@@ -1,0 +1,17 @@
+{
+  "id": "INT-CTI-20261227-003",
+  "source_nom": "OpenPhish Community Feed",
+  "source_url": "https://www.openphish.com/feed.txt",
+  "date_collecte": "2026-12-27T15:14:56+01:00",
+  "empreinte_sha256": "7b27e4fa7f77a4041b469b32c96ab26506f5ad9722906b7a933d7936822a45f1",
+  "resume_sanitise": "URL signalée par le flux public OpenPhish, associée à un domaine africain : hxxps://www[.]roblox[.]com[.]et/users/2873117132/profile",
+  "ioc_defang": [
+    {
+      "type": "url",
+      "valeur": "hxxps://www[.]roblox[.]com[.]et/users/2873117132/profile"
+    }
+  ],
+  "details": {
+    "indicateur": "hxxps://www[.]roblox[.]com[.]et/users/2873117132/profile"
+  }
+}

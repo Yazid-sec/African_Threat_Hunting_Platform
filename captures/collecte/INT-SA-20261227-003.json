@@ -1,0 +1,42 @@
+{
+  "id": "INT-SA-20261227-003",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.47.183",
+  "date_collecte": "2026-12-27T15:14:56+01:00",
+  "empreinte_sha256": "98368a86a0115abc2f5d7bddafc56936190bda58b40cb2a39abf5f28f8bfc2a5",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine judy500amazon1230dailyshopperus.pages.dev : 172.66.47.183; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : http3, pqc, cdn.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]47[.]183"
+    },
+    {
+      "type": "domain",
+      "valeur": "judy500amazon1230dailyshopperus[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.47.183",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "http3",
+      "pqc",
+      "cdn"
+    ]
+  }
+}

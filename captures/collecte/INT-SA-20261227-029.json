@@ -1,0 +1,42 @@
+{
+  "id": "INT-SA-20261227-029",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/104.21.16.1",
+  "date_collecte": "2026-12-27T17:44:39+01:00",
+  "empreinte_sha256": "1aaae46867f9680d10b250e1d46c08e46d231ac0b02246baf203b8f354d1c6d1",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine coinbase-advanced-trial.pages.dev : 104.21.16.1; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "104[.]21[.]16[.]1"
+    },
+    {
+      "type": "domain",
+      "valeur": "coinbase-advanced-trial[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "104.21.16.1",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn",
+      "pqc",
+      "http3"
+    ]
+  }
+}

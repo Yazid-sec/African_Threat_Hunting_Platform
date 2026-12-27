@@ -1,0 +1,40 @@
+{
+  "id": "INT-SA-20261227-018",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.67.172.196",
+  "date_collecte": "2026-12-27T17:44:39+01:00",
+  "empreinte_sha256": "5b4501857830799d800efc893fb0dccc6b47e4b2996d8885b40869d21d8df8a2",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine www.roblox.com.gr : 172.67.172.196; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]67[.]172[.]196"
+    },
+    {
+      "type": "domain",
+      "valeur": "www[.]roblox[.]com[.]gr"
+    }
+  ],
+  "details": {
+    "adresse": "172.67.172.196",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn"
+    ]
+  }
+}

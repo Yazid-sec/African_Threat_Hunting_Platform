@@ -1,0 +1,17 @@
+{
+  "id": "INT-CTI-20261227-001",
+  "source_nom": "OpenPhish Community Feed",
+  "source_url": "https://www.openphish.com/feed.txt",
+  "date_collecte": "2026-12-27T15:14:56+01:00",
+  "empreinte_sha256": "7cb8b0a632b8830d5e19187a9dc7fd4c7a129fa3cbc0deb3e1286834d4e3c4f3",
+  "resume_sanitise": "URL signalée par le flux public OpenPhish, associée à un domaine africain : hxxps://boa[.]mwananatz[.]co[.]tz/login[.]php",
+  "ioc_defang": [
+    {
+      "type": "url",
+      "valeur": "hxxps://boa[.]mwananatz[.]co[.]tz/login[.]php"
+    }
+  ],
+  "details": {
+    "indicateur": "hxxps://boa[.]mwananatz[.]co[.]tz/login[.]php"
+  }
+}

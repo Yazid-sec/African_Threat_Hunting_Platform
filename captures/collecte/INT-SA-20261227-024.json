@@ -1,0 +1,29 @@
+{
+  "id": "INT-SA-20261227-024",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/74.208.241.158",
+  "date_collecte": "2026-12-27T17:44:39+01:00",
+  "empreinte_sha256": "85503cc059f35950b59b5a2215526342fb4db151e403d7b3a0fa4c589695fc23",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine packagedeliveryupdateaddressfromus.s3.us-central-1.ionoscloud.com : 74.208.241.158; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "74[.]208[.]241[.]158"
+    },
+    {
+      "type": "domain",
+      "valeur": "packagedeliveryupdateaddressfromus[.]s3[.]us-central-1[.]ionoscloud[.]com"
+    }
+  ],
+  "details": {
+    "adresse": "74.208.241.158",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "pqc"
+    ]
+  }
+}
