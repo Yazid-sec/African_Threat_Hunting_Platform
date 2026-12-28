@@ -1,0 +1,961 @@
+{
+    "results": [
+        {
+            "publication_id": "PUB-001",
+            "entreprise": "Wavecome",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-02T09:46:48.371799+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI décrit un vendeur qui propose des identifiants VPN compromis pour accéder à une entreprise industrielle. Wavecomme, en tant que fournisseur de réseau mobile, utilise des technologies comme Linux Ubuntu et des services mobiles, ce qui rend la publication peu pertinente pour son environnement spécifique. Les technologies mentionnées (VPN) ne correspondent pas directement aux technologies de l'entreprise (services mobiles, messagerie, Linux Ubuntu), et le secteur industriel de la publication ne correspond pas au secteur télécom de Wavecomme.",
+                "faits_observes": [
+                    "La publication CTI décrit un vendeur proposant des identifiants VPN compromis pour accéder à une entreprise industrielle.",
+                    "Wavecomme est une entreprise de télécommunications fournissant des réseaux mobiles dans les pays MA, BF et CD.",
+                    "Wavecomme utilise des technologies comme Linux Ubuntu, services mobiles et messagerie, sans mention de VPN dans les technologies spécifiques.",
+                    "Le secteur de Wavecomme est le télécom, pas l'industrie, ce qui éloigne la publication CTI de son contexte."
+                ],
+                "hypothese": "Un vendeur pourrait proposer des identifiants VPN compromis pour accéant à des systèmes de Wavecomme, même si l'entreprise n'utilise pas de VPN traditionnels, en exploitant des services mobiles ou des infrastructures réseau pour créer un accès distant.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1078",
+                        "nom": "Valid Accounts",
+                        "justification": "L'offre de vente d'identifiants compromis suggère que des comptes valides pourraient être utilisés pour accéder à des systèmes, même si l'entreprise n'utilise pas de VPN traditionnels."
+                    },
+                    {
+                        "id": "T1133",
+                        "nom": "External Remote Services",
+                        "justification": "L'offre de vente d'identifiants pour accès distant pourrait impliquer l'utilisation d'external remote services pour accéder à des systèmes de Wavecomme."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérifier si des comptes utilisant des identifiants de test sont utilisés pour accéder à des systèmes de Wavecomme via des services externes.",
+                    "Analyser les accès à distance aux systèmes de gestion réseau (portail d'administration) avec des identifiants non autorisés."
+                ],
+                "sources_journaux": [
+                    "Journaux de sécurité des systèmes de gestion réseau (portail d'administration)",
+                    "Journaux de connexion des services mobiles"
+                ],
+                "indicateurs_recherche": [
+                    "Accès non autorisé à des portails d'administration réseau avec des identifiants de test",
+                    "Utilisation de comptes valides pour accéder à des services externes"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "La publication CTI ne mentionne pas de technologies spécifiques à Wavecomme (VPN), donc l'hypothèse est basée sur une interprétation.",
+                    "L'entreprise n'utilise pas de VPN traditionnels, donc l'hypothèse d'accès via des identifiants compromis est moins pertinente."
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "PUB-001",
+            "entreprise": "Industrial",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-04T21:28:13.648308+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI indique un vendeur qui propose des identifiants VPN compromis pour accéder à une entreprise industrielle. Cependant, l'entreprise 'Industrial' opère dans le secteur de la production de pièces automobiles avec des technologies spécifiques (VPN SSL, SCADA, ERP, Ubuntu) et des fournisseurs comme ScadaManager et PreMat. La publication ne fournit pas d'informations sur les identifiants réels ou des indices de compromission, ce qui réduit sa pertinence pour cette entreprise.",
+                "faits_observes": [
+                    "La publication CTI décrit une offre de vente d'identifiants VPN compromis pour accéder à une entreprise industrielle.",
+                    "L'entreprise 'Industrial' opère dans le secteur de la production de pièces automobiles avec des technologies incluant VPN SSL, SC.ADA, ERP et Ubuntu.",
+                    "Les fournisseurs clés de l'entreprise sont ScadaManager et PreMat, qui pourraient être des cibles de l'offre de vente.",
+                    "Les données sensibles simulées incluent des identifiants fictifs, ce qui indique que l'entreprise utilise des identifiants temporaires ou testés."
+                ],
+                "hypothese": "Un vendeur a peut-être revendu des identifiants VPN compromis pour accéder à l'interface SCADA de supervision ou au portail VPN de l'entreprise, mais ces identifiants n'ont pas été utilisés pour accéder aux systèmes SCADA ou aux applications ERP.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1078",
+                        "nom": "Valid Accounts",
+                        "justification": "L'offre de vente d'identifiants VPN compromis suggère que des comptes valides ont été compromis ou revendus, ce qui correspond à la technique T1078."
+                    },
+                    {
+                        "id": "T1133",
+                        "nom": "External Remote Services",
+                        "justification": "L'offre de vente d'identifiants VPN compromis pourrait permettre l'accès distant aux systèmes SCADA via des services externes, ce qui correspond à T1133."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérifier les connexions réseau pour détecter des accès externes à l'interface SCADA de supervision ou au portail VPN.",
+                    "Analyser les logs de l'application ERP pour identifier des connexions non autorisées ou des accès suspects.",
+                    "Rechercher des signes d'activité de compromission des comptes VPN (ex: connexions multiples, accès à des ressources non autorisées)."
+                ],
+                "sources_journaux": [
+                    "Journaux de sécurité des systèmes SCADA",
+                    "Journaux de connexion du portail VPN",
+                    "Journaux d'activité de l'ERP"
+                ],
+                "indicateurs_recherche": [
+                    "Nombre d'accès externes à l'interface SCADA de supervision",
+                    "Activité de connexion non autorisée au portail VPN",
+                    "Signes d'activité de compromission des comptes VPN (ex: connexions multiples, accès à des ressources non autorisées)"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "La publication CTI ne fournit pas d'informations sur les identifiants réels ou des indices de compromission, ce qui réduit la pertinence.",
+                    "L'entreprise utilise des identifiants fictifs pour les données sensibles, ce qui complique la détection des comptes compromis.",
+                    "Les techniques MITRE T1078 et T1133 sont basées sur des hypothèses et ne peuvent être confirmées sans données supplémentaires."
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-TG-20261204-001",
+            "entreprise": "Wavecome",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-04T22:00:45.247895+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "Le groupe Liminal Panda cible les opérateurs télécoms en Afrique et en Asie du Sud avec les outils SIGTRANslator et PingPong pour intercepter les données mobiles. Wavecome, fournisseur de réseau mobile en Maroc, Burkina Faso et Congo, est potentiellement ciblé en raison de sa présence géographique et de ses technologies de services mobiles.",
+                "faits_observes": [
+                    "Wavecome opère dans les pays ciblés par Liminal Panda (Maroc, Burkina Faso, Congo)",
+                    "Liminal Panda utilise des outils SIGTRANslator et PingPong pour intercepter les données mobiles",
+                    "Wavecome utilise des technologies de services mobiles, messagerie et Linux Ubuntu"
+                ],
+                "hypothese": "L'outil SIGTRANslator a été utilisé pour intercepter les communications mobiles de Wavecome, entraînant une tentative d'accès non autorisé au portail d'administration réseau ou à des données clients.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1078",
+                        "nom": "Valid Accounts",
+                        "justification": "L'interception des données mobiles pourrait permettre d'obtenir des identifiants de comptes valides pour accéder au portail d'administration réseau."
+                    },
+                    {
+                        "id": "T1021",
+                        "nom": "Remote Services",
+                        "justification": "L'outil SIGTRANslator pourrait être utilisé pour établir des services réseau externes pour intercepter les données mobiles de Wavecome."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des connexions réseau à l'adresse IP des serveurs de Wavecome utilisant le protocole SIGTRAN",
+                    "Analyse des logs de l'application mobile et du portail d'administration réseau pour détecter des accès non autorisés",
+                    "Recherche d'activités de phishing ciblant les employés de Wavecome via des messages de messagerie"
+                ],
+                "sources_journaux": [
+                    "Journaux de sécurité des serveurs Linux Ubuntu",
+                    "Journaux d'activité du portail d'administration réseau",
+                    "Journaux de messagerie interne"
+                ],
+                "indicateurs_recherche": [
+                    "Connexions réseau avec le protocole SIGTRAN",
+                    "Accès non autorisé au portail d'administration réseau",
+                    "Messages de phishing ciblant les employés"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "La publication CTI ne fournit pas d'indications précises sur l'utilisation des outils SIGTRANslator et PingPong par Liminal Panda",
+                    "L'absence de données sur les activités récentes de Wavecome pour valider l'hypothèse",
+                    "Les techniques MITRE T1078 et T1021 sont hypothétiques et nécessitent une vérification supplémentaire"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-CTI-20261204-001",
+            "entreprise": "Industrial",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-04T22:19:19.543716+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI identifie un domaine hameçonnage : hxxps://aramex[.]qj-track-au[.]com/ (hors filtre Afrique). Ce domaine n'est pas présent dans le profil de l'entreprise, qui opère en Maroc (MA), Burkina Faso (BF) et Benin (BN). L'entreprise utilise des technologies comme le VPN SSL, SCADA et Ubuntu, mais le domaine signalé n'est pas lié à ses fournisseurs (ScadaManager, PreMat) ou à ses applications spécifiques (interface SCADA, portail VPN, ERP). Aucun lien direct avec ses infrastructures ou données sensibles simulées n'est établi.",
+                "faits_observes": [
+                    "URL de hameçonnage signalée : hxxps://aramex[.]qj-track-au[.]com/",
+                    "Hors filtre Afrique : aucun domaine africain dans le flux aujourd'hui",
+                    "Source : OpenPhish Community Feed"
+                ],
+                "hypothese": "Il serait pertinent de rechercher si ce domaine hameçonnage a été utilisé pour cibler les identifiants VPN de l'entreprise, en particulier dans le contexte de ses fournisseurs de services (ScadaManager, PreMat) ou de ses applications de supervision SCADA, en raison de la présence de technologies comme le VPN SSL et les systèmes SCADA dans son profil.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1566",
+                        "nom": "Phishing",
+                        "justification": "La publication identifie un domaine hameçonnage (URL de phishing) qui pourrait être utilisé pour cibler les identifiants VPN de l'entreprise, en particulier dans le contexte de ses technologies de VPN SSL et de SCADA."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des connexions VPN récentes pour détecter des tentatives d'accès à des identifiants VPN",
+                    "Analyse des journaux d'authentification pour identifier des connexions suspectes liées aux identifiants VPN",
+                    "Recherche d'activités de phishing ciblant les systèmes SCADA via les fournisseurs ScadaManager ou PreMat"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification des systèmes VPN",
+                    "Journaux des applications SCADA",
+                    "Journaux des fournisseurs ScadaManager et PreMat"
+                ],
+                "indicateurs_recherche": [
+                    "https://aramex.qj-track-au.com/"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "Aucun lien direct entre le domaine signalé et les fournisseurs ou applications spécifiques de l'entreprise",
+                    "Aucune preuve de compromission des identifiants VPN ou des systèmes SCADA",
+                    "Le domaine hameçonnage n'est pas présent dans les pays ou secteurs ciblés de l'entreprise (MA, BF, BN)",
+                    "Aucun indicateur de compromission direct pour les systèmes SCADA ou les identifiants VPN n'est disponible"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-CTI-20261204-002",
+            "entreprise": "Industrial",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-05T07:59:57.676027+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI indique un domaine hameçonnage signalé : hxxp://aramex[.]qg-track-au[.]com/. Ce domaine est associé à un flux public d'OpenPhish Community Feed (fiabilité C2) et n'est pas présent dans le flux africain aujourd'hui. Le profil de l'entreprise Industrial (secteur automobile, pays MA, BF, BN) utilise des technologies comme VPN SSL, SCADA, ERP et Ubuntu. Aucun lien direct entre le domaine hameçonnage et les infrastructures spécifiques de l'entreprise n'est établi.",
+                "faits_observes": [
+                    "URL de hameçonnage signalée : hxxp://aramex[.]qg-track-au[.]com/",
+                    "Hors filtre Afrique : aucun domaine africain dans le flux aujourd'hui",
+                    "Source : OpenPhish Community Feed",
+                    "Fiabilité source : C2",
+                    "Statut : RÉEL",
+                    "Date de collecte : 2026-12-04T10:34:42",
+                    "Collecte par : Yazid KABRE",
+                    "TLP : TLP:CLEAR"
+                ],
+                "hypothese": "Il serait pertinent de rechercher des activités de phishing ciblant les identifiants VPN potentiellement compromis ou revendus, en particulier pour les utilisateurs de l'interface SCADA de supervision et du portail VPN de l'entreprise Industrial, en raison de l'utilisation de technologies comme le VPN SSL et les systèmes SCADA.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1566",
+                        "nom": "Phishing",
+                        "justification": "La publication indique un domaine hameçonnage (URL de phishing) signalé par OpenPhish, ce qui correspond à l'utilisation de messages frauduleux pour compromettre des cibles. Le profil de l'entreprise utilise des technologies comme le portail VPN et l'interface SCADA de supervision, ce qui pourrait être ciblé par des campagnes de phishing."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des journaux d'authentification pour des tentatives de connexion à des comptes VPN",
+                    "Analyse des connexions VPN pour des connexions inhabituelles ou non autorisées",
+                    "Recherche d'activités de phishing via les journaux des applications SCADA",
+                    "Vérification des connexions réseau pour des tentatives de connexion à des domaines suspects"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification",
+                    "Journaux réseau",
+                    "Journaux des applications SCADA",
+                    "Journaux du portail VPN"
+                ],
+                "indicateurs_recherche": [
+                    "http://aramex.qg-track-au.com/"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "Aucun lien direct entre le domaine hameçonnage et les infrastructures spécifiques de l'entreprise (VPN, SCADA) n'est établi",
+                    "La publication ne fournit pas d'informations sur les identifiants ou comptes spécifiques de l'entreprise",
+                    "Aucune preuve directe de compromission des comptes ou systèmes industriels n'est disponible",
+                    "Le domaine hameçonnage n'est pas associé à un fournisseur ou technologie spécifique de l'entreprise"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-INST-20261204-001",
+            "entreprise": "Industrial",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-05T08:09:38.855935+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI indique que CISA a ajouté une vulnérabilité exploitée à son catalogue. Le profil de l'entreprise (secteur automobile, pays MA, BF, BN, technologies incluant SCADA, VPN SSL, Ubuntu) ne présente aucun lien direct avec cette vulnérabilité spécifique. Aucun détail technique ou géographique concret n'est partagé entre la publication et le profil de l'entreprise.",
+                "faits_observes": [
+                    "CISA a ajouté une vulnérabilité exploitée à son catalogue",
+                    "Source : CISA Cybersecurity Advisories",
+                    "URL : https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+                    "Statut : RÉEL",
+                    "Fiabilité source : B2",
+                    "TLP : TLP:CLEAR"
+                ],
+                "hypothese": "Il serait pertinent de rechercher si des vulnérabilités connues exploitées par CISA (comme celles mentionnées dans le bulletin) pourraient être présentes dans les infrastructures SCADA ou VPN de l'entreprise, en particulier en lien avec les fournisseurs ScadaManager et PreMat.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1078",
+                        "nom": "Valid Accounts",
+                        "justification": "La publication mentionne une vulnérabilité exploitée, ce qui pourrait impliquer l'utilisation de comptes valides pour accéder à des systèmes industriels, mais aucun élément spécifique n'est fourni dans la publication."
+                    },
+                    {
+                        "id": "T1133",
+                        "nom": "External Remote Services",
+                        "justification": "La publication indique une vulnérabilité exploitée, ce qui pourrait impliquer des services d'accès distant exposés, mais aucune technologie spécifique ou scénario n'est détaillé dans la publication."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des journaux d'authentification pour des connexions récentes sur les systèmes SCADA",
+                    "Analyse des connexions VPN pour des accès externes suspects",
+                    "Recherche d'activités inhabituelles sur les systèmes Ubuntu utilisés pour les applications SCADA",
+                    "Vérification des fournisseurs ScadaManager et PreMat pour des vulnérabilités connues"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification des systèmes SCADA",
+                    "Journaux de connexions VPN",
+                    "Journaux réseau des systèmes Ubuntu",
+                    "Fournisseurs ScadaManager et PreMat"
+                ],
+                "indicateurs_recherche": [],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "Aucun indicateur spécifique (IP, URL, etc.) n'est fourni dans la publication CTI",
+                    "Aucun lien direct entre la vulnérabilité exploitée et les technologies ou fournisseurs de l'entreprise",
+                    "La publication ne précise pas la vulnérabilité exploitée (ID CVE ou autre)",
+                    "Aucune information géographique ou sectorielle concrète pour l'entreprise dans la publication"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-INST-20261204-002",
+            "entreprise": "Industrial",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-05T08:18:55.344174+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI décrit un guide institutionnel de coordination pour la défense des infrastructures critiques (CISA). Elle ne mentionne pas de menace spécifique à l'entreprise, mais indique que ce guide s'applique au secteur de l'industrie. L'entreprise concernée est située en Maroc (MA), en Burkina Faso (BF) et en Bénin (BN), et utilise des technologies comme SCADA, ERP et VPN SSL. Cependant, la publication ne fournit aucun indicateur ou élément concret lié à l'entreprise spécifique ou à ses infrastructures.",
+                "faits_observes": [
+                    "Bulletin institutionnel : Defense Critical Infrastructure Community Coordination Guide",
+                    "Categorie : institutionnel",
+                    "Source : CISA Cybersecurity Advisories",
+                    "Statut : RÉEL",
+                    "Niveau : secteur",
+                    "Date de collecte : 2026-12-04T10:34:42",
+                    "Collecte par : Yazid KABRE",
+                    "Fiabilite source : B2",
+                    "TLP : TLP:CLEAR",
+                    "URL : https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide"
+                ],
+                "hypothese": "Il serait pertinent de rechercher des connexions VPN non autorisées ou des accès distants suspects sur les systèmes SCADA de l'entreprise, en particulier en raison de l'utilisation de services de VPN SSL et de SCADA, mais aucune compromission n'est établie.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1133",
+                        "nom": "External Remote Services",
+                        "justification": "La publication mentionne un guide de coordination pour les infrastructures critiques, ce qui pourrait impliquer l'utilisation de services d'accès distant exposés, mais il n'y a pas d'élément spécifique indiquant l'utilisation de ces services dans le contexte de l'entreprise."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des journaux d'authentification pour des connexions VPN non autorisées",
+                    "Analyse des connexions réseau pour des accès distants suspects",
+                    "Recherche d'événements de sécurité liés aux systèmes SCADA",
+                    "Vérification des journaux des applications SCADA pour des modifications non autorisées"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification",
+                    "Journaux réseau",
+                    "Journaux des applications SCADA"
+                ],
+                "indicateurs_recherche": [],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "Aucun indicateur spécifique à l'entreprise ou à ses infrastructures n'est fourni dans la publication",
+                    "La publication ne précise pas de menace directe ou d'éléments exploitables pour l'entreprise",
+                    "Il n'y a pas de lien direct entre le guide CISA et les technologies ou fournisseurs spécifiques de l'entreprise"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-INST-20261204-003",
+            "entreprise": "Industrial",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-05T08:28:32.093151+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "moyenne",
+                "resume_analyse": "La publication CTI indique que l'IA est liée à plus de la moitié des cybercrimes déclarés en Afrique (36 pays répondants) selon le rapport INTERPOL 2026. L'entreprise 'Industrial' opère dans le secteur de la production de pièces automobiles en Maroc (MA), Burkina Faso (BF) et Benin (BN), ce qui correspond à la région géographique concernée par le rapport. Cependant, le rapport ne fournit pas de preuves directes de ciblage spécifique à l'entreprise ou à ses infrastructures.",
+                "faits_observes": [
+                    "L'IA est liée à plus de la moitié des cybercrimes déclarés en Afrique (36 pays répondants)",
+                    "La cybercriminalité devient industrialisée et transfrontalière",
+                    "Source : INTERPOL (rapport africain 2026)",
+                    "URL : https://www.interpol.int/News-and-Events/News/2026/INTERPOL-report-finds-AI-linked-to-more-than-half-of-cybercrime-in-Africa",
+                    "Fiabilité de la source : B2",
+                    "TLP : CLEAR"
+                ],
+                "hypothese": "Il serait pertinent de rechercher des activités de compromission de comptes VPN ou d'accès distant non autorisé, en particulier dans le contexte de l'utilisation de services externes pour accéder à des systèmes SCADA, en raison de la mention de l'IA comme facteur clé dans plus de la moitié des cybercrimes déclarés en Afrique selon le rapport INTERPOL 2026.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1133",
+                        "nom": "External Remote Services",
+                        "justification": "La publication mentionne que la cybercriminalité devient industrialisée et transfrontalière, ce qui pourrait suggérer l'utilisation de services d'accès distant exposés pour des activités de compromission. L'entreprise utilise des systèmes SCADA et des services VPN, ce qui rend cette technique pertinente pour une analyse de threat hunting."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des journaux d'authentification pour détecter des connexions VPN non autorisées",
+                    "Analyse des connexions réseau pour identifier des accès distants non autorisés aux systèmes SCADA",
+                    "Recherche d'activités inhabituelles sur les applications SCADA de supervision",
+                    "Vérification des journaux des fournisseurs ScadaManager et PreMat pour des signes d'activité anormale"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification des systèmes VPN",
+                    "Journaux réseau des systèmes SCADA",
+                    "Journaux des applications SCADA de supervision",
+                    "Journaux des fournisseurs ScadaManager et PreMat"
+                ],
+                "indicateurs_recherche": [],
+                "niveau_confiance": "moyen",
+                "limites": [
+                    "Aucun indicateur spécifique (IP, URL, email, etc.) n'est fourni dans la publication CTI",
+                    "Le rapport INTERPOL ne précise pas de ciblage direct de l'entreprise ou de ses infrastructures",
+                    "Il n'y a pas de preuve directe de compromission de comptes ou d'accès distant à l'entreprise",
+                    "La publication ne mentionne pas de techniques spécifiques d'IA utilisées dans les cybercrimes"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-OSINT-20261204-001",
+            "entreprise": "Industrial",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-05T08:37:07.261237+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI mentionne une hausse de la fraude au SIM swap au Kenya en 2025 et un ciblage des services de mobile money par le rapport INTERPOL 2026. Le profil de l'entreprise Industrial, opérant dans le secteur de la production de pièces automobiles en Maroc (MA), Burkina Faso (BF) et Benin (BN), utilise des technologies comme SCADA, ERP et VPN SSL. Aucun lien direct avec le Kenya, les services mobile money ou les menaces SIM swap n'est établi dans le profil de l'entreprise.",
+                "faits_observes": [
+                    "hausse de la fraude au SIM swap au Kenya en 2025",
+                    "ciblage des services de mobile money",
+                    "rapport INTERPOL 2026",
+                    "source : The Star (Kenya)",
+                    "url : https://www.the-star.co.ke/news/2026-08-05-interpol-kenyans-lost-sh500m-in-sim-swap-fraud"
+                ],
+                "hypothese": "Il serait pertinent de rechercher si des identifiants VPN potentiellement compromis ou revendus pourraient être utilisés dans le contexte de la fraude au SIM swap au Kenya, en particulier pour des opérations liées aux services mobile money, bien que le profil de l'entreprise n'indique pas de présence directe dans le Kenya ou d'activités mobile money.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1078",
+                        "nom": "Valid Accounts",
+                        "justification": "La fraude au SIM swap implique souvent l'utilisation de comptes valides pour accéder à des systèmes, mais la publication ne mentionne pas de comptes spécifiques à l'entreprise."
+                    },
+                    {
+                        "id": "T1133",
+                        "nom": "External Remote Services",
+                        "justification": "Les services mobile money peuvent être exposés via des services d'accès distant, mais la publication ne fournit pas d'éléments concrets sur l'utilisation de services externes par l'entreprise."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des journaux d'authentification pour des connexions VPN récentes",
+                    "Analyse des connexions réseau pour des activités inhabituelles liées aux services mobile money",
+                    "Recherche d'activités de compromission de comptes dans les systèmes SCADA et ERP"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification des systèmes SCADA",
+                    "Journaux réseau des connexions VPN",
+                    "Journaux des applications ERP"
+                ],
+                "indicateurs_recherche": [
+                    "https://www.the-star.co.ke/news/2026-08-05-interpol-kenyans-lost-sh500m-in-sim-swap-fraud"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "Aucun lien géographique direct entre l'entreprise (MA, BF, BN) et le Kenya",
+                    "Aucune mention des services mobile money ou SIM swap dans le profil de l'entreprise",
+                    "La publication ne fournit pas d'indicatifs spécifiques pour l'entreprise (pas d'identifiants, adresses IP, etc.)",
+                    "Aucune preuve directe de compromission des systèmes industriels ou des comptes de l'entreprise"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-OSINT-20261204-002",
+            "entreprise": "Industrial",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-05T08:45:39.317156+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "moyenne",
+                "resume_analyse": "La publication CTI mentione une augmentation des attaques ciblant le secteur manufacturier africain, avec une moyenne de 1 872 attaques par semaine selon un fournisseur. Le profil de l'entreprise Industrial, active dans la production de pièces automobiles en Maroc (MA), Burkina Faso (BF) et Benin (BN), utilise des technologies comme SCADA, ERP et VPN SSL. La menace concerne le secteur manufacturier, ce qui correspond au sous-secteur de l'entreprise, mais aucun ciblage direct ou lien spécifique avec ses infrastructures n'est établi.",
+                "faits_observes": [
+                    "Article du 30/09/2025 sur les cybermenaces du secteur manufacturier africain",
+                    "Rançongiciels, vente d'accès aux réseaux industriels",
+                    "Moyenne annoncée de 1 872 attaques par semaine selon le fournisseur cité",
+                    "Source : iMaliMatters (https://imalimatters.co.za/worlds-manufacturing-sector-faces-rising-cyber-threats/)",
+                    "Statut : RÉEL",
+                    "Niveau : secteur",
+                    "Fiabilité source : C3"
+                ],
+                "hypothese": "Il serait pertinent de rechercher des activités de vente d'accès aux réseaux industriels ou des rançongiciels sur les systèmes SCADA de l'entreprise, en particulier en lien avec les fournisseurs ScadaManager et PreMat, compte tenu de la menace observée dans le secteur manufacturier africain.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1078",
+                        "nom": "Valid Accounts",
+                        "justification": "La publication mentionne la vente d'accès aux réseaux industriels, ce qui pourrait impliquer l'utilisation de comptes valides pour accéder à des systèmes SCADA."
+                    },
+                    {
+                        "id": "T1133",
+                        "nom": "External Remote Services",
+                        "justification": "La menace inclut des rançongiciels et des accès distants suspects, ce qui pourrait correspondre à l'utilisation de services d'accès distant exposés."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des journaux d'authentification pour des connexions SCADA",
+                    "Analyse des connexions VPN associées au portail VPN de l'entreprise",
+                    "Recherche d'activités inhabituelles sur les systèmes SCADA",
+                    "Vérification des fournisseurs ScadaManager et PreMat pour des signalements de compromission"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification des systèmes SCADA",
+                    "Journaux de connexions VPN",
+                    "Journaux des applications SCADA de supervision"
+                ],
+                "indicateurs_recherche": [],
+                "niveau_confiance": "moyen",
+                "limites": [
+                    "Aucun indicateur spécifique (IP, URL, etc.) n'est mentionné dans la publication CTI",
+                    "Aucune preuve directe de compromission des systèmes SCADA ou des fournisseurs",
+                    "La menace est sectorielle, mais pas ciblée directement sur l'entreprise",
+                    "Les technologies SCADA et VPN SSL sont présentes, mais la publication ne précise pas leur utilisation dans le contexte de l'entreprise"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-TG-20261204-001",
+            "entreprise": "Industrial",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-05T08:53:13.026428+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI indique que le groupe Liminal Panda cible les opérateurs télécoms en Afrique et en Asie du Sud avec les outils SIGTRANslator et PingPong pour intercepter les données mobiles. L'entreprise 'Industrial' opère dans le secteur de la production de pièces automobiles en Maroc (MA), Burkina Faso (BF) et Benin (BN), utilisant des technologies comme VPN SSL, SCADA, ERP et Ubuntu. Aucun lien direct avec les opérations de l'entreprise ou ses infrastructures n'est établi.",
+                "faits_observes": [
+                    "Publication du 20/11/2024 sur le canal public The Hacker News",
+                    "Le groupe Liminal Panda cible les opérateurs télécoms en Afrique et en Asie du Sud",
+                    "Les outils SIGTRANslator et PingPong sont utilisés pour intercepter les données mobiles"
+                ],
+                "hypothese": "Il serait pertinent de rechercher si des activités de ciblage de réseaux télécoms avec les outils SIGTRANslator et PingPong pourraient affecter les connexions VPN de l'entreprise, en particulier en cas de compromission d'identifiants VPN ou de modifications non autorisées des paramètres SCADA.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1021",
+                        "nom": "Remote Services",
+                        "justification": "La publication mentionne l'utilisation d'outils pour intercepter les données mobiles, ce qui pourrait impliquer l'utilisation de services distants pour accéder à des systèmes réseau, comme les connexions VPN de l'entreprise."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des journaux d'authentification pour détecter des connexions VPN non autorisées",
+                    "Analyse des connexions réseau pour identifier des activités suspectes liées aux outils SIGTRANslator et PingPong",
+                    "Recherche d'événements de sécurité liés à des modifications non autorisées des paramètres SCADA"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification des systèmes VPN",
+                    "Journaux réseau des infrastructures SCADA",
+                    "Journaux d'événements de sécurité"
+                ],
+                "indicateurs_recherche": [
+                    "SIGTRANslator",
+                    "PingPong"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "Aucun lien direct entre l'entreprise et les opérations de ciblage de Liminal Panda n'est établi",
+                    "Les technologies mentionnées dans la publication (SIGTRANslator, PingPong) ne sont pas explicitement présentes dans le profil de l'entreprise",
+                    "Aucune preuve directe de compromission d'identifiants VPN ou de modifications SCADA n'est disponible"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-DW-20261108-001",
+            "entreprise": "Industrial",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-05T09:01:46.930337+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI mentionne la présence du groupe de rançongiciel Sarcoma Group dans des sources ouvertes via Ahmia (Tor), sans lien direct avec un .onion ouvert. L'entreprise 'Industrial' opère dans le secteur de la production de pièces automobiles en Maroc (MA), Burkina Faso (BF) et Benin (BN), utilisant des technologies comme SCADA, ERP et Ubuntu. Aucun lien concret avec les technologies ou les fournisseurs spécifiques de l'entreprise n'est établi dans la publication.",
+                "faits_observes": [
+                    "Recherche passive Ahmia (africa industry leak) : mention du groupe de rançongiciel Sarcoma Group recoupée en sources ouvertes",
+                    "aucun lien .onion ouvert",
+                    "source : Ahmia (Tor) avec l'URL http://juhanurmihxlp77nkq76byazcldy2hlmovfu2epvl5ankdibsot4csyd.onion",
+                    "statut : RÉEL",
+                    "niveau : secteur",
+                    "date_collecte : 2026-11-08T21:15:00",
+                    "collecte_par : Yazid KABRE",
+                    "fiabilite_source : D2",
+                    "tlp : TLP:AMBER"
+                ],
+                "hypothese": "Il serait pertinent de rechercher si des identifiants VPN potentiellement compromis ou revendus (scénario prioritaire de l'entreprise) sont associés à des connexions avec des fournisseurs comme ScadaManager ou PreMat, en se concentrant sur les journaux d'authentification et les connexions VPN pour identifier des activités inhabituelles.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1078",
+                        "nom": "Valid Accounts",
+                        "justification": "La publication mentionne des identifiants potentiellement compromis ou revendus (scénario prioritaire de l'entreprise), mais sans preuve directe d'utilisation de comptes valides pour accéder à un système."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des journaux d'authentification pour détecter des connexions VPN avec des identifiants suspects",
+                    "Analyse des connexions VPN pour identifier des activités inhabituelles liées aux fournisseurs ScadaManager ou PreMat",
+                    "Recherche d'événements de sécurité associés à des connexions SCADA non autorisées"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification",
+                    "Journaux réseau",
+                    "Journaux des applications SCADA"
+                ],
+                "indicateurs_recherche": [
+                    "http://juhanurmihxlp77nkq76byazcldy2hlmovfu2epvl5ankdibsot4csyd.onion"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "Aucun lien direct entre le groupe Sarcoma Group et les technologies ou fournisseurs spécifiques de l'entreprise",
+                    "Aucune preuve directe d'utilisation de comptes valides ou d'activités de compromission",
+                    "La publication ne fournit pas d'indications sur les identifiants ou les connexions spécifiques à l'entreprise",
+                    "La fiabilité de la source (D2) est faible pour établir un lien concret avec l'entreprise"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-CTI-20261204-001",
+            "entreprise": "Wavecome",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-05T09:29:20.755071+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI identifie un domaine hameçonnage (hxxps://aramex[.]qj-track-au[.]com/) signalé par le flux public OpenPhish Community Feed. Ce domaine n'est pas présent dans le flux africain (aucun domaine africain dans le flux aujourd'hui). L'entreprise Wavecome, fournisseur de réseau mobile en Maroc (MA), Burkina Faso (BF) et République Démocratique du Congo (CD), utilise des technologies comme Linux Ubuntu et des applications web et mobiles. Aucun lien direct avec l'environnement technique ou géographique spécifique de Wavecome n'est établi dans la publication.",
+                "faits_observes": [
+                    "URL de hameçonnage signalée : hxxps://aramex[.]qj-track-au[.]com/",
+                    "Hors filtre Afrique : aucun domaine africain dans le flux aujourd'hui",
+                    "Source : OpenPhish Community Feed",
+                    "Statut : RÉEL",
+                    "Fiabilité source : C2",
+                    "TLP : TLP:CLEAR",
+                    "Date de collecte : 2026-12-04T10:34:42",
+                    "Collecte par : Yazid KABRE"
+                ],
+                "hypothese": "Il serait pertinent de rechercher des activités de phishing ciblant les employés de Wavecome via un domaine hameçonnage similaire (aramex.qj-track-au.com) dans les journaux d'authentification et les connexions réseau, en particulier pour les applications web et mobiles utilisées par l'entreprise.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1566",
+                        "nom": "Phishing",
+                        "justification": "La publication identifie un domaine hameçonnage (aramex.qj-track-au.com) qui pourrait être utilisé pour des campagnes de phishing. Cependant, la publication ne fournit pas d'éléments spécifiques justifiant l'utilisation de messages frauduleux pour compromettre des cibles, ce qui est requis pour justifier T1566."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des journaux d'authentification pour des connexions suspectes via le domaine aramex.qj-track-au.com",
+                    "Analyse des connexions réseau pour des tentatives de connexion à des applications web ou mobiles utilisant ce domaine",
+                    "Recherche d'activités inhabituelles dans les journaux des applications web et mobiles de Wavecome"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification",
+                    "Journaux réseau",
+                    "Journaux des applications web et mobiles"
+                ],
+                "indicateurs_recherche": [
+                    "https://aramex.qj-track-au.com/"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "Aucun lien direct géographique ou technologique avec les pays (MA, BF, CD) ou technologies (Linux Ubuntu) de Wavecome n'est établi dans la publication",
+                    "La publication ne fournit pas d'éléments spécifiques justifiant l'utilisation de messages frauduleux pour compromettre des cibles (T1566)",
+                    "Aucun fournisseur ou infrastructure spécifique de Wavecome n'est mentionné dans la publication",
+                    "Le domaine hameçonnage n'est pas vérifié comme étant utilisé par l'entreprise (seulement signalé dans le flux public)"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-CTI-20261204-002",
+            "entreprise": "Wavecome",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-05T09:37:47.735737+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI identifie un domaine hameçonnage : hxxp://aramex[.]qg-track-au[.]com/ (hors filtre Afrique). Ce domaine n'est pas présent dans le flux public d'Afrique aujourd'hui. L'entreprise Wavecome, fournisseur de réseau mobile en Maroc (MA), Burkina Faso (BF) et Congo (CD), utilise des technologies comme Linux Ubuntu et des applications web et mobiles. Aucun lien direct avec l'environnement technique ou géographique de Wavecome n'est établi dans la publication.",
+                "faits_observes": [
+                    "URL de hameçonnage signalée : hxxp://aramex[.]qg-track-au[.]com/",
+                    "Hors filtre Afrique : aucun domaine africain dans le flux aujourd'hui",
+                    "Source : OpenPhish Community Feed",
+                    "Statut : RÉEL",
+                    "Fiabilité source : C2",
+                    "TLP : TLP:CLEAR"
+                ],
+                "hypothese": "Il serait pertinent de rechercher si le domaine hameçonnage 'aramex.qg-track-au.com' est utilisé pour cibler les employés de Wavecome via des campagnes de phishing, en particulier en raison de l'absence de filtre africain dans le flux public et des technologies de messagerie et de site web utilisées par l'entreprise.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1566",
+                        "nom": "Phishing",
+                        "justification": "La publication identifie un domaine hameçonnage, ce qui peut indiquer une campagne de phishing. Cependant, la publication ne fournit pas d'éléments spécifiques comme des messages frauduleux ou des cibles directes, donc cette hypothèse reste à vérifier."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des journaux d'authentification pour des connexions suspectes liées à l'adresse IP ou au domaine 'aramex.qg-track-au.com'",
+                    "Analyse des connexions VPN pour détecter des accès étrangers vers les systèmes de Wavecome",
+                    "Recherche d'activités inhabituelles dans les journaux réseau pour des tentatives de connexion via des domaines hameçonnage",
+                    "Vérification des journaux des applications web et mobiles pour des signes de phishing"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification",
+                    "Journaux réseau",
+                    "Journaux des applications web et mobiles"
+                ],
+                "indicateurs_recherche": [
+                    "http://aramex.qg-track-au.com/"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "Aucun lien direct géographique ou technologique avec Wavecome dans la publication",
+                    "La publication ne fournit pas d'éléments spécifiques pour confirmer un ciblage de phishing",
+                    "Aucune preuve d'activité hameçonnage ciblant les employés de Wavecome",
+                    "Le domaine hameçonnage n'est pas présent dans le flux public d'Afrique aujourd'hui, mais Wavecome opère en Afrique (MA, BF, CD)"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-INST-20261204-001",
+            "entreprise": "Wavecome",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-05T09:45:20.891311+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI indique que CISA a ajouté une vulnérabilité exploitée à son catalogue. Le profil de Wavecome, entreprise de télécommunications en Afrique (Maroc, Burkina Faso, Centrafricaine), utilise des technologies comme Linux Ubuntu et des applications de gestion réseau. Cependant, la publication ne spécifie pas de vulnérabilité exploitée spécifique ni de ciblage géographique ou sectoriel direct pour Wavecome.",
+                "faits_observes": [
+                    "CISA a ajouté une vulnérabilité exploitée à son catalogue",
+                    "Source : CISA Cybersecurity Advisories",
+                    "URL : https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+                    "Statut : RÉEL",
+                    "Fiabilité de la source : B2",
+                    "TLP : TLP:CLEAR"
+                ],
+                "hypothese": "Il serait pertinent de rechercher si des vulnérabilités exploitées mentionnées dans le bulletin CISA (2026-12-03) affectent les systèmes Linux Ubuntu utilisés par Wavecome, en particulier en ce qui concerne les accès réseau ou les applications de gestion réseau.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1021",
+                        "nom": "Remote Services",
+                        "justification": "La publication indique une vulnérabilité exploitée, et les technologies de Wavecome (Linux Ubuntu) peuvent être exposées à des services distants, ce qui pourrait correspondre à T1021."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des connexions réseau pour détecter des services distants exposés sur les systèmes Linux Ubuntu",
+                    "Analyse des journaux d'authentification pour identifier des accès inhabituels aux applications de gestion réseau",
+                    "Recherche d'activités de type brute force ou phishing dans les journaux des applications concernées"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification",
+                    "Journaux réseau",
+                    "Journaux des applications de gestion réseau"
+                ],
+                "indicateurs_recherche": [],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "Aucune vulnérabilité exploitée spécifique n'est mentionnée dans la publication CTI",
+                    "Aucun indicateur exploitable (IP, URL, etc.) n'est fourni dans la publication",
+                    "La publication ne précise pas le type de vulnérabilité exploitée ou les technologies ciblées",
+                    "Aucune correspondance directe avec les fournisseurs ou les infrastructures de Wavecome n'est établie"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-INST-20261204-002",
+            "entreprise": "Wavecome",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-05T09:53:19.426933+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI décrit un guide institutionnel de coordination pour la défense des infrastructures critiques (CISA). Elle ne fournit aucune information spécifique sur les technologies, les pays ou les scénarios d'attaque directement liés à Wavecome. Le profil de l'entreprise (télécommunications, pays MA/BF/CD, technologies Linux Ubuntu) ne présente aucun lien concret avec le contenu du guide.",
+                "faits_observes": [
+                    "Bulletin institutionnel : Defense Critical Infrastructure Community Coordination Guide",
+                    "CISA Cybersecurity Advisories",
+                    "URL : https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+                    "Statut : RÉEL",
+                    "Niveau : secteur",
+                    "Date de collecte : 2026-12-04T10:34:42",
+                    "Collecte par : Yazid KABRE",
+                    "Fiabilité source : B2",
+                    "TLP : TLP:CLEAR"
+                ],
+                "hypothese": "Il serait pertinent de rechercher des activités de coordination sectorielle liées aux infrastructures critiques dans le contexte des télécoms de Wavecome, en particulier des tentatives d'accès aux systèmes de gestion réseau via des canaux non sécurisés, mais aucune compromission n'est établie.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1133",
+                        "nom": "External Remote Services",
+                        "justification": "La publication mentionne un guide de coordination pour les infrastructures critiques, ce qui pourrait impliquer l'utilisation de services d'accès distant exposés dans le secteur des télécoms. Cependant, aucun élément spécifique n'est fourni pour justifier ce comportement."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des connexions VPN et services externes exposés sur les infrastructures de Wavecome",
+                    "Analyse des journaux d'authentification pour des accès suspects aux portails d'administration réseau",
+                    "Recherche d'activités de phishing ou de hameçonnage ciblant les employés dans le contexte des télécoms",
+                    "Étude des connexions réseau pour des tentatives de communication avec des services externes non autorisés"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification",
+                    "Journaux réseau",
+                    "Journaux des applications de gestion réseau"
+                ],
+                "indicateurs_recherche": [],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "Aucun indicateur spécifique (IP, URL, email) n'est fourni dans la publication CTI",
+                    "La publication ne précise pas les technologies ou scénarios d'attaque directement applicables à Wavecome",
+                    "Il n'y a pas de lien explicite entre le guide CISA et les infrastructures de Wavecome",
+                    "Les hypothèses reposent sur un contexte sectoriel général sans preuve directe"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-INST-20261204-003",
+            "entreprise": "Wavecome",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-05T10:02:24.949313+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "moyenne",
+                "resume_analyse": "La publication CTI INTERPOL 2026 indique que l'IA est liée à plus de la moitié des cybercrimes déclarés en Afrique (36 pays répondants), avec une cybercriminalité devenue industrialisée et transfrontalière. Le profil de Wavecomme, fournisseur de réseau mobile en Maroc, Burkina Faso et Congo, montre une exposition au secteur des télécoms et à des technologies comme Linux Ubuntu, ce qui correspond à la zone géographique et sectorielle de la menace décrite.",
+                "faits_observes": [
+                    "L'IA est liée à plus de la moitié des cybercrimes déclarés en Afrique (36 pays répondants)",
+                    "La cybercriminalité devient industrialisée et transfrontalière",
+                    "Source : INTERPOL (rapport africain 2026)",
+                    "URL : https://www.interpol.int/News-and-Events/News/2026/INTERPOL-report-finds-AI-linked-to-more-than-half-of-cybercrime-in-Africa",
+                    "Fiabilité de la source : B2",
+                    "Statut : RÉEL",
+                    "TLP : TLP:CLEAR"
+                ],
+                "hypothese": "Il serait pertinent de rechercher des activités de phishing ciblant les employés de Wavecomme, en particulier via des campagnes d'IA pour compromettre des comptes de test ou des données clients, en raison de la tendance observée en Afrique à l'industrialisation de la cybercriminalité transfrontalière.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1566",
+                        "nom": "Phishing",
+                        "justification": "La publication mentionne l'industrialisation de la cybercriminalité transfrontalière en Afrique, ce qui pourrait justifier l'utilisation de campagnes de phishing par des attaquants exploitant des technologies d'IA pour cibler des employés de Wavecomme dans le contexte de la zone géographique et sectorielle correspondante."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des journaux d'authentification pour des tentatives de connexion suspectes liées à des comptes de test",
+                    "Analyse des connexions VPN pour détecter des accès non autorisés via des services externes",
+                    "Recherche d'événements de sécurité liés à des tentatives de SIM swap simulée ou d'accès non autorisé au portail d'administration réseau",
+                    "Étude des comportements inhabituels sur les applications mobiles et le portail d'administration réseau"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification",
+                    "Journaux réseau",
+                    "Événements de sécurité",
+                    "Journaux des applications mobiles et portail d'administration"
+                ],
+                "indicateurs_recherche": [],
+                "niveau_confiance": "moyen",
+                "limites": [
+                    "Aucun indicateur spécifique (IP, URL, email, etc.) n'est explicitement mentionné dans la publication CTI",
+                    "La publication ne fournit pas de preuve directe d'une activité de phishing ou de compromission spécifique à Wavecomme",
+                    "La correspondance géographique (Maroc, Burkina Faso, Congo) et sectorielle (télécoms) est établie, mais le ciblage direct n'est pas confirmé",
+                    "Il n'y a pas d'éléments concrets sur les technologies ou les fournisseurs de Wavecomme qui pourraient être exploités pour valider l'hypothèse"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-OSINT-20261204-001",
+            "entreprise": "Wavecome",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-05T10:10:19.166395+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI indique une hausse de la fraude au SIM swap au Kenya en 2025 et un ciblage des services de mobile money par Interpol. Le profil de l'entreprise Wavecome, fournisseur de réseau mobile en Maroc, Burkina Faso et Congo, ne présente aucun lien direct avec le Kenya ou les menaces spécifiques mentionnées dans la publication. Aucune correspondance géographique ou sectorielle directe n'est établie entre l'entreprise et le contexte décrit.",
+                "faits_observes": [
+                    "hausse de la fraude au SIM swap au Kenya en 2025",
+                    "ciblage des services de mobile money",
+                    "rapport INTERPOL 2026",
+                    "source : The Star (Kenya)",
+                    "url : https://www.the-star.co.ke/news/2026-08-05-interpol-kenyans-lost-sh500m-in-sim-swap-fraud"
+                ],
+                "hypothese": "Il serait pertinent de rechercher des tentatives de SIM swap simulées ou des activités de phishing ciblant les employés de Wavecome, en particulier dans les environnements de gestion des comptes clients ou de messagerie, en raison de la mention de la fraude au SIM swap et des services mobile money dans la publication CTI.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1566",
+                        "nom": "Phishing",
+                        "justification": "La publication mentionne la fraude au SIM swap et le ciblage des services mobile money, ce qui pourrait impliquer des campagnes de phishing pour compromettre les comptes clients ou les employés."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des journaux d'authentification pour des tentatives de connexion à des comptes clients",
+                    "Analyse des connexions VPN pour détecter des accès suspects aux services mobile money",
+                    "Recherche d'activités inhabituelles dans les journaux de messagerie et de gestion des comptes clients",
+                    "Vérification des comportements inhabituels sur le portail d'administration réseau"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification des comptes clients",
+                    "Journaux de messagerie",
+                    "Journaux de gestion des comptes clients",
+                    "Journaux de l'application mobile"
+                ],
+                "indicateurs_recherche": [
+                    "https://www.the-star.co.ke/news/2026-08-05-interpol-kenyans-lost-sh500m-in-sim-swap-fraud"
+                ],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "Aucun lien géographique direct entre Wavecome (Maroc, Burkina Faso, Congo) et le Kenya",
+                    "Aucune mention spécifique des technologies ou fournisseurs de Wavecome dans la publication",
+                    "La publication ne fournit pas d'indicatifs techniques ou de preuves d'activité réelle sur l'entreprise",
+                    "Le ciblage des services mobile money n'est pas spécifiquement lié aux infrastructures de Wavecome"
+                ],
+                "techniques_rejetees": []
+            }
+        },
+        {
+            "publication_id": "INT-OSINT-20261204-002",
+            "entreprise": "Wavecome",
+            "modele": "qwen3:4b",
+            "date_analyse": "2026-12-05T10:17:25.217752+00:00",
+            "statut_validation": "en_attente",
+            "validation_analyste": null,
+            "resultat": {
+                "pertinence_entreprise": "faible",
+                "resume_analyse": "La publication CTI du 30/09/2025 indique une augmentation des cybermenaces dans le secteur manufacturier africain, avec une moyenne de 1 872 attaques par semaine. Cependure ne mentionne pas de menace spécifique au secteur télécom ou aux pays où opère Wavecom (MA, BF, CD). Le profil de l'entreprise se concentre sur des technologies et scénarios de sécurité différents (services mobiles, Linux Ubuntu) que ceux décrits dans la publication.",
+                "faits_observes": [
+                    "Article du 30/09/2025 sur les cybermenaces du secteur manufacturier africain",
+                    "Rançongiciels",
+                    "Vente d'accès aux réseaux industriels",
+                    "Moyenne annoncée de 1 872 attaques par semaine selon le fournisseur cité"
+                ],
+                "hypothese": "Il serait pertinent de rechercher des activités de vente d'accès aux réseaux industriels ou de rançongiciels dans les infrastructures de Wavecom, en particulier en lien avec ses fournisseurs ou ses technologies de réseau mobile, mais aucune compromission n'est établie.",
+                "techniques_mitre": [
+                    {
+                        "id": "T1566",
+                        "nom": "Phishing",
+                        "justification": "La publication mentionne des attaques dans le secteur manufacturier, mais ne fournit pas d'éléments spécifiques justifiant un comportement de phishing (comme des messages frauduleux ciblant des employés)."
+                    }
+                ],
+                "pistes_recherche": [
+                    "Vérification des journaux d'authentification pour des connexions suspectes",
+                    "Analyse des connexions VPN pour des accès non autorisés",
+                    "Recherche d'activités inhabituelles sur les systèmes de gestion réseau"
+                ],
+                "sources_journaux": [
+                    "Journaux d'authentification",
+                    "Journaux réseau",
+                    "Journaux des applications de gestion réseau"
+                ],
+                "indicateurs_recherche": [],
+                "niveau_confiance": "faible",
+                "limites": [
+                    "Aucun lien direct entre le secteur manufacturier et le secteur télécom de Wavecom",
+                    "Aucun indicateur spécifique (IP, URL, etc.) n'est mentionné dans la publication",
+                    "La publication ne décrit pas de menace ciblant explicitement les technologies de Wavecom (Linux Ubuntu, services mobiles)"
+                ],
+                "techniques_rejetees": []
+            }
+        }
+    ],
+    "module": "BF-16",
+    "description": "Génération locale d'hypothèses de Threat Hunting avec validation humaine obligatoire."
+}

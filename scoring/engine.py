@@ -12,6 +12,8 @@ Il regroupe :
 from scoring.scoring import calculate_score
 from scoring.criteria import get_criterion_description
 from scoring.thresholds import classify_priority
+from scoring.profile_matcher import load_profile, match_intelligence
+from scoring.assessment import assess_relevance
 
 
 def evaluate_intelligence(pertinence, fiabilite, criticite):
@@ -60,3 +62,53 @@ def evaluate_intelligence(pertinence, fiabilite, criticite):
         "priority_description": priority_result["description"],
         "explanations": explanations
     }
+
+
+
+def evaluate_company_intelligence(
+    intelligence,
+    profile_path,
+    fiabilite,
+    criticite
+):
+    """
+    Évalue un renseignement CTI pour une entreprise donnée.
+
+    Étapes :
+    1. Chargement du profil de l'entreprise.
+    2. Détection des correspondances avec le renseignement.
+    3. Évaluation de la pertinence selon le profil.
+    4. Calcul du score global sur 27.
+
+    La fiabilité et la criticité sont fournies séparément.
+    """
+
+    # 1. Charger le profil de l'entreprise.
+    profile = load_profile(profile_path)
+
+    # 2. Détecter les correspondances.
+    matches = match_intelligence(
+        intelligence,
+        profile
+    )
+
+    # 3. Évaluer la pertinence selon le profil.
+    assessment = assess_relevance(matches)
+
+    pertinence = assessment["pertinence"]
+
+    # 4. Calculer le score global.
+    scoring_result = evaluate_intelligence(
+        pertinence=pertinence,
+        fiabilite=fiabilite,
+        criticite=criticite
+    )
+
+    # 5. Regrouper les résultats.
+    return {
+        "company": profile.get("entreprise"),
+        "assessment": assessment,
+        "matches": matches,
+        "scoring": scoring_result
+    }
+
