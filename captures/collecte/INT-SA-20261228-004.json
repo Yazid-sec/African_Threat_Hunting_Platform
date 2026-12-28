@@ -1,0 +1,53 @@
+{
+  "id": "INT-SA-20261228-004",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/87.106.101.253",
+  "date_collecte": "2026-12-28T01:16:10+01:00",
+  "empreinte_sha256": "a610b4ec2d0a7ccf5491d27dd0c6e08b269f87c6645b43dbb33a72c99ed6069a",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine md5dev.online : 87.106.101.253; ports répertoriés : 22, 53, 80, 443, 2083, 2086, 2087; CVE répertoriées : CVE-2026-106583, CVE-2026-35414, CVE-2026-123158, CVE-2026-73283, CVE-2026-106555, CVE-2026-59998, CVE-2025-32728, CVE-2026-59995, CVE-2008-3844, CVE-2007-2768; étiquettes : aucune.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "87[.]106[.]101[.]253"
+    },
+    {
+      "type": "domain",
+      "valeur": "md5dev[.]online"
+    }
+  ],
+  "details": {
+    "adresse": "87.106.101.253",
+    "ports": [
+      22,
+      53,
+      80,
+      443,
+      2083,
+      2086,
+      2087
+    ],
+    "cve": [
+      "CVE-2026-106583",
+      "CVE-2026-35414",
+      "CVE-2026-123158",
+      "CVE-2026-73283",
+      "CVE-2026-106555",
+      "CVE-2026-59998",
+      "CVE-2025-32728",
+      "CVE-2026-59995",
+      "CVE-2008-3844",
+      "CVE-2007-2768",
+      "CVE-2026-73281",
+      "CVE-2026-106587",
+      "CVE-2025-26466",
+      "CVE-2026-35388",
+      "CVE-2023-51767",
+      "CVE-2026-106582",
+      "CVE-2026-106585",
+      "CVE-2026-59996",
+      "CVE-2026-59997",
+      "CVE-2026-106584"
+    ],
+    "tags": []
+  }
+}

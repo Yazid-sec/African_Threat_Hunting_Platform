@@ -1,0 +1,41 @@
+{
+  "id": "INT-SA-20261225-013",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.47.135",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "41eab2d7248675253f4c58bfb5c387bb12b94d91cf8677ddd429f15dbe294d8f",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine trst-walet-en.pages.dev : 172.66.47.135; ports répertoriés : 80, 443, 2053, 2082, 2083, 2086, 2087, 2095, 2096, 8080; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]47[.]135"
+    },
+    {
+      "type": "domain",
+      "valeur": "trst-walet-en[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.47.135",
+    "ports": [
+      80,
+      443,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn",
+      "pqc",
+      "http3"
+    ]
+  }
+}

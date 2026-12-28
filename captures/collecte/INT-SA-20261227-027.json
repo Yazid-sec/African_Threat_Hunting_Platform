@@ -1,0 +1,40 @@
+{
+  "id": "INT-SA-20261227-027",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.44.83",
+  "date_collecte": "2026-12-27T17:44:39+01:00",
+  "empreinte_sha256": "1efa92ec880c5b978f7bb0623b0b76658c694b7ae9108b7bedd9d9acada8a8e3",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine 2w2ad-asm-qtbs-pcc6h-07122026-aa.pages.dev : 172.66.44.83; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]44[.]83"
+    },
+    {
+      "type": "domain",
+      "valeur": "2w2ad-asm-qtbs-pcc6h-07122026-aa[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.44.83",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn"
+    ]
+  }
+}

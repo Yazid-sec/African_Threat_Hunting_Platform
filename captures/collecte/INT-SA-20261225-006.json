@@ -1,0 +1,27 @@
+{
+  "id": "INT-SA-20261225-006",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/216.58.205.65",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "8285293c8aaf525619f374333f0b3a0b7fc28854cf42ddaa1d6994723846d857",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine facebook-login-login.blogspot.com : 216.58.205.65; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : aucune.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "216[.]58[.]205[.]65"
+    },
+    {
+      "type": "domain",
+      "valeur": "facebook-login-login[.]blogspot[.]com"
+    }
+  ],
+  "details": {
+    "adresse": "216.58.205.65",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": []
+  }
+}

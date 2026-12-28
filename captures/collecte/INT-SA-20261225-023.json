@@ -1,0 +1,27 @@
+{
+  "id": "INT-SA-20261225-023",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/92.255.111.71",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "16ed6dfc10e45b10c5d879cf827557500143cddeca2e915212ebefb878b386af",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine ww7130.craftum.io : 92.255.111.71; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : aucune.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "92[.]255[.]111[.]71"
+    },
+    {
+      "type": "domain",
+      "valeur": "ww7130[.]craftum[.]io"
+    }
+  ],
+  "details": {
+    "adresse": "92.255.111.71",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": []
+  }
+}

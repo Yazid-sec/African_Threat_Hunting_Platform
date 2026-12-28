@@ -1,0 +1,31 @@
+{
+  "id": "INT-SA-20261225-001",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/202.170.75.201",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "5321dbaf29fe4df20387f0ef3a132725f094c8c51fc08794f2f8f6f27fced696",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine www.roblox.com.et : 202.170.75.201; ports répertoriés : 22, 80, 443, 5201; CVE répertoriées : aucune; étiquettes : pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "202[.]170[.]75[.]201"
+    },
+    {
+      "type": "domain",
+      "valeur": "www[.]roblox[.]com[.]et"
+    }
+  ],
+  "details": {
+    "adresse": "202.170.75.201",
+    "ports": [
+      22,
+      80,
+      443,
+      5201
+    ],
+    "cve": [],
+    "tags": [
+      "pqc"
+    ]
+  }
+}

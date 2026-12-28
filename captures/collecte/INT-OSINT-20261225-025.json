@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-025",
+  "source_nom": "Security Affairs",
+  "source_url": "https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "e64da8ced39f90427352b045da44747d3f5a1adbdd698ec166f2487f91ce55ac",
+  "resume_sanitise": "Publication de Security Affairs : Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches. Trellix confirms attacks exploiting three critical HX vulnerabilities, allowing remote access to exposed appliances. Immediate patching advised. Trellix has disclosed three critical vulnerabilities in its HX endpoint security appliances. Attackers exploited the flaws before the company released a fix. This week, the Canadian Centre for Cyber Security warned organizations about the vulnerabilit",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches",
+    "extrait_sanitise": "Trellix confirms attacks exploiting three critical HX vulnerabilities, allowing remote access to exposed appliances. Immediate patching advised. Trellix has disclosed three critical vulnerabilities in its HX endpoint security appliances. Attackers exploited the flaws before the company released a fix. This week, the Canadian Centre for Cyber Security warned organizations about the vulnerabilities and confirmed reports […]"
+  }
+}

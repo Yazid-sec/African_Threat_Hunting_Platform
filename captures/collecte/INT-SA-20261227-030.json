@@ -1,0 +1,27 @@
+{
+  "id": "INT-SA-20261227-030",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/202.155.9.51",
+  "date_collecte": "2026-12-27T17:44:39+01:00",
+  "empreinte_sha256": "453b846ad62eb3596c4354aef006c1a3fb44fd6cc7c5fa7691c2c3c315afb52f",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine securemechasus.202.155.9.51.backname.io : 202.155.9.51; ports répertoriés : 80, 888; CVE répertoriées : aucune; étiquettes : aucune.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "202[.]155[.]9[.]51"
+    },
+    {
+      "type": "domain",
+      "valeur": "securemechasus[.]202[.]155[.]9[.]51[.]backname[.]io"
+    }
+  ],
+  "details": {
+    "adresse": "202.155.9.51",
+    "ports": [
+      80,
+      888
+    ],
+    "cve": [],
+    "tags": []
+  }
+}

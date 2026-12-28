@@ -1,0 +1,41 @@
+{
+  "id": "INT-SA-20261225-025",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/77.216.244.20",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "adee94b1e490172f38875093efba3ac923d7933c906a937327974545b752fd2b",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine www.soporte-lclouds.com : 77.216.244.20; ports répertoriés : 53, 80, 110, 111, 143, 443, 587, 993, 995, 2082; CVE répertoriées : aucune; étiquettes : self-signed, starttls.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "77[.]216[.]244[.]20"
+    },
+    {
+      "type": "domain",
+      "valeur": "www[.]soporte-lclouds[.]com"
+    }
+  ],
+  "details": {
+    "adresse": "77.216.244.20",
+    "ports": [
+      53,
+      80,
+      110,
+      111,
+      143,
+      443,
+      587,
+      993,
+      995,
+      2082,
+      2086,
+      2087,
+      2096
+    ],
+    "cve": [],
+    "tags": [
+      "self-signed",
+      "starttls"
+    ]
+  }
+}

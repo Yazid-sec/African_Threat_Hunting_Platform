@@ -1,0 +1,42 @@
+{
+  "id": "INT-SA-20261225-027",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.44.149",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "d26187bf0869ad60808d3a71bbff3fd111d422ea3d7a21a5d246026d324aa91f",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine bavlavo-sorrani-morlori.pages.dev : 172.66.44.149; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]44[.]149"
+    },
+    {
+      "type": "domain",
+      "valeur": "bavlavo-sorrani-morlori[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.44.149",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn",
+      "pqc",
+      "http3"
+    ]
+  }
+}

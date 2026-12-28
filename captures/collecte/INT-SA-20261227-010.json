@@ -1,0 +1,30 @@
+{
+  "id": "INT-SA-20261227-010",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/64.29.17.3",
+  "date_collecte": "2026-12-27T15:14:56+01:00",
+  "empreinte_sha256": "5c98c07588a8c0501f79dfdd81cdc6f5f71755160930651c22382bd8f4ecc5a1",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine www.verificacionlogin.vercel.app : 64.29.17.3; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : mptcp, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "64[.]29[.]17[.]3"
+    },
+    {
+      "type": "domain",
+      "valeur": "www[.]verificacionlogin[.]vercel[.]app"
+    }
+  ],
+  "details": {
+    "adresse": "64.29.17.3",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "mptcp",
+      "pqc"
+    ]
+  }
+}

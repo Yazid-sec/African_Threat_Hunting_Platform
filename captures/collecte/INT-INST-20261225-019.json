@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261225-019",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "e76c5e13ff3fe18a44dc680e272c9715d814812db29a3fa2983babfee12e3242",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : Siemens SIMATIC S7 PLCs Web Server. View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions fo",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Siemens SIMATIC S7 PLCs Web Server",
+    "extrait_sanitise": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemen"
+  }
+}

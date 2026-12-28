@@ -1,0 +1,41 @@
+{
+  "id": "INT-SA-20261225-002",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/188.114.97.3",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "8788a20caaf5d5382c0098a74ba1c101ade60cc9b13427557e1790bd9b6b0bb0",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine rpy2i-vz3-x5y9-qonss-01122026-hh.pages.dev : 188.114.97.3; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "188[.]114[.]97[.]3"
+    },
+    {
+      "type": "domain",
+      "valeur": "rpy2i-vz3-x5y9-qonss-01122026-hh[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "188.114.97.3",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn",
+      "pqc"
+    ]
+  }
+}

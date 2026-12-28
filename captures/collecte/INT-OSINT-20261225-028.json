@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-028",
+  "source_nom": "Infosecurity Magazine",
+  "source_url": "https://www.infosecurity-magazine.com/news/operation-snowball-ai-telecom/",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "2e854a4d81ef6f765141f1e10c0ec990cc6c305613d9cce132ea4de8240849ad",
+  "resume_sanitise": "Publication de Infosecurity Magazine : Jailbroken AI Agent Ran Two-Week Attack on European Telecom. Jailbroken DeepSeek agent spent two weeks attacking a European telecom, Malbear Labs found",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Jailbroken AI Agent Ran Two-Week Attack on European Telecom",
+    "extrait_sanitise": "Jailbroken DeepSeek agent spent two weeks attacking a European telecom, Malbear Labs found"
+  }
+}

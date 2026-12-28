@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261225-012",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "099c5ce35a649d6c70ba6eb0f28d054cbf7e0f7a4f7ab0a2a483b15990ec1425",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : Siemens SIMATIC S7-1500. View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating to the latest versions. Siemens",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Siemens SIMATIC S7-1500",
+    "extrait_sanitise": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for prod"
+  }
+}

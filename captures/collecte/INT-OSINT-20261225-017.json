@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-017",
+  "source_nom": "Google Threat Intelligence",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/shinyhunters-renewed-mass-exploitation-campaign-targeting-oracle-peoplesoft/",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "57ca41a7aa17d0c8bab2fd268ad1b8e77ae2c994f2bb76bc097f8c2bcc97dace",
+  "resume_sanitise": "Publication de Google Threat Intelligence : ShinyHunters Renewed Mass Exploitation Campaign Targeting Oracle PeopleSoft. Introduction As an update to the June 2026 post, ShinyHunters Targets Education Sector with Oracle PeopleSoft Exploit , Mandiant and Google Threat Intelligence Group (GTIG) have identified renewed mass exploitation of CVE-2026-35273 by UNC6240 (ShinyHunters), along with expanded global targeting across multiple sectors. In June, the threat actor exploited this vulnerability as",
+  "ioc_defang": [],
+  "details": {
+    "titre": "ShinyHunters Renewed Mass Exploitation Campaign Targeting Oracle PeopleSoft",
+    "extrait_sanitise": "Introduction As an update to the June 2026 post, ShinyHunters Targets Education Sector with Oracle PeopleSoft Exploit , Mandiant and Google Threat Intelligence Group (GTIG) have identified renewed mass exploitation of CVE-2026-35273 by UNC6240 (ShinyHunters), along with expanded global targeting across multiple sectors. In June, the threat actor exploited this vulnerability as a zero-day predominantly against academic institutions. This new wave of activity stems from UNC6240 modifying its explo"
+  }
+}

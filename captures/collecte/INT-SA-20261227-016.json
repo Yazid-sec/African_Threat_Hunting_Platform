@@ -1,0 +1,42 @@
+{
+  "id": "INT-SA-20261227-016",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/216.24.57.18",
+  "date_collecte": "2026-12-27T17:44:39+01:00",
+  "empreinte_sha256": "c6d8468ed75ba9d86af88b4afae5e222f10de7f8048acf466e22ae1a1dcb0308",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine fedex-consignment.onrender.com : 216.24.57.18; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : http3, pqc, cdn.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "216[.]24[.]57[.]18"
+    },
+    {
+      "type": "domain",
+      "valeur": "fedex-consignment[.]onrender[.]com"
+    }
+  ],
+  "details": {
+    "adresse": "216.24.57.18",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "http3",
+      "pqc",
+      "cdn"
+    ]
+  }
+}

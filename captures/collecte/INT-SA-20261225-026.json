@@ -1,0 +1,42 @@
+{
+  "id": "INT-SA-20261225-026",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/104.21.32.1",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "33d403306ac8a6d291b498517bc204e86dba2923b8396edab4a182fc3be9d246",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine cf-1-3p4.pages.dev : 104.21.32.1; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "104[.]21[.]32[.]1"
+    },
+    {
+      "type": "domain",
+      "valeur": "cf-1-3p4[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "104.21.32.1",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn",
+      "pqc",
+      "http3"
+    ]
+  }
+}

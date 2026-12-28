@@ -1,0 +1,69 @@
+{
+  "id": "INT-SA-20261227-011",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/185.160.67.100",
+  "date_collecte": "2026-12-27T15:14:56+01:00",
+  "empreinte_sha256": "f9f04eefe2332b1cfc5575f8591517516cb7daa32bdd48f67013dec41d7e703b",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine projecttristar.net : 185.160.67.100; ports répertoriés : 21, 22, 53, 80, 110, 143, 443, 465, 587, 993; CVE répertoriées : CVE-2023-51385, CVE-2023-38408, CVE-2026-106583, CVE-2026-35414, CVE-2021-41183, CVE-2026-123158, CVE-2021-36368, CVE-2026-73283, CVE-2026-109619, CVE-2026-106555; étiquettes : self-signed, starttls, eol-product.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "185[.]160[.]67[.]100"
+    },
+    {
+      "type": "domain",
+      "valeur": "projecttristar[.]net"
+    }
+  ],
+  "details": {
+    "adresse": "185.160.67.100",
+    "ports": [
+      21,
+      22,
+      53,
+      80,
+      110,
+      143,
+      443,
+      465,
+      587,
+      993,
+      995,
+      2077,
+      2079,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      2525
+    ],
+    "cve": [
+      "CVE-2023-51385",
+      "CVE-2023-38408",
+      "CVE-2026-106583",
+      "CVE-2026-35414",
+      "CVE-2021-41183",
+      "CVE-2026-123158",
+      "CVE-2021-36368",
+      "CVE-2026-73283",
+      "CVE-2026-109619",
+      "CVE-2026-106555",
+      "CVE-2016-20012",
+      "CVE-2026-59998",
+      "CVE-2025-32728",
+      "CVE-2026-59995",
+      "CVE-2020-14145",
+      "CVE-2023-48795",
+      "CVE-2008-3844",
+      "CVE-2007-2768",
+      "CVE-2026-73281",
+      "CVE-2024-25117"
+    ],
+    "tags": [
+      "self-signed",
+      "starttls",
+      "eol-product"
+    ]
+  }
+}

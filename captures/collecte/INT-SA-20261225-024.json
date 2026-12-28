@@ -1,0 +1,41 @@
+{
+  "id": "INT-SA-20261225-024",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.46.249",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "a49366eb917af5ef71237350d2bd3a476171788d66bcd29093dca6553e758aee",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine dorkelo-rulmari-zavdani.pages.dev : 172.66.46.249; ports répertoriés : 80, 443, 2052, 2082, 2083, 2086, 2087, 2095, 2096, 8080; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]46[.]249"
+    },
+    {
+      "type": "domain",
+      "valeur": "dorkelo-rulmari-zavdani[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.46.249",
+    "ports": [
+      80,
+      443,
+      2052,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn",
+      "pqc",
+      "http3"
+    ]
+  }
+}

@@ -1,0 +1,733 @@
+[
+  {
+    "id": "INT-CTI-20261228-001",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "flux_cti",
+    "source_nom": "OpenPhish Community Feed",
+    "source_url": "https://www.openphish.com/feed.txt",
+    "capture": "captures/collecte/INT-CTI-20261228-001.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "URL signalée par le flux public OpenPhish, associée à un domaine africain : hxxps://www[.]roblox[.]com[.]et/users/9798061238/profile",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "url",
+        "valeur": "https://www.roblox.com.et/users/9798061238/profile"
+      }
+    ],
+    "cotation_amiraute": "C2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "mots_cles_declencheurs": [
+      "phishing"
+    ],
+    "empreinte_sha256": "d4548ce1c6e7acb18a5873e8c50f24699eb932572c04c5d6ce1054bd93e7a67e"
+  },
+  {
+    "id": "INT-CTI-20261228-002",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "flux_cti",
+    "source_nom": "OpenPhish Community Feed",
+    "source_url": "https://www.openphish.com/feed.txt",
+    "capture": "captures/collecte/INT-CTI-20261228-002.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "URL signalée par le flux public OpenPhish, associée à un domaine africain : hxxps://midasbuy-top-up-global-event[.]cc[.]cd/",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "url",
+        "valeur": "https://midasbuy-top-up-global-event.cc.cd/"
+      }
+    ],
+    "cotation_amiraute": "C2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "mots_cles_declencheurs": [
+      "phishing"
+    ],
+    "empreinte_sha256": "0345c4d71bdd93b7e056c1d22bbb78d65b4aa1bf0a287e02ba8d5ab2429b7639"
+  },
+  {
+    "id": "INT-CTI-20261228-003",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "flux_cti",
+    "source_nom": "OpenPhish Community Feed",
+    "source_url": "https://www.openphish.com/feed.txt",
+    "capture": "captures/collecte/INT-CTI-20261228-003.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "URL signalée par le flux public OpenPhish, associée à un domaine africain : hxxps://roblox[.]com[.]et/games/14153443454/Meet-a-neko?privateServerLinkCode=77950626177741517817728744675256",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "url",
+        "valeur": "https://roblox.com.et/games/14153443454/Meet-a-neko?privateServerLinkCode=77950626177741517817728744675256"
+      }
+    ],
+    "cotation_amiraute": "C2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "mots_cles_declencheurs": [
+      "phishing"
+    ],
+    "empreinte_sha256": "539fa7260a296dfd86c07a3d478b40470dd9c77e3e7ff2594c846c10143eeff0"
+  },
+  {
+    "id": "INT-CTI-20261228-004",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "flux_cti",
+    "source_nom": "OpenPhish Community Feed",
+    "source_url": "https://www.openphish.com/feed.txt",
+    "capture": "captures/collecte/INT-CTI-20261228-004.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "URL signalée par le flux public OpenPhish, associée à un domaine africain : hxxps://roblox[.]com[.]et/games/11158043705/Baddies?privateServerLinkCode=77950626177741517817728744675256",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "url",
+        "valeur": "https://roblox.com.et/games/11158043705/Baddies?privateServerLinkCode=77950626177741517817728744675256"
+      }
+    ],
+    "cotation_amiraute": "C2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "mots_cles_declencheurs": [
+      "phishing"
+    ],
+    "empreinte_sha256": "6ae85fd0eda927a5b9e589a6fae34ae98b763530fe032ab123f22912a3c27c79"
+  },
+  {
+    "id": "INT-CTI-20261228-005",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "flux_cti",
+    "source_nom": "OpenPhish Community Feed",
+    "source_url": "https://www.openphish.com/feed.txt",
+    "capture": "captures/collecte/INT-CTI-20261228-005.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "URL signalée par le flux public OpenPhish, associée à un domaine africain : hxxps://www[.]roblox[.]et/users/2788692462/profile",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "url",
+        "valeur": "https://www.roblox.et/users/2788692462/profile"
+      }
+    ],
+    "cotation_amiraute": "C2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "mots_cles_declencheurs": [
+      "phishing"
+    ],
+    "empreinte_sha256": "2516dc4828df6d6b4e89fae06deeea53fd204b38eb9acf16566606eb5c77cf83"
+  },
+  {
+    "id": "INT-OSINT-20261228-001",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "osint",
+    "source_nom": "Security Affairs",
+    "source_url": "https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html",
+    "capture": "captures/collecte/INT-OSINT-20261228-001.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de Security Affairs : Vodafone UK Contacts 25,000 Customers After Cyberattack. Vodafone says hackers accessed limited data from fewer than 25,000 UK customers, adding to a wave of cyberattacks hitting British companies. Vodafone is the latest British company to report a cyberattack this December. The telecom operator said hackers accessed parts of its systems on December 22 and obtained information about some of its UK customers. […]",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "C3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "cyberattack",
+      "télécom",
+      "telecom"
+    ],
+    "empreinte_sha256": "d2a58e67a336506bc839acfdc2a791b48a005e9ac3ecbc2149c3ca132a6eb7fb"
+  },
+  {
+    "id": "INT-SA-20261228-001",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/149.104.21.24",
+    "capture": "captures/collecte/INT-SA-20261228-001.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine midasbuy-top-up-global-event.cc.cd : 149.104.21.24; ports répertoriés : 21, 22, 80, 111, 443, 3306, 3311; CVE répertoriées : CVE-2026-106584, CVE-2017-3467, CVE-2026-59998, CVE-2016-0657, CVE-2023-22007, CVE-2017-3646, CVE-2016-0663, CVE-2026-106585, CVE-2026-73281, CVE-2016-3518; étiquettes : eol-product, database.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "149.104.21.24"
+      },
+      {
+        "type": "domain",
+        "valeur": "midasbuy-top-up-global-event.cc.cd"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "5e0dc3316404cc5f81f6683814ec4e824392126d6febdcea5c03afe99db54933",
+    "vulnerabilites": [
+      "CVE-2026-106584",
+      "CVE-2017-3467",
+      "CVE-2026-59998",
+      "CVE-2016-0657",
+      "CVE-2023-22007",
+      "CVE-2017-3646",
+      "CVE-2016-0663",
+      "CVE-2026-106585",
+      "CVE-2026-73281",
+      "CVE-2016-3518",
+      "CVE-2026-106586",
+      "CVE-2022-21444",
+      "CVE-2016-5631",
+      "CVE-2019-6109",
+      "CVE-2017-3650",
+      "CVE-2023-51385",
+      "CVE-2016-5436",
+      "CVE-2016-3424",
+      "CVE-2019-2755",
+      "CVE-2026-35385"
+    ]
+  },
+  {
+    "id": "INT-SA-20261228-002",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.67.174.205",
+    "capture": "captures/collecte/INT-SA-20261228-002.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine g5.lu : 172.67.174.205; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.67.174.205"
+      },
+      {
+        "type": "domain",
+        "valeur": "g5.lu"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "e345dd5c9243663aa2a5245111d4626e30620e0e37619f71943b6df2fc26bf70"
+  },
+  {
+    "id": "INT-SA-20261228-003",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/182.16.7.210",
+    "capture": "captures/collecte/INT-SA-20261228-003.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine 76977.com : 182.16.7.210; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : aucune.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "182.16.7.210"
+      },
+      {
+        "type": "domain",
+        "valeur": "76977.com"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "22124e908017cc9de188a1d3b6b28c5d2d2839fc0164234fba51346fcb01a698"
+  },
+  {
+    "id": "INT-SA-20261228-004",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/87.106.101.253",
+    "capture": "captures/collecte/INT-SA-20261228-004.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine md5dev.online : 87.106.101.253; ports répertoriés : 22, 53, 80, 443, 2083, 2086, 2087; CVE répertoriées : CVE-2026-106583, CVE-2026-35414, CVE-2026-123158, CVE-2026-73283, CVE-2026-106555, CVE-2026-59998, CVE-2025-32728, CVE-2026-59995, CVE-2008-3844, CVE-2007-2768; étiquettes : aucune.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "87.106.101.253"
+      },
+      {
+        "type": "domain",
+        "valeur": "md5dev.online"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "a610b4ec2d0a7ccf5491d27dd0c6e08b269f87c6645b43dbb33a72c99ed6069a",
+    "vulnerabilites": [
+      "CVE-2026-106583",
+      "CVE-2026-35414",
+      "CVE-2026-123158",
+      "CVE-2026-73283",
+      "CVE-2026-106555",
+      "CVE-2026-59998",
+      "CVE-2025-32728",
+      "CVE-2026-59995",
+      "CVE-2008-3844",
+      "CVE-2007-2768",
+      "CVE-2026-73281",
+      "CVE-2026-106587",
+      "CVE-2025-26466",
+      "CVE-2026-35388",
+      "CVE-2023-51767",
+      "CVE-2026-106582",
+      "CVE-2026-106585",
+      "CVE-2026-59996",
+      "CVE-2026-59997",
+      "CVE-2026-106584"
+    ]
+  },
+  {
+    "id": "INT-SA-20261228-005",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/104.21.14.212",
+    "capture": "captures/collecte/INT-SA-20261228-005.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine bn3e-1.karlyramo544307gwh9bpfk.workers.dev : 104.21.14.212; ports répertoriés : 80, 443, 2082, 2083, 2086, 2087, 2096, 8080, 8443, 8880; CVE répertoriées : aucune; étiquettes : cdn.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "104.21.14.212"
+      },
+      {
+        "type": "domain",
+        "valeur": "bn3e-1.karlyramo544307gwh9bpfk.workers.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "9936920dbb16cf30d380ee1d1a84798216e9fef255d15742e93bf07fcc7efb17"
+  },
+  {
+    "id": "INT-SA-20261228-006",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.217.171.97",
+    "capture": "captures/collecte/INT-SA-20261228-006.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine books-facebook.blogspot.com : 172.217.171.97; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : self-signed, pqc, http3.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.217.171.97"
+      },
+      {
+        "type": "domain",
+        "valeur": "books-facebook.blogspot.com"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "b508bd146bf479d9a0d5fe8ec0b799fa884d5501482073be7c8b2d566cdb1081"
+  },
+  {
+    "id": "INT-SA-20261228-007",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/192.178.24.97",
+    "capture": "captures/collecte/INT-SA-20261228-007.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine sexy-whatsapp.blogspot.com : 192.178.24.97; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : http3, pqc, self-signed.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "192.178.24.97"
+      },
+      {
+        "type": "domain",
+        "valeur": "sexy-whatsapp.blogspot.com"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "d362407c0082bb91d1969af8eafbfb76ae1ec5cd4be55ce0e74f9aacdb136e3d"
+  },
+  {
+    "id": "INT-SA-20261228-008",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/104.21.57.85",
+    "capture": "captures/collecte/INT-SA-20261228-008.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine whatsapp-safe.com : 104.21.57.85; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "104.21.57.85"
+      },
+      {
+        "type": "domain",
+        "valeur": "whatsapp-safe.com"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "20319b716f76c1f2a21e8b8f9d53bef70a5075d79b328d91bbb60201601e526b"
+  },
+  {
+    "id": "INT-SA-20261228-009",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/76.76.21.241",
+    "capture": "captures/collecte/INT-SA-20261228-009.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine www.instantswap.com : 76.76.21.241; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : pqc, mptcp.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "76.76.21.241"
+      },
+      {
+        "type": "domain",
+        "valeur": "www.instantswap.com"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "f2994eff0472c0f1c6e765a1e5017cfe0ef35ade4731519e0a94a17d758d1e21"
+  },
+  {
+    "id": "INT-SA-20261228-010",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/213.111.148.232",
+    "capture": "captures/collecte/INT-SA-20261228-010.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine robloxsend.app : 213.111.148.232; ports répertoriés : 21, 53, 80, 110, 143, 443, 465, 587, 993, 995; CVE répertoriées : aucune; étiquettes : starttls, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "213.111.148.232"
+      },
+      {
+        "type": "domain",
+        "valeur": "robloxsend.app"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "5656891cb191c3229eb7ae3ba4b36860167aaadf5dd646ddc2fb2cd7965c5f51"
+  },
+  {
+    "id": "INT-SA-20261228-011",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.47.148",
+    "capture": "captures/collecte/INT-SA-20261228-011.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine meta-micro.pages.dev : 172.66.47.148; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : http3, cdn, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.47.148"
+      },
+      {
+        "type": "domain",
+        "valeur": "meta-micro.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "21e4044dba7d6344eb88b5c6de1ebdfbde81c8ac45912c42ccec37c2398864dd"
+  },
+  {
+    "id": "INT-SA-20261228-012",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/35.157.26.135",
+    "capture": "captures/collecte/INT-SA-20261228-012.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine spotifyclonebyadarsh.netlify.app : 35.157.26.135; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : pqc, cloud.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "35.157.26.135"
+      },
+      {
+        "type": "domain",
+        "valeur": "spotifyclonebyadarsh.netlify.app"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "ea9ed2898f71b1a1a12e026158d709fdc38fc61888abf68a93b5e93c4d94f4bb"
+  },
+  {
+    "id": "INT-SA-20261228-013",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/76.223.105.230",
+    "capture": "captures/collecte/INT-SA-20261228-013.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine kuucoenlogiusa.godaddysites.com : 76.223.105.230; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : cloud, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "76.223.105.230"
+      },
+      {
+        "type": "domain",
+        "valeur": "kuucoenlogiusa.godaddysites.com"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "349688c0a5fcb4ffbe3e6ff62c1fc9e9054eaabf1a9720a8812a00aea1d51703"
+  },
+  {
+    "id": "INT-SA-20261228-014",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/216.150.16.1",
+    "capture": "captures/collecte/INT-SA-20261228-014.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine app.spidermonmonad.com : 216.150.16.1; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : mptcp, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "216.150.16.1"
+      },
+      {
+        "type": "domain",
+        "valeur": "app.spidermonmonad.com"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "cc7abd5134727b91028962e96818e4f33055c713d6a5a46ea059d867d9a4f20c"
+  },
+  {
+    "id": "INT-SA-20261228-015",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/216.198.79.67",
+    "capture": "captures/collecte/INT-SA-20261228-015.json",
+    "date_collecte": "2026-12-28T01:16:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine clone-apple-com.vercel.app : 216.198.79.67; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : mptcp, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "216.198.79.67"
+      },
+      {
+        "type": "domain",
+        "valeur": "clone-apple-com.vercel.app"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "449ce302fc0a30c9cf01ef37629e7fa5cbdfe242d50b30fe480f30d8390fe595"
+  }
+]

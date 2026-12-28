@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# Python bytecode and local environments
+*.py[cod]
+__pycache__/
+.venv/
+
+# Runtime lock / temporary files
+.collecte_cti.lock
+*.json.tmp

@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-034",
+  "source_nom": "Google Threat Intelligence",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/mitigation-guidance-for-supply-chain-compromise/",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "6112795187b9fd6d173a9a2893ac0768ab6ebe98a7a8e70b3cefc114a77d6c36",
+  "resume_sanitise": "Publication de Google Threat Intelligence : Batten Down Your Packages: Mitigation Guidance for Supply Chain Compromise. Written by: Kelli Vanderlee, Stuart Carrera For years, the cybersecurity industry's understanding of software supply chain compromise has been anchored by a few watershed events, including Russian cyber espionage actor ICE RELIC’s (formerly known as APT29) 2020 compromise of SolarWinds and North Korean cyber espionage actor UNC4736's 2023 compromise of 3CX . However, Google Thr",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Batten Down Your Packages: Mitigation Guidance for Supply Chain Compromise",
+    "extrait_sanitise": "Written by: Kelli Vanderlee, Stuart Carrera For years, the cybersecurity industry's understanding of software supply chain compromise has been anchored by a few watershed events, including Russian cyber espionage actor ICE RELIC’s (formerly known as APT29) 2020 compromise of SolarWinds and North Korean cyber espionage actor UNC4736's 2023 compromise of 3CX . However, Google Threat Intelligence Group (GTIG) has been tracking growth in threat activity targeting open source software repositories to"
+  }
+}

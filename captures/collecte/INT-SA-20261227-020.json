@@ -1,0 +1,30 @@
+{
+  "id": "INT-SA-20261227-020",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/64.29.17.195",
+  "date_collecte": "2026-12-27T17:44:39+01:00",
+  "empreinte_sha256": "b8f5c072d4311b1e2687cc9c4a5c1b53ed8132fd253dc75315072ce49a9975d3",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine hardware-wallete7-ledger-live-login.vercel.app : 64.29.17.195; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : pqc, mptcp.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "64[.]29[.]17[.]195"
+    },
+    {
+      "type": "domain",
+      "valeur": "hardware-wallete7-ledger-live-login[.]vercel[.]app"
+    }
+  ],
+  "details": {
+    "adresse": "64.29.17.195",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "pqc",
+      "mptcp"
+    ]
+  }
+}

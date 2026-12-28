@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261227-002",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+  "date_collecte": "2026-12-27T15:14:56+01:00",
+  "empreinte_sha256": "42cf7e172f5ccfefde2ebe94ae181c820e9d5a3a08cf81ac63c6d753c6ab9e17",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : Siemens debsbom. View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. The following versions of Siemens debsbom are affected: deb",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Siemens debsbom",
+    "extrait_sanitise": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. The following versions of Siemens debsbom are affected: debsbom vers:intdot/<0.11.0 (CVE-2026-137897) CVSS Vendor Equipment"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "INT-SA-20261227-012",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/202.170.75.34",
+  "date_collecte": "2026-12-27T15:14:56+01:00",
+  "empreinte_sha256": "36ddb20e89d113317ee5412cd2714cbf397614e416f5596a1a05617b6c197e2b",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine roblox.com.tl : 202.170.75.34; ports répertoriés : 22, 25, 80, 443, 587; CVE répertoriées : CVE-2023-44487, CVE-2025-23419; étiquettes : starttls, eol-product.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "202[.]170[.]75[.]34"
+    },
+    {
+      "type": "domain",
+      "valeur": "roblox[.]com[.]tl"
+    }
+  ],
+  "details": {
+    "adresse": "202.170.75.34",
+    "ports": [
+      22,
+      25,
+      80,
+      443,
+      587
+    ],
+    "cve": [
+      "CVE-2023-44487",
+      "CVE-2025-23419"
+    ],
+    "tags": [
+      "starttls",
+      "eol-product"
+    ]
+  }
+}

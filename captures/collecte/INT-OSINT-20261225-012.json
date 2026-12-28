@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-012",
+  "source_nom": "Google Threat Intelligence",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks/",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "e8bc3cf1c4b69037b0f22d1f579c2ad14aecb30f9795ef57ea3d1ce409ed5be5",
+  "resume_sanitise": "Publication de Google Threat Intelligence : ARTEX and Friends: Enter Agentic Offensive Frameworks. Written by: Aurora Blum, David Mainor, Rohit Nambiar, Omar ElAhdan, Matthew McWhirt, Will Silverstone, Bhavesh Dhake, Chris Busse Introduction Recent intrusions in which threat actors have been observed weaponizing agentic frameworks to execute highly-automated intrusions has put a spotlight on evolving adversarial use of LLMs. In our September 2026 report , Google Threat Intelligence Group (GTIG) ",
+  "ioc_defang": [],
+  "details": {
+    "titre": "ARTEX and Friends: Enter Agentic Offensive Frameworks",
+    "extrait_sanitise": "Written by: Aurora Blum, David Mainor, Rohit Nambiar, Omar ElAhdan, Matthew McWhirt, Will Silverstone, Bhavesh Dhake, Chris Busse Introduction Recent intrusions in which threat actors have been observed weaponizing agentic frameworks to execute highly-automated intrusions has put a spotlight on evolving adversarial use of LLMs. In our September 2026 report , Google Threat Intelligence Group (GTIG) noted that forward leaning adversaries were beginning to transition from basic prompting to agentic"
+  }
+}

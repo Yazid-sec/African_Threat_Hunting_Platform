@@ -1,0 +1,176 @@
+[
+  {
+    "id": "INT-CTI-20261220-001",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "flux_cti",
+    "source_nom": "OpenPhish Community Feed",
+    "source_url": "https://www.openphish.com/feed.txt",
+    "capture": null,
+    "date_collecte": "2026-12-20T21:42:30",
+    "collecte_par": "Yazid KABRE",
+    "resume": "URL de hameçonnage signalée par le flux public, domaine africain : hxxps://www[.]roblox[.]com[.]et/users/1404470313/profile",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "url",
+        "valeur": "https://www.roblox.com.et/users/1404470313/profile"
+      }
+    ],
+    "cotation_amiraute": "C2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "mots_cles_declencheurs": [],
+    "empreinte_sha256": "a58317b0baab217e28948b7d7981ab1acd75356130260e2c5b5880e0df74c848"
+  },
+  {
+    "id": "INT-KEV-20261220-001",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CISA Known Exploited Vulnerabilities",
+    "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "capture": null,
+    "date_collecte": "2026-12-20T21:42:30",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilité exploitée activement (catalogue CISA KEV, ajoutée le 2026-12-16) : CVE-2022-0342, Zyxel Multiple Firewalls. Usage par des rançongiciels : non confirmé.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "empreinte_sha256": "c0132054861c2694119c4c87ef2e7d51ce299260b6b65e420feefc683fe0a7e9",
+    "vulnerabilites": [
+      "CVE-2022-0342"
+    ]
+  },
+  {
+    "id": "INT-KEV-20261220-002",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CISA Known Exploited Vulnerabilities",
+    "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "capture": null,
+    "date_collecte": "2026-12-20T21:42:30",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilité exploitée activement (catalogue CISA KEV, ajoutée le 2026-09-22) : CVE-2026-85102, Check Point Multiple Products. Usage par des rançongiciels : non confirmé.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "remote access",
+      "vpn"
+    ],
+    "empreinte_sha256": "78b1c0b5164118dacc506802c9483dbe2c49352de32f550b8b22a753d645646a",
+    "vulnerabilites": [
+      "CVE-2026-85102"
+    ]
+  },
+  {
+    "id": "INT-KEV-20261220-003",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CISA Known Exploited Vulnerabilities",
+    "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "capture": null,
+    "date_collecte": "2026-12-20T21:42:30",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilité exploitée activement (catalogue CISA KEV, ajoutée le 2026-09-09) : CVE-2026-19490, Citrix NetScaler. Usage par des rançongiciels : non confirmé.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "ssl vpn",
+      "vpn"
+    ],
+    "empreinte_sha256": "cb49e2c3fd12d6b4e153ce09a4b182f3ba3cd143039df0ca1bbae90999ba18d1",
+    "vulnerabilites": [
+      "CVE-2026-19490"
+    ]
+  },
+  {
+    "id": "INT-INST-20261220-001",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CISA Cybersecurity Advisories",
+    "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+    "capture": null,
+    "date_collecte": "2026-12-20T21:42:30",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de CISA Cybersecurity Advisories : Inductive Automation Ignition",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "ics",
+      "industrial control",
+      "manufacturing",
+      "phishing",
+      "remote access",
+      "vpn"
+    ],
+    "empreinte_sha256": "1c88ad76b0d08c7d3a757b851b7c35c5fc72146b2694fb4a9eee7c10330e9ba9"
+  },
+  {
+    "id": "INT-INST-20261220-002",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CISA Cybersecurity Advisories",
+    "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+    "capture": null,
+    "date_collecte": "2026-12-20T21:42:30",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de CISA Cybersecurity Advisories : Lantronix Inc. EDS5000",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "ics",
+      "industrial control",
+      "manufacturing",
+      "phishing",
+      "remote access",
+      "vpn"
+    ],
+    "empreinte_sha256": "e2df4f1cc5e88c0440c62d1212ad0faf6c7e529c55d3eb0d6710e4274fb05f42"
+  }
+]

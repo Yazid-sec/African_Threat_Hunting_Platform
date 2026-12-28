@@ -1,0 +1,17 @@
+{
+  "id": "INT-CTI-20261227-008",
+  "source_nom": "OpenPhish Community Feed",
+  "source_url": "https://www.openphish.com/feed.txt",
+  "date_collecte": "2026-12-27T15:14:56+01:00",
+  "empreinte_sha256": "d2042f2cad0f335049c7770d0c769b2ab3493fc412dfedc94c5d64735c5dfa1f",
+  "resume_sanitise": "URL signalée par le flux public OpenPhish, associée à un domaine africain : hxxp://roblox[.]et/communities/6974450814/BlazingLiaCloudySTUDIO",
+  "ioc_defang": [
+    {
+      "type": "url",
+      "valeur": "hxxp://roblox[.]et/communities/6974450814/BlazingLiaCloudySTUDIO"
+    }
+  ],
+  "details": {
+    "indicateur": "hxxp://roblox[.]et/communities/6974450814/BlazingLiaCloudySTUDIO"
+  }
+}

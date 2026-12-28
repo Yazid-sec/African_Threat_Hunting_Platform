@@ -1,0 +1,31 @@
+{
+  "id": "INT-SA-20261228-007",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/192.178.24.97",
+  "date_collecte": "2026-12-28T01:16:10+01:00",
+  "empreinte_sha256": "d362407c0082bb91d1969af8eafbfb76ae1ec5cd4be55ce0e74f9aacdb136e3d",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine sexy-whatsapp.blogspot.com : 192.178.24.97; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : http3, pqc, self-signed.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "192[.]178[.]24[.]97"
+    },
+    {
+      "type": "domain",
+      "valeur": "sexy-whatsapp[.]blogspot[.]com"
+    }
+  ],
+  "details": {
+    "adresse": "192.178.24.97",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "http3",
+      "pqc",
+      "self-signed"
+    ]
+  }
+}

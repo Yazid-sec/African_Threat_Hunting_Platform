@@ -1,0 +1,30 @@
+{
+  "id": "INT-SA-20261228-009",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/76.76.21.241",
+  "date_collecte": "2026-12-28T01:16:10+01:00",
+  "empreinte_sha256": "f2994eff0472c0f1c6e765a1e5017cfe0ef35ade4731519e0a94a17d758d1e21",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine www.instantswap.com : 76.76.21.241; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : pqc, mptcp.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "76[.]76[.]21[.]241"
+    },
+    {
+      "type": "domain",
+      "valeur": "www[.]instantswap[.]com"
+    }
+  ],
+  "details": {
+    "adresse": "76.76.21.241",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "pqc",
+      "mptcp"
+    ]
+  }
+}

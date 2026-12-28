@@ -1,0 +1,42 @@
+{
+  "id": "INT-SA-20261225-020",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.47.130",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "1a596679c7e5c7e6a147d8ecce770ca28ff74658a0555b33452127c6a50a46a0",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine kervkari-velzuko-ruldoro.pages.dev : 172.66.47.130; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : http3, cdn, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]47[.]130"
+    },
+    {
+      "type": "domain",
+      "valeur": "kervkari-velzuko-ruldoro[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.47.130",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "http3",
+      "cdn",
+      "pqc"
+    ]
+  }
+}

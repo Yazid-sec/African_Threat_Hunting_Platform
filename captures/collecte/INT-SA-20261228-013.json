@@ -1,0 +1,30 @@
+{
+  "id": "INT-SA-20261228-013",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/76.223.105.230",
+  "date_collecte": "2026-12-28T01:16:10+01:00",
+  "empreinte_sha256": "349688c0a5fcb4ffbe3e6ff62c1fc9e9054eaabf1a9720a8812a00aea1d51703",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine kuucoenlogiusa.godaddysites.com : 76.223.105.230; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : cloud, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "76[.]223[.]105[.]230"
+    },
+    {
+      "type": "domain",
+      "valeur": "kuucoenlogiusa[.]godaddysites[.]com"
+    }
+  ],
+  "details": {
+    "adresse": "76.223.105.230",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "cloud",
+      "pqc"
+    ]
+  }
+}

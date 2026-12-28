@@ -1,0 +1,47 @@
+{
+  "id": "INT-SA-20261227-017",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/74.115.51.8",
+  "date_collecte": "2026-12-27T17:44:39+01:00",
+  "empreinte_sha256": "efc63f0543989ac5eeaceed9b0c526519b4cadacafbdc6f9a6efa05aae8b5423",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine spectdtdyr.weebly.com : 74.115.51.8; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : CVE-2012-6708, CVE-2020-11023, CVE-2020-7656, CVE-2020-11022, CVE-2015-9251, CVE-2019-11358; étiquettes : pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "74[.]115[.]51[.]8"
+    },
+    {
+      "type": "domain",
+      "valeur": "spectdtdyr[.]weebly[.]com"
+    }
+  ],
+  "details": {
+    "adresse": "74.115.51.8",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [
+      "CVE-2012-6708",
+      "CVE-2020-11023",
+      "CVE-2020-7656",
+      "CVE-2020-11022",
+      "CVE-2015-9251",
+      "CVE-2019-11358"
+    ],
+    "tags": [
+      "pqc"
+    ]
+  }
+}

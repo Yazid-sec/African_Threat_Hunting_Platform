@@ -1,0 +1,51 @@
+{
+  "id": "INT-SA-20261227-005",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/185.27.134.204",
+  "date_collecte": "2026-12-27T15:14:56+01:00",
+  "empreinte_sha256": "e9532cde924a02362a55a4a004a08a74ae81c66f832964a452f68d967e65472a",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine e-afit-001col.iceiy.com : 185.27.134.204; ports répertoriés : 80, 443, 27015; CVE répertoriées : CVE-2026-106587, CVE-2026-60001, CVE-2026-106584, CVE-2026-123158, CVE-2026-59998, CVE-2026-106585, CVE-2026-35387, CVE-2026-73281, CVE-2026-59995, CVE-2023-51767; étiquettes : pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "185[.]27[.]134[.]204"
+    },
+    {
+      "type": "domain",
+      "valeur": "e-afit-001col[.]iceiy[.]com"
+    }
+  ],
+  "details": {
+    "adresse": "185.27.134.204",
+    "ports": [
+      80,
+      443,
+      27015
+    ],
+    "cve": [
+      "CVE-2026-106587",
+      "CVE-2026-60001",
+      "CVE-2026-106584",
+      "CVE-2026-123158",
+      "CVE-2026-59998",
+      "CVE-2026-106585",
+      "CVE-2026-35387",
+      "CVE-2026-73281",
+      "CVE-2026-59995",
+      "CVE-2023-51767",
+      "CVE-2025-26465",
+      "CVE-2026-106555",
+      "CVE-2007-2768",
+      "CVE-2026-106586",
+      "CVE-2026-106582",
+      "CVE-2026-35388",
+      "CVE-2025-26466",
+      "CVE-2026-35385",
+      "CVE-2026-106552",
+      "CVE-2026-73283"
+    ],
+    "tags": [
+      "pqc"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "INT-SA-20261225-018",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.47.4",
+  "date_collecte": "2026-12-25T14:16:37+01:00",
+  "empreinte_sha256": "83d141579111d12717ff34966bf8ca5cdf9cfa163529cf5581637b69eaf2ee60",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine prevaqf-6021318891-2d6dmpnn-3202855.pages.dev : 172.66.47.4; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]47[.]4"
+    },
+    {
+      "type": "domain",
+      "valeur": "prevaqf-6021318891-2d6dmpnn-3202855[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.47.4",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn"
+    ]
+  }
+}

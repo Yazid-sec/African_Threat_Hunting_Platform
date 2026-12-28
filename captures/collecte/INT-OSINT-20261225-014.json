@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-014",
+  "source_nom": "Google Threat Intelligence",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/investigating-ephemeral-supply-chain-tampering/",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "b212389531ef158c4be3da067c7d4ed5bfec157227eed502dfe748accce7baa7",
+  "resume_sanitise": "Publication de Google Threat Intelligence : Investigating Ephemeral Supply Chain Tampering. Written by: Tyler McLellan On Nov. 30, 2026, we updated this blog to describe additional supply chain compromise activity affecting EaseUS Todo Backup that we attribute to UNC7017, based on corroborated telemetry. We also added remediation details reported by AOMEI Technology. The description of newly observed EaseUS activity is located in the \"UNC7017 Targets EaseUS Update Infrastructure\" section, with r",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Investigating Ephemeral Supply Chain Tampering",
+    "extrait_sanitise": "Written by: Tyler McLellan On Nov. 30, 2026, we updated this blog to describe additional supply chain compromise activity affecting EaseUS Todo Backup that we attribute to UNC7017, based on corroborated telemetry. We also added remediation details reported by AOMEI Technology. The description of newly observed EaseUS activity is located in the \"UNC7017 Targets EaseUS Update Infrastructure\" section, with related IOCs added to the end of the original \"Indicators of Compromise\" section. AOMEI's rep"
+  }
+}

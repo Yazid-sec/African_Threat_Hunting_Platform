@@ -1,0 +1,17 @@
+{
+  "id": "INT-CTI-20261228-003",
+  "source_nom": "OpenPhish Community Feed",
+  "source_url": "https://www.openphish.com/feed.txt",
+  "date_collecte": "2026-12-28T01:16:10+01:00",
+  "empreinte_sha256": "539fa7260a296dfd86c07a3d478b40470dd9c77e3e7ff2594c846c10143eeff0",
+  "resume_sanitise": "URL signalée par le flux public OpenPhish, associée à un domaine africain : hxxps://roblox[.]com[.]et/games/14153443454/Meet-a-neko?privateServerLinkCode=77950626177741517817728744675256",
+  "ioc_defang": [
+    {
+      "type": "url",
+      "valeur": "hxxps://roblox[.]com[.]et/games/14153443454/Meet-a-neko?privateServerLinkCode=77950626177741517817728744675256"
+    }
+  ],
+  "details": {
+    "indicateur": "hxxps://roblox[.]com[.]et/games/14153443454/Meet-a-neko?privateServerLinkCode=77950626177741517817728744675256"
+  }
+}

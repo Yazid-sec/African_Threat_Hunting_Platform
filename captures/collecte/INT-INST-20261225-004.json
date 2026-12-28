@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261225-004",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "86966427c3895bd46f207e1505fe7bd077a5c4bd314724f00323f5d168f123c1",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : Tozed Kangwei ZLT X300 5G CPE Router. View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutralization of Speci",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Tozed Kangwei ZLT X300 5G CPE Router",
+    "extrait_sanitise": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') Background Critical Infras"
+  }
+}

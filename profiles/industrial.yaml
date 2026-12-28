@@ -5,6 +5,7 @@ sous_secteur: production de pièces automobiles
 pays:
   - MA
   - BF
+  - BJ
   - BN
 taille_employes: 700
 domaines:
@@ -20,9 +21,12 @@ technologies:
   - SCADA
   - ERP
   - Ubuntu
+  - OpenPLC
 utilisateurs:
   nombre: 25
-  profils_sensibles: [direction, maintenance]
+  profils_sensibles:
+    - direction
+    - maintenance
   horaires: "08:00-17:00"
 fournisseurs:
   - ScadaManager

@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261227-001",
+  "source_nom": "Security Affairs",
+  "source_url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+  "date_collecte": "2026-12-27T15:14:56+01:00",
+  "empreinte_sha256": "4c0987cf2a71dd1411387c9107d372dd8d6080eeb4de93369191b08d3262954e",
+  "resume_sanitise": "Publication de Security Affairs : AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms. AI-driven attacks hit over 50 Chinese payment firms, exploiting ERP and office systems to manipulate transfers and steal millions of yuan. More than 50 payment companies in China have been hit by AI-driven attacks. Some lost millions of yuan. Financial news outlet Caixin reported the attacks on December 26, citing several industry sources. The latest […]",
+  "ioc_defang": [],
+  "details": {
+    "titre": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
+    "extrait_sanitise": "AI-driven attacks hit over 50 Chinese payment firms, exploiting ERP and office systems to manipulate transfers and steal millions of yuan. More than 50 payment companies in China have been hit by AI-driven attacks. Some lost millions of yuan. Financial news outlet Caixin reported the attacks on December 26, citing several industry sources. The latest […]"
+  }
+}

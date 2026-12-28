@@ -1,0 +1,66 @@
+{
+  "id": "INT-SA-20261227-001",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/138.197.9.214",
+  "date_collecte": "2026-12-27T15:14:56+01:00",
+  "empreinte_sha256": "c06931d70b6d14bf6c3929760eed071cfaa6c9c935bcda16d07a2104baa24158",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine boa.mwananatz.co.tz : 138.197.9.214; ports répertoriés : 22, 53, 80, 110, 111, 443, 587, 993, 995, 2082; CVE répertoriées : CVE-2026-106587, CVE-2026-60001, CVE-2026-106584, CVE-2026-33526, CVE-2026-123158, CVE-2026-59998, CVE-2026-106585, CVE-2026-35387, CVE-2026-73281, CVE-2026-59995; étiquettes : starttls, proxy, cloud, database, self-signed.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "138[.]197[.]9[.]214"
+    },
+    {
+      "type": "domain",
+      "valeur": "boa[.]mwananatz[.]co[.]tz"
+    }
+  ],
+  "details": {
+    "adresse": "138.197.9.214",
+    "ports": [
+      22,
+      53,
+      80,
+      110,
+      111,
+      443,
+      587,
+      993,
+      995,
+      2082,
+      2083,
+      2087,
+      3128,
+      3306
+    ],
+    "cve": [
+      "CVE-2026-106587",
+      "CVE-2026-60001",
+      "CVE-2026-106584",
+      "CVE-2026-33526",
+      "CVE-2026-123158",
+      "CVE-2026-59998",
+      "CVE-2026-106585",
+      "CVE-2026-35387",
+      "CVE-2026-73281",
+      "CVE-2026-59995",
+      "CVE-2026-47729",
+      "CVE-2023-51767",
+      "CVE-2025-26465",
+      "CVE-2026-106555",
+      "CVE-2007-2768",
+      "CVE-2026-33515",
+      "CVE-2026-106586",
+      "CVE-2026-32748",
+      "CVE-2026-106582",
+      "CVE-2026-35388"
+    ],
+    "tags": [
+      "starttls",
+      "proxy",
+      "cloud",
+      "database",
+      "self-signed"
+    ]
+  }
+}

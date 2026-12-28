@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-027",
+  "source_nom": "Infosecurity Magazine",
+  "source_url": "https://www.infosecurity-magazine.com/news/ot-incidents-third-industrial/",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "4cfae72bd6b5145541107e5fe62ca80817b803bb1c54918f52af930bb6c13b5c",
+  "resume_sanitise": "Publication de Infosecurity Magazine : OT Incidents Hit a Third of Industrial Organizations, SANS Finds. SANS Institute records largest single-year jump in ICS/OT cyber incidents",
+  "ioc_defang": [],
+  "details": {
+    "titre": "OT Incidents Hit a Third of Industrial Organizations, SANS Finds",
+    "extrait_sanitise": "SANS Institute records largest single-year jump in ICS/OT cyber incidents"
+  }
+}

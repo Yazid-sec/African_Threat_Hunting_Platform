@@ -1,0 +1,17 @@
+{
+  "id": "INT-CTI-20261227-009",
+  "source_nom": "OpenPhish Community Feed",
+  "source_url": "https://www.openphish.com/feed.txt",
+  "date_collecte": "2026-12-27T15:14:56+01:00",
+  "empreinte_sha256": "f3e9863926850e5910d927f9378dcbf1dcb6c39432fd6724ab0dae1ae6661f63",
+  "resume_sanitise": "URL signalée par le flux public OpenPhish, associée à un domaine africain : hxxps://www[.]r[.]oblox[.]com[.]et/users/3240107773/profile",
+  "ioc_defang": [
+    {
+      "type": "url",
+      "valeur": "hxxps://www[.]r[.]oblox[.]com[.]et/users/3240107773/profile"
+    }
+  ],
+  "details": {
+    "indicateur": "hxxps://www[.]r[.]oblox[.]com[.]et/users/3240107773/profile"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "INT-SA-20261225-008",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/77.74.193.106",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "f46744ce717fc870ed1d5de5a223294df0e08e38fb757164feafca002f80d932",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine ebaymclaren-austin.eventshouse.app : 77.74.193.106; ports répertoriés : 53, 80, 587, 2082, 2083, 2086, 2087, 2096, 8084, 8883; CVE répertoriées : aucune; étiquettes : pqc, starttls.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "77[.]74[.]193[.]106"
+    },
+    {
+      "type": "domain",
+      "valeur": "ebaymclaren-austin[.]eventshouse[.]app"
+    }
+  ],
+  "details": {
+    "adresse": "77.74.193.106",
+    "ports": [
+      53,
+      80,
+      587,
+      2082,
+      2083,
+      2086,
+      2087,
+      2096,
+      8084,
+      8883,
+      52230
+    ],
+    "cve": [],
+    "tags": [
+      "pqc",
+      "starttls"
+    ]
+  }
+}

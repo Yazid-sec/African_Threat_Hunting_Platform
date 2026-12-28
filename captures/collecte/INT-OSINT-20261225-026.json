@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261225-026",
+  "source_nom": "Infosecurity Magazine",
+  "source_url": "https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "9a2b531fbec887c8ce6a0e450098e145469739a678e01f8ea35af0b11b9ac979",
+  "resume_sanitise": "Publication de Infosecurity Magazine : South African Port Giant Transnet Reboots After Malware Incident. Transnet declared a major incident impacting its NAVIS terminal operating system",
+  "ioc_defang": [],
+  "details": {
+    "titre": "South African Port Giant Transnet Reboots After Malware Incident",
+    "extrait_sanitise": "Transnet declared a major incident impacting its NAVIS terminal operating system"
+  }
+}

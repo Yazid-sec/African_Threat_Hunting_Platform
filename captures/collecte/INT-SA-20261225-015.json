@@ -1,0 +1,40 @@
+{
+  "id": "INT-SA-20261225-015",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.44.202",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "b2fbf172471281c822bd9bc2f45462b9ba1fc5a0a7601b5ca0ab225381114180",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine mavkari-kavzelo-ruldoro.pages.dev : 172.66.44.202; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]44[.]202"
+    },
+    {
+      "type": "domain",
+      "valeur": "mavkari-kavzelo-ruldoro[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.44.202",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn"
+    ]
+  }
+}

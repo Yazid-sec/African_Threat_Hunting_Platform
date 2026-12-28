@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261227-002",
+  "source_nom": "BleepingComputer",
+  "source_url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+  "date_collecte": "2026-12-27T17:44:39+01:00",
+  "empreinte_sha256": "60a7b32d70b50378b77f09651cc17a0274e8a9f9e48c4df67426b668a6cf05ef",
+  "resume_sanitise": "Publication de BleepingComputer : Rogers warns of data breach impacting internet and TV customers. Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Rogers warns of data breach impacting internet and TV customers",
+    "extrait_sanitise": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]"
+  }
+}

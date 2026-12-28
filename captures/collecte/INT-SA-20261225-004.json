@@ -1,0 +1,28 @@
+{
+  "id": "INT-SA-20261225-004",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/3.104.102.7",
+  "date_collecte": "2026-12-25T13:53:39+01:00",
+  "empreinte_sha256": "0586af40014a88e5ae89340c1fd9611d36bff7cd7039bd3e7e1ed356a62e47e5",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine owa.inboxadmin.org : 3.104.102.7; ports répertoriés : 80; CVE répertoriées : aucune; étiquettes : cloud.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "3[.]104[.]102[.]7"
+    },
+    {
+      "type": "domain",
+      "valeur": "owa[.]inboxadmin[.]org"
+    }
+  ],
+  "details": {
+    "adresse": "3.104.102.7",
+    "ports": [
+      80
+    ],
+    "cve": [],
+    "tags": [
+      "cloud"
+    ]
+  }
+}

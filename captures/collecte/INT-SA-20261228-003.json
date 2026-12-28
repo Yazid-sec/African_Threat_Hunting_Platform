@@ -1,0 +1,27 @@
+{
+  "id": "INT-SA-20261228-003",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/182.16.7.210",
+  "date_collecte": "2026-12-28T01:16:10+01:00",
+  "empreinte_sha256": "22124e908017cc9de188a1d3b6b28c5d2d2839fc0164234fba51346fcb01a698",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine 76977.com : 182.16.7.210; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : aucune.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "182[.]16[.]7[.]210"
+    },
+    {
+      "type": "domain",
+      "valeur": "76977[.]com"
+    }
+  ],
+  "details": {
+    "adresse": "182.16.7.210",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": []
+  }
+}

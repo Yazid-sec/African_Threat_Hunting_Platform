@@ -1,0 +1,42 @@
+{
+  "id": "INT-SA-20261227-023",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.44.56",
+  "date_collecte": "2026-12-27T17:44:39+01:00",
+  "empreinte_sha256": "e12566d43c3f527758c3e1ef6f1adba9691d22d339080d3db200feb24e9af064",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine bybit-withdrawal-rejected.pages.dev : 172.66.44.56; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : http3, cdn, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]44[.]56"
+    },
+    {
+      "type": "domain",
+      "valeur": "bybit-withdrawal-rejected[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.44.56",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "http3",
+      "cdn",
+      "pqc"
+    ]
+  }
+}

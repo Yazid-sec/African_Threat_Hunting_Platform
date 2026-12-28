@@ -1,0 +1,13 @@
+{
+  "id": "INT-INST-20261227-001",
+  "source_nom": "CISA Cybersecurity Advisories",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+  "date_collecte": "2026-12-27T15:14:56+01:00",
+  "empreinte_sha256": "d975937f96748ce7675788c99dc8d98d84b673faff7b795da4d95fc970e81e71",
+  "resume_sanitise": "Publication de CISA Cybersecurity Advisories : Schneider Electric Google Brotli Decoder. View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation of this vulnerability could allow an ",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Schneider Electric Google Brotli Decoder",
+    "extrait_sanitise": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation of this vulnerability could allow an unauthenticated attacker to cause a denial of service, disclose sensitive information, or"
+  }
+}
