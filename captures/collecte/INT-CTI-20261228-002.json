@@ -1,0 +1,17 @@
+{
+  "id": "INT-CTI-20261228-002",
+  "source_nom": "OpenPhish Community Feed",
+  "source_url": "https://www.openphish.com/feed.txt",
+  "date_collecte": "2026-12-28T01:16:10+01:00",
+  "empreinte_sha256": "0345c4d71bdd93b7e056c1d22bbb78d65b4aa1bf0a287e02ba8d5ab2429b7639",
+  "resume_sanitise": "URL signalée par le flux public OpenPhish, associée à un domaine africain : hxxps://midasbuy-top-up-global-event[.]cc[.]cd/",
+  "ioc_defang": [
+    {
+      "type": "url",
+      "valeur": "hxxps://midasbuy-top-up-global-event[.]cc[.]cd/"
+    }
+  ],
+  "details": {
+    "indicateur": "hxxps://midasbuy-top-up-global-event[.]cc[.]cd/"
+  }
+}

@@ -2,6 +2,7 @@ import argparse
 import hashlib
 import ipaddress
 import json
+import os
 import re
 import socket
 import subprocess
@@ -561,6 +562,9 @@ def ajouter_au_journal(sortie, bilan, total):
         f"| {consultees} | {total} fiche(s); {nom_sortie} ({detail}) | En attente |"
     )
     contenu = journal.read_text(encoding="utf-8-sig").rstrip("\r\n")
+    if ligne in contenu.splitlines():
+        print("Entrée déjà présente dans le journal : aucune duplication.")
+        return
     journal.write_text(contenu + "\n" + ligne + "\n", encoding="utf-8")
     print("Journal de collecte mis à jour.")
 
@@ -570,7 +574,8 @@ def ecrire_bilan_quotidien(bilan, total, erreurs, sortie):
     """Écrit un bilan machine-readable dans reports/, même si aucune fiche n'a été créée."""
     dossier = RACINE / "reports"
     dossier.mkdir(parents=True, exist_ok=True)
-    chemin = dossier / f"bilan_collecte_{MAINTENANT.strftime('%Y%m%d')}.json"
+    # Un fichier par exécution pour conserver l'historique de la journée.
+    chemin = dossier / f"bilan_collecte_{MAINTENANT.strftime('%Y%m%d_%H%M%S')}.json"
     donnees = {
         "date_execution": HORODATAGE,
         "elements_uniques_collectes": total,
@@ -638,7 +643,7 @@ def supprimer_tache_quotidienne():
 
 
 
-def main():
+def _executer_collecte():
     profils = lire_profils()
     if not profils:
         raise SystemExit("Aucun profil YAML valide trouvé dans profiles/.")
@@ -691,6 +696,33 @@ def main():
     print("InternetDB est compté comme enrichissement, pas comme source indépendante de découverte.")
     print(f"Preuves de provenance créées : {len(registre.preuves_creees)}")
     afficher_familles()
+
+
+def main():
+    """Empêche deux collectes simultanées de créer les mêmes fiches."""
+    verrou = RACINE / ".collecte_cti.lock"
+    contenu_verrou = f"pid={os.getpid()}\ndebut={HORODATAGE}\n"
+    try:
+        fd = os.open(str(verrou), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+    except FileExistsError:
+        try:
+            age = time.time() - verrou.stat().st_mtime
+            if age > 12 * 60 * 60:
+                verrou.unlink()
+                fd = os.open(str(verrou), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            else:
+                raise SystemExit("Une collecte semble déjà en cours (verrou .collecte_cti.lock). Aucune seconde collecte n'a été lancée.")
+        except FileNotFoundError:
+            fd = os.open(str(verrou), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as fichier:
+            fichier.write(contenu_verrou)
+        _executer_collecte()
+    finally:
+        try:
+            verrou.unlink()
+        except FileNotFoundError:
+            pass
 
 
 def point_entree():

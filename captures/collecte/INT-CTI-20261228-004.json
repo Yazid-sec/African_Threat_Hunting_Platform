@@ -1,0 +1,17 @@
+{
+  "id": "INT-CTI-20261228-004",
+  "source_nom": "OpenPhish Community Feed",
+  "source_url": "https://www.openphish.com/feed.txt",
+  "date_collecte": "2026-12-28T01:16:10+01:00",
+  "empreinte_sha256": "6ae85fd0eda927a5b9e589a6fae34ae98b763530fe032ab123f22912a3c27c79",
+  "resume_sanitise": "URL signalée par le flux public OpenPhish, associée à un domaine africain : hxxps://roblox[.]com[.]et/games/11158043705/Baddies?privateServerLinkCode=77950626177741517817728744675256",
+  "ioc_defang": [
+    {
+      "type": "url",
+      "valeur": "hxxps://roblox[.]com[.]et/games/11158043705/Baddies?privateServerLinkCode=77950626177741517817728744675256"
+    }
+  ],
+  "details": {
+    "indicateur": "hxxps://roblox[.]com[.]et/games/11158043705/Baddies?privateServerLinkCode=77950626177741517817728744675256"
+  }
+}

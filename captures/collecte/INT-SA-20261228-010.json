@@ -1,0 +1,42 @@
+{
+  "id": "INT-SA-20261228-010",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/213.111.148.232",
+  "date_collecte": "2026-12-28T01:16:10+01:00",
+  "empreinte_sha256": "5656891cb191c3229eb7ae3ba4b36860167aaadf5dd646ddc2fb2cd7965c5f51",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine robloxsend.app : 213.111.148.232; ports répertoriés : 21, 53, 80, 110, 143, 443, 465, 587, 993, 995; CVE répertoriées : aucune; étiquettes : starttls, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "213[.]111[.]148[.]232"
+    },
+    {
+      "type": "domain",
+      "valeur": "robloxsend[.]app"
+    }
+  ],
+  "details": {
+    "adresse": "213.111.148.232",
+    "ports": [
+      21,
+      53,
+      80,
+      110,
+      143,
+      443,
+      465,
+      587,
+      993,
+      995,
+      2082,
+      2083,
+      2086,
+      2087
+    ],
+    "cve": [],
+    "tags": [
+      "starttls",
+      "pqc"
+    ]
+  }
+}
