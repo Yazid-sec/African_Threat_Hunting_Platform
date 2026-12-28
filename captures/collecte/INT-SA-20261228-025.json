@@ -1,0 +1,36 @@
+{
+  "id": "INT-SA-20261228-025",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/185.199.111.153",
+  "date_collecte": "2026-12-28T11:55:53+01:00",
+  "empreinte_sha256": "cc6fcc1f39bb908daf7ff887cf300d5c28fee0745d2f30b1c0197f185ef3bb8f",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine mohammad-irfan-dev.github.io : 185.199.111.153; ports répertoriés : 80, 443; CVE répertoriées : CVE-2012-6708, CVE-2020-11023, CVE-2020-7656, CVE-2020-11022, CVE-2015-9251, CVE-2019-11358; étiquettes : pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "185[.]199[.]111[.]153"
+    },
+    {
+      "type": "domain",
+      "valeur": "mohammad-irfan-dev[.]github[.]io"
+    }
+  ],
+  "details": {
+    "adresse": "185.199.111.153",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [
+      "CVE-2012-6708",
+      "CVE-2020-11023",
+      "CVE-2020-7656",
+      "CVE-2020-11022",
+      "CVE-2015-9251",
+      "CVE-2019-11358"
+    ],
+    "tags": [
+      "pqc"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "INT-SA-20261228-019",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/63.176.8.218",
+  "date_collecte": "2026-12-28T11:55:53+01:00",
+  "empreinte_sha256": "ff8efac2ff6fe52ac3799e7c196290c357f38c1dded20b1fa777da56a28bf9e0",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine spotifyclonebyadarsh.netlify.app : 63.176.8.218; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : pqc, cloud.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "63[.]176[.]8[.]218"
+    },
+    {
+      "type": "domain",
+      "valeur": "spotifyclonebyadarsh[.]netlify[.]app"
+    }
+  ],
+  "details": {
+    "adresse": "63.176.8.218",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "pqc",
+      "cloud"
+    ]
+  }
+}

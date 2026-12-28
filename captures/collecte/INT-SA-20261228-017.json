@@ -1,0 +1,27 @@
+{
+  "id": "INT-SA-20261228-017",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/142.250.180.1",
+  "date_collecte": "2026-12-28T11:55:53+01:00",
+  "empreinte_sha256": "18090d901d0b10f02421c17ea05154eb2b7c6f0e3996604c61419ca4b652343b",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine www.books-facebook.blogspot.com : 142.250.180.1; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : aucune.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "142[.]250[.]180[.]1"
+    },
+    {
+      "type": "domain",
+      "valeur": "www[.]books-facebook[.]blogspot[.]com"
+    }
+  ],
+  "details": {
+    "adresse": "142.250.180.1",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": []
+  }
+}

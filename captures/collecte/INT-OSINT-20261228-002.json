@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261228-002",
+  "source_nom": "Help Net Security",
+  "source_url": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+  "date_collecte": "2026-12-28T11:55:53+01:00",
+  "empreinte_sha256": "ce632d4c891db130234a0f05059deed0552e270681828f3f6af626d1bc9d7cce",
+  "resume_sanitise": "Publication de Help Net Security : CISOs on when to trust AI, which flaws need fixing first and where money should go. In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybersecurity, and the future of security operations. The interviews also explore how o",
+  "ioc_defang": [],
+  "details": {
+    "titre": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+    "extrait_sanitise": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybersecurity, and the future of security operations. The interviews also explore how organizations can manage evolving risks, allocate security resources, and strengthen operational resilience. U.S. Bank C"
+  }
+}

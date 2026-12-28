@@ -1,0 +1,53 @@
+{
+  "id": "INT-SA-20261228-029",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/77.235.35.50",
+  "date_collecte": "2026-12-28T11:55:53+01:00",
+  "empreinte_sha256": "0bde2e4ba26839622f706b58e87d528cdbd0466cde34756508904269e5d4e376",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine itannouncements.co.uk : 77.235.35.50; ports répertoriés : 22, 80, 443, 9090; CVE répertoriées : CVE-2026-106583, CVE-2026-35414, CVE-2026-123158, CVE-2026-73283, CVE-2026-106555, CVE-2026-59998, CVE-2025-32728, CVE-2026-59995, CVE-2008-3844, CVE-2007-2768; étiquettes : self-signed, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "77[.]235[.]35[.]50"
+    },
+    {
+      "type": "domain",
+      "valeur": "itannouncements[.]co[.]uk"
+    }
+  ],
+  "details": {
+    "adresse": "77.235.35.50",
+    "ports": [
+      22,
+      80,
+      443,
+      9090
+    ],
+    "cve": [
+      "CVE-2026-106583",
+      "CVE-2026-35414",
+      "CVE-2026-123158",
+      "CVE-2026-73283",
+      "CVE-2026-106555",
+      "CVE-2026-59998",
+      "CVE-2025-32728",
+      "CVE-2026-59995",
+      "CVE-2008-3844",
+      "CVE-2007-2768",
+      "CVE-2026-73281",
+      "CVE-2026-106587",
+      "CVE-2025-26466",
+      "CVE-2026-35388",
+      "CVE-2023-51767",
+      "CVE-2026-106582",
+      "CVE-2026-106585",
+      "CVE-2026-59996",
+      "CVE-2026-59997",
+      "CVE-2026-106584"
+    ],
+    "tags": [
+      "self-signed",
+      "pqc"
+    ]
+  }
+}

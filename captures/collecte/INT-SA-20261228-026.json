@@ -1,0 +1,31 @@
+{
+  "id": "INT-SA-20261228-026",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/31.43.161.6",
+  "date_collecte": "2026-12-28T11:55:53+01:00",
+  "empreinte_sha256": "74ac86b144d8d09682d8ba998426746d6e5e7d4c076272a4580bf08c65c3349f",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine grateful-messages-054753.framer.app : 31.43.161.6; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : mptcp, http3, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "31[.]43[.]161[.]6"
+    },
+    {
+      "type": "domain",
+      "valeur": "grateful-messages-054753[.]framer[.]app"
+    }
+  ],
+  "details": {
+    "adresse": "31.43.161.6",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "mptcp",
+      "http3",
+      "pqc"
+    ]
+  }
+}

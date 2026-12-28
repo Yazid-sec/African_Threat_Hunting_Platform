@@ -1,0 +1,37 @@
+{
+  "id": "INT-SA-20261228-030",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/198.251.83.106",
+  "date_collecte": "2026-12-28T11:55:53+01:00",
+  "empreinte_sha256": "88125d44c1293e4ceac4661787c537c1f4b0f0d42a574aefe4a83022bd2d1a9b",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine www.usps.goexpress.sbs : 198.251.83.106; ports répertoriés : 21, 80, 443, 465, 2082, 2083, 2086, 2087; CVE répertoriées : aucune; étiquettes : starttls, open-dir, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "198[.]251[.]83[.]106"
+    },
+    {
+      "type": "domain",
+      "valeur": "www[.]usps[.]goexpress[.]sbs"
+    }
+  ],
+  "details": {
+    "adresse": "198.251.83.106",
+    "ports": [
+      21,
+      80,
+      443,
+      465,
+      2082,
+      2083,
+      2086,
+      2087
+    ],
+    "cve": [],
+    "tags": [
+      "starttls",
+      "open-dir",
+      "pqc"
+    ]
+  }
+}

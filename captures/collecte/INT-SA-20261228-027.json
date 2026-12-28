@@ -1,0 +1,40 @@
+{
+  "id": "INT-SA-20261228-027",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.44.171",
+  "date_collecte": "2026-12-28T11:55:53+01:00",
+  "empreinte_sha256": "f3b1d69cd6a0f543b6e8c9599083efb574ca1c49b74864cc2c9c8957ae98622e",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine sup-robertgaulin359.pages.dev : 172.66.44.171; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]44[.]171"
+    },
+    {
+      "type": "domain",
+      "valeur": "sup-robertgaulin359[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.44.171",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn"
+    ]
+  }
+}

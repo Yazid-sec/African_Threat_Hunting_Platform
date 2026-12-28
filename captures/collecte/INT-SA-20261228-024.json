@@ -1,0 +1,42 @@
+{
+  "id": "INT-SA-20261228-024",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/104.21.33.250",
+  "date_collecte": "2026-12-28T11:55:53+01:00",
+  "empreinte_sha256": "48db2359a05168c9e5522b29187fb5f5315f2747ebb410cfc8d544edfc8db72b",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine track-icloud.info : 104.21.33.250; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "104[.]21[.]33[.]250"
+    },
+    {
+      "type": "domain",
+      "valeur": "track-icloud[.]info"
+    }
+  ],
+  "details": {
+    "adresse": "104.21.33.250",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn",
+      "pqc",
+      "http3"
+    ]
+  }
+}

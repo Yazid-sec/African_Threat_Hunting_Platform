@@ -1,0 +1,29 @@
+{
+  "id": "INT-SA-20261228-021",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/64.29.17.67",
+  "date_collecte": "2026-12-28T11:55:53+01:00",
+  "empreinte_sha256": "e58a51e5db4006851960d4653bd8186c37e35739e9b3c9f92971cd6965279e05",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine clone-apple-com.vercel.app : 64.29.17.67; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "64[.]29[.]17[.]67"
+    },
+    {
+      "type": "domain",
+      "valeur": "clone-apple-com[.]vercel[.]app"
+    }
+  ],
+  "details": {
+    "adresse": "64.29.17.67",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "pqc"
+    ]
+  }
+}

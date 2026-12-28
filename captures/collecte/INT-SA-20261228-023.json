@@ -1,0 +1,37 @@
+{
+  "id": "INT-SA-20261228-023",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/131.226.4.5",
+  "date_collecte": "2026-12-28T11:55:53+01:00",
+  "empreinte_sha256": "b72cfe2780b2df7ad47aae99a6670cafdcd3a1d4a86b3191b814270a99f6e67a",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine aridolandscapings.com : 131.226.4.5; ports répertoriés : 53, 80, 110, 443, 2082, 2086, 2087, 52230; CVE répertoriées : aucune; étiquettes : self-signed, pqc, starttls.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "131[.]226[.]4[.]5"
+    },
+    {
+      "type": "domain",
+      "valeur": "aridolandscapings[.]com"
+    }
+  ],
+  "details": {
+    "adresse": "131.226.4.5",
+    "ports": [
+      53,
+      80,
+      110,
+      443,
+      2082,
+      2086,
+      2087,
+      52230
+    ],
+    "cve": [],
+    "tags": [
+      "self-signed",
+      "pqc",
+      "starttls"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261228-004",
+  "source_nom": "SecurityWeek",
+  "source_url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+  "date_collecte": "2026-12-28T11:55:53+01:00",
+  "empreinte_sha256": "30390bba4f947caba549cbdd10d30415dbdd2cb4247af24a0ff8ec19dbe0c094",
+  "resume_sanitise": "Publication de SecurityWeek : Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026. Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+    "extrait_sanitise": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek ."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "INT-SA-20261228-018",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/104.18.40.47",
+  "date_collecte": "2026-12-28T11:55:53+01:00",
+  "empreinte_sha256": "3a938ca5aec0d6784259f895ad5c97775e05adcb8dd4ccab26cac6602e77b678",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine gemixni-exchaxnge.gitbook.io : 104.18.40.47; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : http3, cdn, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "104[.]18[.]40[.]47"
+    },
+    {
+      "type": "domain",
+      "valeur": "gemixni-exchaxnge[.]gitbook[.]io"
+    }
+  ],
+  "details": {
+    "adresse": "104.18.40.47",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "http3",
+      "cdn",
+      "pqc"
+    ]
+  }
+}

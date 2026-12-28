@@ -1,0 +1,644 @@
+[
+  {
+    "id": "INT-OSINT-20261228-002",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "osint",
+    "source_nom": "Help Net Security",
+    "source_url": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+    "capture": "captures/collecte/INT-OSINT-20261228-002.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de Help Net Security : CISOs on when to trust AI, which flaws need fixing first and where money should go. In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybersecurity, and the future of security operations. The interviews also explore how o",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "C3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "Industrial",
+      "vulnerability"
+    ],
+    "empreinte_sha256": "ce632d4c891db130234a0f05059deed0552e270681828f3f6af626d1bc9d7cce"
+  },
+  {
+    "id": "INT-OSINT-20261228-003",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "osint",
+    "source_nom": "SecurityWeek",
+    "source_url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+    "capture": "captures/collecte/INT-OSINT-20261228-003.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de SecurityWeek : UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack. The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "C3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "cyberattack",
+      "telecommunications",
+      "télécommunications"
+    ],
+    "empreinte_sha256": "2e7c8d961701742588ab611dce8e515c6110b266f216e492f538a67ba90d84b9"
+  },
+  {
+    "id": "INT-OSINT-20261228-004",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "osint",
+    "source_nom": "SecurityWeek",
+    "source_url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+    "capture": "captures/collecte/INT-OSINT-20261228-004.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de SecurityWeek : Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026. Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "C3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "data breach",
+      "telecom",
+      "télécom"
+    ],
+    "empreinte_sha256": "30390bba4f947caba549cbdd10d30415dbdd2cb4247af24a0ff8ec19dbe0c094"
+  },
+  {
+    "id": "INT-SA-20261228-016",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/149.104.21.25",
+    "capture": "captures/collecte/INT-SA-20261228-016.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine midasbuy-top-up-global-event.cc.cd : 149.104.21.25; ports répertoriés : 21, 22, 80, 111, 443, 3306, 3311; CVE répertoriées : CVE-2026-106584, CVE-2017-3467, CVE-2026-59998, CVE-2016-0657, CVE-2023-22007, CVE-2017-3646, CVE-2016-0663, CVE-2026-106585, CVE-2026-73281, CVE-2016-3518; étiquettes : eol-product, database.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "149.104.21.25"
+      },
+      {
+        "type": "domain",
+        "valeur": "midasbuy-top-up-global-event.cc.cd"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "37c3a52d1d616a93c8e8c1209f88b487df71c3af8a8241cfa6cf99161e08ce35",
+    "vulnerabilites": [
+      "CVE-2026-106584",
+      "CVE-2017-3467",
+      "CVE-2026-59998",
+      "CVE-2016-0657",
+      "CVE-2023-22007",
+      "CVE-2017-3646",
+      "CVE-2016-0663",
+      "CVE-2026-106585",
+      "CVE-2026-73281",
+      "CVE-2016-3518",
+      "CVE-2026-106586",
+      "CVE-2022-21444",
+      "CVE-2016-5631",
+      "CVE-2019-6109",
+      "CVE-2017-3650",
+      "CVE-2023-51385",
+      "CVE-2016-5436",
+      "CVE-2016-3424",
+      "CVE-2019-2755",
+      "CVE-2026-35385"
+    ]
+  },
+  {
+    "id": "INT-SA-20261228-017",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/142.250.180.1",
+    "capture": "captures/collecte/INT-SA-20261228-017.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine www.books-facebook.blogspot.com : 142.250.180.1; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : aucune.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "142.250.180.1"
+      },
+      {
+        "type": "domain",
+        "valeur": "www.books-facebook.blogspot.com"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "18090d901d0b10f02421c17ea05154eb2b7c6f0e3996604c61419ca4b652343b"
+  },
+  {
+    "id": "INT-SA-20261228-018",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/104.18.40.47",
+    "capture": "captures/collecte/INT-SA-20261228-018.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine gemixni-exchaxnge.gitbook.io : 104.18.40.47; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : http3, cdn, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "104.18.40.47"
+      },
+      {
+        "type": "domain",
+        "valeur": "gemixni-exchaxnge.gitbook.io"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "3a938ca5aec0d6784259f895ad5c97775e05adcb8dd4ccab26cac6602e77b678"
+  },
+  {
+    "id": "INT-SA-20261228-019",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/63.176.8.218",
+    "capture": "captures/collecte/INT-SA-20261228-019.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine spotifyclonebyadarsh.netlify.app : 63.176.8.218; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : pqc, cloud.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "63.176.8.218"
+      },
+      {
+        "type": "domain",
+        "valeur": "spotifyclonebyadarsh.netlify.app"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "ff8efac2ff6fe52ac3799e7c196290c357f38c1dded20b1fa777da56a28bf9e0"
+  },
+  {
+    "id": "INT-SA-20261228-020",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/216.150.1.193",
+    "capture": "captures/collecte/INT-SA-20261228-020.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine app.spidermonmonad.com : 216.150.1.193; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : mptcp, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "216.150.1.193"
+      },
+      {
+        "type": "domain",
+        "valeur": "app.spidermonmonad.com"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "a97dc0b555fcfa8f5cd6051505517ab73b483769cac7b49e773e47a8a98e4368"
+  },
+  {
+    "id": "INT-SA-20261228-021",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/64.29.17.67",
+    "capture": "captures/collecte/INT-SA-20261228-021.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine clone-apple-com.vercel.app : 64.29.17.67; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "64.29.17.67"
+      },
+      {
+        "type": "domain",
+        "valeur": "clone-apple-com.vercel.app"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "e58a51e5db4006851960d4653bd8186c37e35739e9b3c9f92971cd6965279e05"
+  },
+  {
+    "id": "INT-SA-20261228-022",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.67.173.149",
+    "capture": "captures/collecte/INT-SA-20261228-022.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine bloxshade.me : 172.67.173.149; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.67.173.149"
+      },
+      {
+        "type": "domain",
+        "valeur": "bloxshade.me"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "b22aca4b5a29a62b915dc137e5ef330f08db8d6dff9c6358a7bb83fd467c36dd"
+  },
+  {
+    "id": "INT-SA-20261228-023",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/131.226.4.5",
+    "capture": "captures/collecte/INT-SA-20261228-023.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine aridolandscapings.com : 131.226.4.5; ports répertoriés : 53, 80, 110, 443, 2082, 2086, 2087, 52230; CVE répertoriées : aucune; étiquettes : self-signed, pqc, starttls.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "131.226.4.5"
+      },
+      {
+        "type": "domain",
+        "valeur": "aridolandscapings.com"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "b72cfe2780b2df7ad47aae99a6670cafdcd3a1d4a86b3191b814270a99f6e67a"
+  },
+  {
+    "id": "INT-SA-20261228-024",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/104.21.33.250",
+    "capture": "captures/collecte/INT-SA-20261228-024.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine track-icloud.info : 104.21.33.250; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "104.21.33.250"
+      },
+      {
+        "type": "domain",
+        "valeur": "track-icloud.info"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "48db2359a05168c9e5522b29187fb5f5315f2747ebb410cfc8d544edfc8db72b"
+  },
+  {
+    "id": "INT-SA-20261228-025",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/185.199.111.153",
+    "capture": "captures/collecte/INT-SA-20261228-025.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine mohammad-irfan-dev.github.io : 185.199.111.153; ports répertoriés : 80, 443; CVE répertoriées : CVE-2012-6708, CVE-2020-11023, CVE-2020-7656, CVE-2020-11022, CVE-2015-9251, CVE-2019-11358; étiquettes : pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "185.199.111.153"
+      },
+      {
+        "type": "domain",
+        "valeur": "mohammad-irfan-dev.github.io"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "cc6fcc1f39bb908daf7ff887cf300d5c28fee0745d2f30b1c0197f185ef3bb8f",
+    "vulnerabilites": [
+      "CVE-2012-6708",
+      "CVE-2020-11023",
+      "CVE-2020-7656",
+      "CVE-2020-11022",
+      "CVE-2015-9251",
+      "CVE-2019-11358"
+    ]
+  },
+  {
+    "id": "INT-SA-20261228-026",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/31.43.161.6",
+    "capture": "captures/collecte/INT-SA-20261228-026.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine grateful-messages-054753.framer.app : 31.43.161.6; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : mptcp, http3, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "31.43.161.6"
+      },
+      {
+        "type": "domain",
+        "valeur": "grateful-messages-054753.framer.app"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "74ac86b144d8d09682d8ba998426746d6e5e7d4c076272a4580bf08c65c3349f"
+  },
+  {
+    "id": "INT-SA-20261228-027",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.44.171",
+    "capture": "captures/collecte/INT-SA-20261228-027.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine sup-robertgaulin359.pages.dev : 172.66.44.171; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.44.171"
+      },
+      {
+        "type": "domain",
+        "valeur": "sup-robertgaulin359.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "f3b1d69cd6a0f543b6e8c9599083efb574ca1c49b74864cc2c9c8957ae98622e"
+  },
+  {
+    "id": "INT-SA-20261228-028",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.67.158.186",
+    "capture": "captures/collecte/INT-SA-20261228-028.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine accountcenter.htt1p.com : 172.67.158.186; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : http3, cdn, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.67.158.186"
+      },
+      {
+        "type": "domain",
+        "valeur": "accountcenter.htt1p.com"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "0004be8fe71037dfd3397e335d768bb1b814d14ae1073ff6ece40edfd70b89a9"
+  },
+  {
+    "id": "INT-SA-20261228-029",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/77.235.35.50",
+    "capture": "captures/collecte/INT-SA-20261228-029.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine itannouncements.co.uk : 77.235.35.50; ports répertoriés : 22, 80, 443, 9090; CVE répertoriées : CVE-2026-106583, CVE-2026-35414, CVE-2026-123158, CVE-2026-73283, CVE-2026-106555, CVE-2026-59998, CVE-2025-32728, CVE-2026-59995, CVE-2008-3844, CVE-2007-2768; étiquettes : self-signed, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "77.235.35.50"
+      },
+      {
+        "type": "domain",
+        "valeur": "itannouncements.co.uk"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "0bde2e4ba26839622f706b58e87d528cdbd0466cde34756508904269e5d4e376",
+    "vulnerabilites": [
+      "CVE-2026-106583",
+      "CVE-2026-35414",
+      "CVE-2026-123158",
+      "CVE-2026-73283",
+      "CVE-2026-106555",
+      "CVE-2026-59998",
+      "CVE-2025-32728",
+      "CVE-2026-59995",
+      "CVE-2008-3844",
+      "CVE-2007-2768",
+      "CVE-2026-73281",
+      "CVE-2026-106587",
+      "CVE-2025-26466",
+      "CVE-2026-35388",
+      "CVE-2023-51767",
+      "CVE-2026-106582",
+      "CVE-2026-106585",
+      "CVE-2026-59996",
+      "CVE-2026-59997",
+      "CVE-2026-106584"
+    ]
+  },
+  {
+    "id": "INT-SA-20261228-030",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/198.251.83.106",
+    "capture": "captures/collecte/INT-SA-20261228-030.json",
+    "date_collecte": "2026-12-28T11:55:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine www.usps.goexpress.sbs : 198.251.83.106; ports répertoriés : 21, 80, 443, 465, 2082, 2083, 2086, 2087; CVE répertoriées : aucune; étiquettes : starttls, open-dir, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "198.251.83.106"
+      },
+      {
+        "type": "domain",
+        "valeur": "www.usps.goexpress.sbs"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "88125d44c1293e4ceac4661787c537c1f4b0f0d42a574aefe4a83022bd2d1a9b"
+  }
+]

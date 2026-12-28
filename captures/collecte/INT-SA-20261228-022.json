@@ -1,0 +1,42 @@
+{
+  "id": "INT-SA-20261228-022",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.67.173.149",
+  "date_collecte": "2026-12-28T11:55:53+01:00",
+  "empreinte_sha256": "b22aca4b5a29a62b915dc137e5ef330f08db8d6dff9c6358a7bb83fd467c36dd",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine bloxshade.me : 172.67.173.149; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]67[.]173[.]149"
+    },
+    {
+      "type": "domain",
+      "valeur": "bloxshade[.]me"
+    }
+  ],
+  "details": {
+    "adresse": "172.67.173.149",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn",
+      "pqc",
+      "http3"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "INT-SA-20261228-016",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/149.104.21.25",
+  "date_collecte": "2026-12-28T11:55:53+01:00",
+  "empreinte_sha256": "37c3a52d1d616a93c8e8c1209f88b487df71c3af8a8241cfa6cf99161e08ce35",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine midasbuy-top-up-global-event.cc.cd : 149.104.21.25; ports répertoriés : 21, 22, 80, 111, 443, 3306, 3311; CVE répertoriées : CVE-2026-106584, CVE-2017-3467, CVE-2026-59998, CVE-2016-0657, CVE-2023-22007, CVE-2017-3646, CVE-2016-0663, CVE-2026-106585, CVE-2026-73281, CVE-2016-3518; étiquettes : eol-product, database.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "149[.]104[.]21[.]25"
+    },
+    {
+      "type": "domain",
+      "valeur": "midasbuy-top-up-global-event[.]cc[.]cd"
+    }
+  ],
+  "details": {
+    "adresse": "149.104.21.25",
+    "ports": [
+      21,
+      22,
+      80,
+      111,
+      443,
+      3306,
+      3311
+    ],
+    "cve": [
+      "CVE-2026-106584",
+      "CVE-2017-3467",
+      "CVE-2026-59998",
+      "CVE-2016-0657",
+      "CVE-2023-22007",
+      "CVE-2017-3646",
+      "CVE-2016-0663",
+      "CVE-2026-106585",
+      "CVE-2026-73281",
+      "CVE-2016-3518",
+      "CVE-2026-106586",
+      "CVE-2022-21444",
+      "CVE-2016-5631",
+      "CVE-2019-6109",
+      "CVE-2017-3650",
+      "CVE-2023-51385",
+      "CVE-2016-5436",
+      "CVE-2016-3424",
+      "CVE-2019-2755",
+      "CVE-2026-35385"
+    ],
+    "tags": [
+      "eol-product",
+      "database"
+    ]
+  }
+}
