@@ -1,0 +1,40 @@
+{
+  "id": "INT-SA-20261228-008",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/104.21.57.85",
+  "date_collecte": "2026-12-28T01:16:10+01:00",
+  "empreinte_sha256": "20319b716f76c1f2a21e8b8f9d53bef70a5075d79b328d91bbb60201601e526b",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine whatsapp-safe.com : 104.21.57.85; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "104[.]21[.]57[.]85"
+    },
+    {
+      "type": "domain",
+      "valeur": "whatsapp-safe[.]com"
+    }
+  ],
+  "details": {
+    "adresse": "104.21.57.85",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn"
+    ]
+  }
+}

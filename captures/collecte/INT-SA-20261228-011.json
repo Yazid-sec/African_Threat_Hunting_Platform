@@ -1,0 +1,42 @@
+{
+  "id": "INT-SA-20261228-011",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.47.148",
+  "date_collecte": "2026-12-28T01:16:10+01:00",
+  "empreinte_sha256": "21e4044dba7d6344eb88b5c6de1ebdfbde81c8ac45912c42ccec37c2398864dd",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine meta-micro.pages.dev : 172.66.47.148; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : http3, cdn, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]47[.]148"
+    },
+    {
+      "type": "domain",
+      "valeur": "meta-micro[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.47.148",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "http3",
+      "cdn",
+      "pqc"
+    ]
+  }
+}

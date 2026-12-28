@@ -1,0 +1,37 @@
+{
+  "id": "INT-SA-20261228-005",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/104.21.14.212",
+  "date_collecte": "2026-12-28T01:16:10+01:00",
+  "empreinte_sha256": "9936920dbb16cf30d380ee1d1a84798216e9fef255d15742e93bf07fcc7efb17",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine bn3e-1.karlyramo544307gwh9bpfk.workers.dev : 104.21.14.212; ports répertoriés : 80, 443, 2082, 2083, 2086, 2087, 2096, 8080, 8443, 8880; CVE répertoriées : aucune; étiquettes : cdn.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "104[.]21[.]14[.]212"
+    },
+    {
+      "type": "domain",
+      "valeur": "bn3e-1[.]karlyramo544307gwh9bpfk[.]workers[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "104.21.14.212",
+    "ports": [
+      80,
+      443,
+      2082,
+      2083,
+      2086,
+      2087,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn"
+    ]
+  }
+}
