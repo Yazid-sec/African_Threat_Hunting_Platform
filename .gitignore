@@ -9,3 +9,6 @@ __pycache__/
 # Runtime lock / temporary files
 .collecte_cti.lock
 *.json.tmp
+*.bak*
+*.tmp
+*.log

@@ -6,7 +6,7 @@ pays:
   - MA
   - BF
   - BJ
-  - BN
+  - BJ
 taille_employes: 700
 domaines:
   - industrial.lab
@@ -40,3 +40,4 @@ scenarios_prioritaires:
   - modification non autorisée des paramètres industriels
   - accès distant suspect aux systèmes SCADA
   - rançongiciel simulé sur des fichiers de production
+
