@@ -12,7 +12,7 @@ import unicodedata
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import quote_plus, urlparse
+from urllib.parse import parse_qsl, quote_plus, urlencode, urlparse, urlunparse
 
 import requests
 from requests.adapters import HTTPAdapter
@@ -64,6 +64,49 @@ def defang(url):
     url = re.sub(r"^https://", "hxxps://", url, flags=re.I)
     url = re.sub(r"^http://", "hxxp://", url, flags=re.I)
     return url.replace(".", "[.]" )
+
+
+def normaliser_url_cti(valeur):
+    """Normalise une URL pour reconnaître la même ressource entre plusieurs collectes."""
+    try:
+        p = urlparse(str(valeur or "").strip())
+        if not p.scheme or not p.hostname:
+            return str(valeur or "").strip()
+        hote = p.hostname.encode("idna").decode("ascii").lower().rstrip(".")
+        port = p.port
+        netloc = hote if not port or (p.scheme.lower(), port) in (("http", 80), ("https", 443)) else f"{hote}:{port}"
+        params = [
+            (k, v) for k, v in parse_qsl(p.query, keep_blank_values=True)
+            if not (k.lower().startswith("utm_") or k.lower() in {"fbclid", "gclid", "mc_cid", "mc_eid"})
+        ]
+        params.sort()
+        chemin = p.path or "/"
+        return urlunparse((p.scheme.lower(), netloc, chemin, "", urlencode(params, doseq=True), ""))
+    except (UnicodeError, ValueError):
+        return str(valeur or "").strip()
+
+
+def normaliser_ioc(type_ioc, valeur):
+    """Normalise les IOC sans mélanger les types (IP, domaine, URL, hash, CVE)."""
+    type_ioc = str(type_ioc or "").strip().lower()
+    valeur = str(valeur or "").strip()
+    if type_ioc == "url":
+        return normaliser_url_cti(valeur)
+    if type_ioc in {"domain", "hostname"}:
+        try:
+            return valeur.encode("idna").decode("ascii").lower().rstrip(".")
+        except UnicodeError:
+            return valeur.lower().rstrip(".")
+    if type_ioc == "ip":
+        try:
+            return str(ipaddress.ip_address(valeur))
+        except ValueError:
+            return valeur.lower()
+    if type_ioc in {"sha256", "sha1", "md5", "hash"}:
+        return valeur.lower()
+    if type_ioc in {"cve", "vulnerability"}:
+        return valeur.upper()
+    return valeur.casefold()
 
 
 def trouver(texte, mots):
@@ -179,7 +222,11 @@ def charger_entrees_json(fichier):
 class Registre:
     def __init__(self):
         self.ids = set()
-        self.cles = set()
+        self.urls_sources = set()
+        self.urls_ioc = set()
+        self.ips = set()
+        self.iocs = set()
+        self.cves = set()
         self.compteurs = {}
         self.flux_phishing = []
         self.preuves_creees = []
@@ -193,13 +240,33 @@ class Registre:
                     self.ids.add(identifiant)
                 source_url = entree.get("source_url")
                 if source_url:
-                    self.cles.add(source_url)
+                    self.urls_sources.add(normaliser_url_cti(source_url))
                 for ioc in entree.get("iocs") or []:
-                    if isinstance(ioc, dict) and ioc.get("valeur"):
-                        self.cles.add(str(ioc["valeur"]))
+                    if not isinstance(ioc, dict) or not ioc.get("valeur"):
+                        continue
+                    type_ioc = str(ioc.get("type") or "").lower()
+                    valeur = normaliser_ioc(type_ioc, ioc["valeur"])
+                    if type_ioc == "url":
+                        self.urls_ioc.add(valeur)
+                    elif type_ioc == "ip":
+                        self.ips.add(valeur)
+                    else:
+                        self.iocs.add((type_ioc, valeur))
                 for cve in entree.get("vulnerabilites") or []:
                     if cve:
-                        self.cles.add(str(cve))
+                        self.cves.add(str(cve).upper())
+
+    def deja_vu_url_source(self, url):
+        return normaliser_url_cti(url) in self.urls_sources
+
+    def deja_vu_url_ioc(self, url):
+        return normaliser_url_cti(url) in self.urls_ioc
+
+    def deja_vu_ip(self, adresse):
+        return normaliser_ioc("ip", adresse) in self.ips
+
+    def deja_vu_cve(self, cve):
+        return str(cve or "").upper() in self.cves
 
     def nouvelle_entree(self, prefixe, famille, nom, url, resume, cotation,
                         iocs=None, mots=None, region="mondial", vulnerabilites=None,
@@ -270,9 +337,19 @@ class Registre:
         self.preuves_creees.append(entree["capture"])
 
         if url:
-            self.cles.add(url)
-        self.cles.update(i.get("valeur") for i in iocs if isinstance(i, dict) and i.get("valeur"))
-        self.cles.update(vulnerabilites)
+            self.urls_sources.add(normaliser_url_cti(url))
+        for ioc in iocs:
+            if not isinstance(ioc, dict) or not ioc.get("valeur"):
+                continue
+            type_ioc = str(ioc.get("type") or "").lower()
+            valeur = normaliser_ioc(type_ioc, ioc["valeur"])
+            if type_ioc == "url":
+                self.urls_ioc.add(valeur)
+            elif type_ioc == "ip":
+                self.ips.add(valeur)
+            else:
+                self.iocs.add((type_ioc, valeur))
+        self.cves.update(str(cve).upper() for cve in vulnerabilites if cve)
         return entree
 
 
@@ -292,7 +369,7 @@ def collecter_openphish(registre):
         hote = (parsed.hostname or "").lower()
         if parsed.scheme not in ("http", "https") or not hote or not domaine_africain(hote):
             continue
-        if url in registre.cles or url in deja_vues:
+        if registre.deja_vu_url_ioc(url) or url in deja_vues:
             continue
         deja_vues.add(url)
         entrees.append(registre.nouvelle_entree(
@@ -349,7 +426,7 @@ def collecter_internetdb(registre):
             adresse = str(ip_obj) if ip_obj.version == 4 and ip_obj.is_global else None
         except ValueError:
             adresse = resoudre(hote)
-        if not adresse or adresse in ips_vues or adresse in registre.cles:
+        if not adresse or adresse in ips_vues or registre.deja_vu_ip(adresse):
             continue
         ips_vues.add(adresse)
         tentatives += 1
@@ -386,7 +463,7 @@ def collecter_kev(registre, mots_secteur):
     candidats = []
     for vuln in catalogue.get("vulnerabilities", []):
         cve = vuln.get("cveID", "")
-        if not cve or cve in registre.cles:
+        if not cve or registre.deja_vu_cve(cve):
             continue
         try:
             date_ajout = datetime.strptime(vuln.get("dateAdded", ""), "%Y-%m-%d").date()
@@ -442,7 +519,7 @@ def collecter_rss(flux, registre, mots_secteur, mots_afrique):
     entrees, mondial = [], 0
     articles = lire_flux(recuperer(flux["url"]).content)
     for titre, lien, resume in articles:
-        if not titre or not lien or lien in registre.cles:
+        if not titre or not lien or registre.deja_vu_url_source(lien):
             continue
         texte = titre + " " + resume
         secteur = trouver(texte, mots_secteur)
@@ -514,7 +591,7 @@ def collecter_telegram(canal, registre, requetes, mots_secteur, mots_afrique):
                 break
             lus += len(messages)
             for numero, lien, date, texte in messages:
-                if lien in registre.cles or date is None or date < limite:
+                if registre.deja_vu_url_source(lien) or date is None or date < limite:
                     continue
                 propre = nettoyer(texte)
                 correspondance_requete = trouver(propre, [requete])
@@ -621,6 +698,12 @@ def self_test():
     if not profils:
         raise SystemExit("Aucun profil YAML valide dans profiles/.")
     mots_secteur, mots_afrique = mots_des_profils(profils)
+    attendu = "https://example.com/avis?id=7"
+    obtenu = normaliser_url_cti("HTTPS://Example.COM:443/avis?utm_source=test&id=7#section")
+    if obtenu != attendu:
+        raise SystemExit(f"Échec normalisation URL : {obtenu}")
+    if normaliser_ioc("ip", "2001:0db8::1") != "2001:db8::1":
+        raise SystemExit("Échec normalisation IP.")
     if not CONFIG.get("flux_rss"):
         raise SystemExit("Aucun flux RSS configuré.")
     print("TEST LOCAL RÉUSSI (aucune collecte réseau exécutée)")
