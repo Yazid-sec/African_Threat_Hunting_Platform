@@ -1,0 +1,33 @@
+{
+  "id": "INT-SA-20261229-005",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/2.29.150.166",
+  "date_collecte": "2026-12-29T17:24:37+01:00",
+  "empreinte_sha256": "5bca45f9aecf155c1c595a20a071928bafffbb639ec980c9be0ba0d5d7af9e4f",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine asatcoltesend.best : 2.29.150.166; ports répertoriés : 21, 22, 80, 443; CVE répertoriées : aucune; étiquettes : starttls, pqc, self-signed.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "2[.]29[.]150[.]166"
+    },
+    {
+      "type": "domain",
+      "valeur": "asatcoltesend[.]best"
+    }
+  ],
+  "details": {
+    "adresse": "2.29.150.166",
+    "ports": [
+      21,
+      22,
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": [
+      "starttls",
+      "pqc",
+      "self-signed"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "INT-SA-20261229-014",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.44.174",
+  "date_collecte": "2026-12-29T17:24:37+01:00",
+  "empreinte_sha256": "51db48d075f34bb01811e9db94d3544e0b387fec513826f9c1d4b81fd6b49e9b",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine cairo-ledger-contracting.pages.dev : 172.66.44.174; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : pqc, http3, cdn.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]44[.]174"
+    },
+    {
+      "type": "domain",
+      "valeur": "cairo-ledger-contracting[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.44.174",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "pqc",
+      "http3",
+      "cdn"
+    ]
+  }
+}

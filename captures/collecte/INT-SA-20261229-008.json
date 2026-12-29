@@ -1,0 +1,40 @@
+{
+  "id": "INT-SA-20261229-008",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.47.5",
+  "date_collecte": "2026-12-29T17:24:37+01:00",
+  "empreinte_sha256": "ef482255af08f1d9b2f678cf15b33e3d8e0cfe49c25fa1b972a5e5284830bef7",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine blainebrasseur-cubuvia.pages.dev : 172.66.47.5; ports répertoriés : 80, 443, 2052, 2082, 2083, 2086, 2087, 2096, 8080, 8443; CVE répertoriées : aucune; étiquettes : http3, cdn, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]47[.]5"
+    },
+    {
+      "type": "domain",
+      "valeur": "blainebrasseur-cubuvia[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.47.5",
+    "ports": [
+      80,
+      443,
+      2052,
+      2082,
+      2083,
+      2086,
+      2087,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "http3",
+      "cdn",
+      "pqc"
+    ]
+  }
+}

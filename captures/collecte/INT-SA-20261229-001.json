@@ -1,0 +1,40 @@
+{
+  "id": "INT-SA-20261229-001",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.44.154",
+  "date_collecte": "2026-12-29T17:24:37+01:00",
+  "empreinte_sha256": "ce5450ae4845437a03897b8fa0e7b3a8a5418792a0137f00be698e4544efc15e",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine kavzari-mavdoro-zulkelo.pages.dev : 172.66.44.154; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]44[.]154"
+    },
+    {
+      "type": "domain",
+      "valeur": "kavzari-mavdoro-zulkelo[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.44.154",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn"
+    ]
+  }
+}

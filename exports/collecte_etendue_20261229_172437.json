@@ -1,0 +1,677 @@
+[
+  {
+    "id": "INT-CTI-20261229-001",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "flux_cti",
+    "source_nom": "OpenPhish Community Feed",
+    "source_url": "https://www.openphish.com/feed.txt",
+    "capture": "captures/collecte/INT-CTI-20261229-001.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "URL signalée par le flux public OpenPhish, associée à un domaine africain : hxxp://roblox[.]com[.]et/communities/1728967645/Auroraz",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "url",
+        "valeur": "http://roblox.com.et/communities/1728967645/Auroraz"
+      }
+    ],
+    "cotation_amiraute": "C2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "mots_cles_declencheurs": [
+      "phishing"
+    ],
+    "empreinte_sha256": "e6c00736b0b35a793acffdd0e8cbc4df7200776d55fe4e894f1d632b2edf37ef"
+  },
+  {
+    "id": "INT-CTI-20261229-002",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "flux_cti",
+    "source_nom": "OpenPhish Community Feed",
+    "source_url": "https://www.openphish.com/feed.txt",
+    "capture": "captures/collecte/INT-CTI-20261229-002.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "URL signalée par le flux public OpenPhish, associée à un domaine africain : hxxps://www[.]roblox[.]com[.]et/games/8304191830/UPDATE-Anime-Adventures?privateServerLinkCode=46537831516205904339488791354479",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "url",
+        "valeur": "https://www.roblox.com.et/games/8304191830/UPDATE-Anime-Adventures?privateServerLinkCode=46537831516205904339488791354479"
+      }
+    ],
+    "cotation_amiraute": "C2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "mots_cles_declencheurs": [
+      "phishing"
+    ],
+    "empreinte_sha256": "f4af5021e380e471b87d17fc3895570c0ef479a69757f194e1cd3c0ad63c8a91"
+  },
+  {
+    "id": "INT-OSINT-20261229-001",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "osint",
+    "source_nom": "Help Net Security",
+    "source_url": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+    "capture": "captures/collecte/INT-OSINT-20261229-001.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de Help Net Security : AI is changing cybersecurity from the codebase to the factory floor. AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much autonomy to give these systems. Here are some studies exploring these issues, along with developments in AI governance, i",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "C3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "Industrial",
+      "vulnerability"
+    ],
+    "empreinte_sha256": "67985fbf21cb8adf8dd70fc494b046152712b3720ea7ad7739bb480e3fc40495"
+  },
+  {
+    "id": "INT-OSINT-20261229-002",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "osint",
+    "source_nom": "The Hacker News",
+    "source_url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "capture": "captures/collecte/INT-OSINT-20261229-002.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de The Hacker News : What Happens When Security Teams Give AI a Goal Instead of a Task. At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "C3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "exploit",
+      "vpn"
+    ],
+    "empreinte_sha256": "970c4afd880911a2f73edbce973088926f684469ac2b4f2892e20c9da8f52859"
+  },
+  {
+    "id": "INT-OSINT-20261229-003",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "osint",
+    "source_nom": "The Hacker News",
+    "source_url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "capture": "captures/collecte/INT-OSINT-20261229-003.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de The Hacker News : CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo. Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down fro",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "C3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "malware",
+      "remote access"
+    ],
+    "empreinte_sha256": "f363c5899e2a80741928454c1483cfb3d9192689d5f2f493aef38ee5666b438d"
+  },
+  {
+    "id": "INT-OSINT-20261229-004",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "osint",
+    "source_nom": "SecurityWeek",
+    "source_url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+    "capture": "captures/collecte/INT-OSINT-20261229-004.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Publication de SecurityWeek : Industrial Automation Giant Phoenix Contact Hit by Cyberattack. The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "C3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "cyberattack",
+      "Industrial",
+      "ransomware"
+    ],
+    "empreinte_sha256": "b087f474015ac035e6a262ba1a9e77ddb3b961a67c5bb7d3d346b99e85ee21d0"
+  },
+  {
+    "id": "INT-SA-20261229-001",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.44.154",
+    "capture": "captures/collecte/INT-SA-20261229-001.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine kavzari-mavdoro-zulkelo.pages.dev : 172.66.44.154; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.44.154"
+      },
+      {
+        "type": "domain",
+        "valeur": "kavzari-mavdoro-zulkelo.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "ce5450ae4845437a03897b8fa0e7b3a8a5418792a0137f00be698e4544efc15e"
+  },
+  {
+    "id": "INT-SA-20261229-002",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.44.187",
+    "capture": "captures/collecte/INT-SA-20261229-002.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine rulmuko-zavkari-zermari.pages.dev : 172.66.44.187; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : http3, cdn, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.44.187"
+      },
+      {
+        "type": "domain",
+        "valeur": "rulmuko-zavkari-zermari.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "d5a2be139de8387162e7aa51a129c5f9819bde04c8305e337b6cc4cb1afef97a"
+  },
+  {
+    "id": "INT-SA-20261229-003",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.44.182",
+    "capture": "captures/collecte/INT-SA-20261229-003.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine raqfeni-mpt-vuzqaro-p4d8ka71.pages.dev : 172.66.44.182; ports répertoriés : 80, 443, 2082, 2083, 2086, 2087, 8080, 8443, 8880; CVE répertoriées : aucune; étiquettes : pqc, http3, cdn.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.44.182"
+      },
+      {
+        "type": "domain",
+        "valeur": "raqfeni-mpt-vuzqaro-p4d8ka71.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "01a58afabb96ea08ef4e234d1272add16a09dec89816ce3d94a97f49f2d54232"
+  },
+  {
+    "id": "INT-SA-20261229-004",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.47.136",
+    "capture": "captures/collecte/INT-SA-20261229-004.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine zermuko-mavdani-rulmari.pages.dev : 172.66.47.136; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.47.136"
+      },
+      {
+        "type": "domain",
+        "valeur": "zermuko-mavdani-rulmari.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "719197b9b648a0962613d7d118e6a46e5c09003d9d5d818d7154a23282596e60"
+  },
+  {
+    "id": "INT-SA-20261229-005",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/2.29.150.166",
+    "capture": "captures/collecte/INT-SA-20261229-005.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine asatcoltesend.best : 2.29.150.166; ports répertoriés : 21, 22, 80, 443; CVE répertoriées : aucune; étiquettes : starttls, pqc, self-signed.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "2.29.150.166"
+      },
+      {
+        "type": "domain",
+        "valeur": "asatcoltesend.best"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "5bca45f9aecf155c1c595a20a071928bafffbb639ec980c9be0ba0d5d7af9e4f"
+  },
+  {
+    "id": "INT-SA-20261229-006",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/142.250.27.132",
+    "capture": "captures/collecte/INT-SA-20261229-006.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine facebook-2025.blogspot.com : 142.250.27.132; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : aucune.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "142.250.27.132"
+      },
+      {
+        "type": "domain",
+        "valeur": "facebook-2025.blogspot.com"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "f4f41be25b219a361c036776d67a7e1eefc39fd6f3a2862bf6b535da40f8a3b8"
+  },
+  {
+    "id": "INT-SA-20261229-007",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.47.127",
+    "capture": "captures/collecte/INT-SA-20261229-007.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine ladger-liv-dessktop-en.pages.dev : 172.66.47.127; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2096, 8080; CVE répertoriées : aucune; étiquettes : cdn.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.47.127"
+      },
+      {
+        "type": "domain",
+        "valeur": "ladger-liv-dessktop-en.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "9e293857f395e667fa00a9e67dc5803ede1f3917be0e7436bd016b1c844e2dd9"
+  },
+  {
+    "id": "INT-SA-20261229-008",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.47.5",
+    "capture": "captures/collecte/INT-SA-20261229-008.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine blainebrasseur-cubuvia.pages.dev : 172.66.47.5; ports répertoriés : 80, 443, 2052, 2082, 2083, 2086, 2087, 2096, 8080, 8443; CVE répertoriées : aucune; étiquettes : http3, cdn, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.47.5"
+      },
+      {
+        "type": "domain",
+        "valeur": "blainebrasseur-cubuvia.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "ef482255af08f1d9b2f678cf15b33e3d8e0cfe49c25fa1b972a5e5284830bef7"
+  },
+  {
+    "id": "INT-SA-20261229-009",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.67.178.53",
+    "capture": "captures/collecte/INT-SA-20261229-009.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine certification-authentication-8e46.90856379.workers.dev : 172.67.178.53; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : pqc, http3, cdn.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.67.178.53"
+      },
+      {
+        "type": "domain",
+        "valeur": "certification-authentication-8e46.90856379.workers.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "7596c503f34c5a0ed3e855e54a7a0ba19308002861809cfc2fa5a0ce9b36771c"
+  },
+  {
+    "id": "INT-SA-20261229-010",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/185.199.110.153",
+    "capture": "captures/collecte/INT-SA-20261229-010.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine aryankumar222ay-lab.github.io : 185.199.110.153; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "185.199.110.153"
+      },
+      {
+        "type": "domain",
+        "valeur": "aryankumar222ay-lab.github.io"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "2eb7c2ef7046f5caba2de33759d26252551d81d4548277f7e4a98a06ed6607a9"
+  },
+  {
+    "id": "INT-SA-20261229-011",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.47.102",
+    "capture": "captures/collecte/INT-SA-20261229-011.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine 9txl1-ie0-2m2zg-kyh-s4nvk0.pages.dev : 172.66.47.102; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : http3, cdn, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.47.102"
+      },
+      {
+        "type": "domain",
+        "valeur": "9txl1-ie0-2m2zg-kyh-s4nvk0.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "d0db436557d7d6b3c7427f5da93e9251a038f9467a6d2cd6d7e9614f0d9e4fef"
+  },
+  {
+    "id": "INT-SA-20261229-012",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.47.63",
+    "capture": "captures/collecte/INT-SA-20261229-012.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine mavdani-velzari-kervdoro.pages.dev : 172.66.47.63; ports répertoriés : 80, 443, 2053, 2082, 2083, 2086, 2087, 2095, 8080, 8443; CVE répertoriées : aucune; étiquettes : cdn, pqc, http3.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.47.63"
+      },
+      {
+        "type": "domain",
+        "valeur": "mavdani-velzari-kervdoro.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "fcc2d6ae60f1e49836ed6441a9a6ecbaa58f00fccf378f7bbafd5e4a16d25ad5"
+  },
+  {
+    "id": "INT-SA-20261229-013",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.44.76",
+    "capture": "captures/collecte/INT-SA-20261229-013.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine zavmelo-dazkari-ruldani.pages.dev : 172.66.44.76; ports répertoriés : 80, 443, 2053, 2082, 2083, 2086, 2087, 2095, 8080, 8443; CVE répertoriées : aucune; étiquettes : http3, cdn, pqc.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.44.76"
+      },
+      {
+        "type": "domain",
+        "valeur": "zavmelo-dazkari-ruldani.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "bc141354e7f9c875f404e9db0bb50383c5741da83576fc467a6b901e0db294db"
+  },
+  {
+    "id": "INT-SA-20261229-014",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.66.44.174",
+    "capture": "captures/collecte/INT-SA-20261229-014.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine cairo-ledger-contracting.pages.dev : 172.66.44.174; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : pqc, http3, cdn.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.66.44.174"
+      },
+      {
+        "type": "domain",
+        "valeur": "cairo-ledger-contracting.pages.dev"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "51db48d075f34bb01811e9db94d3544e0b387fec513826f9c1d4b81fd6b49e9b"
+  },
+  {
+    "id": "INT-SA-20261229-015",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "surface_attaque",
+    "source_nom": "Shodan InternetDB",
+    "source_url": "https://internetdb.shodan.io/172.67.198.46",
+    "capture": "captures/collecte/INT-SA-20261229-015.json",
+    "date_collecte": "2026-12-29T17:24:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Résultat public Shodan InternetDB pour l'adresse liée au domaine chtme.com : 172.67.198.46; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [
+      {
+        "type": "ip",
+        "valeur": "172.67.198.46"
+      },
+      {
+        "type": "domain",
+        "valeur": "chtme.com"
+      }
+    ],
+    "cotation_amiraute": "B3",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "mondial",
+    "mots_cles_declencheurs": [
+      "surface d'attaque"
+    ],
+    "empreinte_sha256": "027f47f42f9890be4e5e1034ef9dead6f280c9f20b2d62f5115a79a187381765"
+  }
+]

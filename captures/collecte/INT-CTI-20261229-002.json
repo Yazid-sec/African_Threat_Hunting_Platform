@@ -1,0 +1,17 @@
+{
+  "id": "INT-CTI-20261229-002",
+  "source_nom": "OpenPhish Community Feed",
+  "source_url": "https://www.openphish.com/feed.txt",
+  "date_collecte": "2026-12-29T17:24:37+01:00",
+  "empreinte_sha256": "f4af5021e380e471b87d17fc3895570c0ef479a69757f194e1cd3c0ad63c8a91",
+  "resume_sanitise": "URL signalée par le flux public OpenPhish, associée à un domaine africain : hxxps://www[.]roblox[.]com[.]et/games/8304191830/UPDATE-Anime-Adventures?privateServerLinkCode=46537831516205904339488791354479",
+  "ioc_defang": [
+    {
+      "type": "url",
+      "valeur": "hxxps://www[.]roblox[.]com[.]et/games/8304191830/UPDATE-Anime-Adventures?privateServerLinkCode=46537831516205904339488791354479"
+    }
+  ],
+  "details": {
+    "indicateur": "hxxps://www[.]roblox[.]com[.]et/games/8304191830/UPDATE-Anime-Adventures?privateServerLinkCode=46537831516205904339488791354479"
+  }
+}

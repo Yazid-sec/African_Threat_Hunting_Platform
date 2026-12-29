@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261229-004",
+  "source_nom": "SecurityWeek",
+  "source_url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+  "date_collecte": "2026-12-29T17:24:37+01:00",
+  "empreinte_sha256": "b087f474015ac035e6a262ba1a9e77ddb3b961a67c5bb7d3d346b99e85ee21d0",
+  "resume_sanitise": "Publication de SecurityWeek : Industrial Automation Giant Phoenix Contact Hit by Cyberattack. The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+  "ioc_defang": [],
+  "details": {
+    "titre": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+    "extrait_sanitise": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek ."
+  }
+}

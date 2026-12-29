@@ -1,0 +1,27 @@
+{
+  "id": "INT-SA-20261229-006",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/142.250.27.132",
+  "date_collecte": "2026-12-29T17:24:37+01:00",
+  "empreinte_sha256": "f4f41be25b219a361c036776d67a7e1eefc39fd6f3a2862bf6b535da40f8a3b8",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine facebook-2025.blogspot.com : 142.250.27.132; ports répertoriés : 80, 443; CVE répertoriées : aucune; étiquettes : aucune.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "142[.]250[.]27[.]132"
+    },
+    {
+      "type": "domain",
+      "valeur": "facebook-2025[.]blogspot[.]com"
+    }
+  ],
+  "details": {
+    "adresse": "142.250.27.132",
+    "ports": [
+      80,
+      443
+    ],
+    "cve": [],
+    "tags": []
+  }
+}

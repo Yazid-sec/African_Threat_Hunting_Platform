@@ -1,0 +1,17 @@
+{
+  "id": "INT-CTI-20261229-001",
+  "source_nom": "OpenPhish Community Feed",
+  "source_url": "https://www.openphish.com/feed.txt",
+  "date_collecte": "2026-12-29T17:24:37+01:00",
+  "empreinte_sha256": "e6c00736b0b35a793acffdd0e8cbc4df7200776d55fe4e894f1d632b2edf37ef",
+  "resume_sanitise": "URL signalée par le flux public OpenPhish, associée à un domaine africain : hxxp://roblox[.]com[.]et/communities/1728967645/Auroraz",
+  "ioc_defang": [
+    {
+      "type": "url",
+      "valeur": "hxxp://roblox[.]com[.]et/communities/1728967645/Auroraz"
+    }
+  ],
+  "details": {
+    "indicateur": "hxxp://roblox[.]com[.]et/communities/1728967645/Auroraz"
+  }
+}

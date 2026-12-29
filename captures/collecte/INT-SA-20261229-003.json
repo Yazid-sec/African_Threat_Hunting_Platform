@@ -1,0 +1,38 @@
+{
+  "id": "INT-SA-20261229-003",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.44.182",
+  "date_collecte": "2026-12-29T17:24:37+01:00",
+  "empreinte_sha256": "01a58afabb96ea08ef4e234d1272add16a09dec89816ce3d94a97f49f2d54232",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine raqfeni-mpt-vuzqaro-p4d8ka71.pages.dev : 172.66.44.182; ports répertoriés : 80, 443, 2082, 2083, 2086, 2087, 8080, 8443, 8880; CVE répertoriées : aucune; étiquettes : pqc, http3, cdn.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]44[.]182"
+    },
+    {
+      "type": "domain",
+      "valeur": "raqfeni-mpt-vuzqaro-p4d8ka71[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.44.182",
+    "ports": [
+      80,
+      443,
+      2082,
+      2083,
+      2086,
+      2087,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "pqc",
+      "http3",
+      "cdn"
+    ]
+  }
+}

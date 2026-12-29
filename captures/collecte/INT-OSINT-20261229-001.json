@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261229-001",
+  "source_nom": "Help Net Security",
+  "source_url": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+  "date_collecte": "2026-12-29T17:24:37+01:00",
+  "empreinte_sha256": "67985fbf21cb8adf8dd70fc494b046152712b3720ea7ad7739bb480e3fc40495",
+  "resume_sanitise": "Publication de Help Net Security : AI is changing cybersecurity from the codebase to the factory floor. AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much autonomy to give these systems. Here are some studies exploring these issues, along with developments in AI governance, i",
+  "ioc_defang": [],
+  "details": {
+    "titre": "AI is changing cybersecurity from the codebase to the factory floor",
+    "extrait_sanitise": "AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much autonomy to give these systems. Here are some studies exploring these issues, along with developments in AI governance, industrial security, and the cybersecurity workforce. At most companies AppSec teams aren’t the ones secu"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "INT-SA-20261229-015",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.67.198.46",
+  "date_collecte": "2026-12-29T17:24:37+01:00",
+  "empreinte_sha256": "027f47f42f9890be4e5e1034ef9dead6f280c9f20b2d62f5115a79a187381765",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine chtme.com : 172.67.198.46; ports répertoriés : 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096; CVE répertoriées : aucune; étiquettes : cdn.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]67[.]198[.]46"
+    },
+    {
+      "type": "domain",
+      "valeur": "chtme[.]com"
+    }
+  ],
+  "details": {
+    "adresse": "172.67.198.46",
+    "ports": [
+      80,
+      443,
+      2052,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      2096,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "cdn"
+    ]
+  }
+}

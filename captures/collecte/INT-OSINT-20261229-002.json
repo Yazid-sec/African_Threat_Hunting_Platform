@@ -1,0 +1,13 @@
+{
+  "id": "INT-OSINT-20261229-002",
+  "source_nom": "The Hacker News",
+  "source_url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+  "date_collecte": "2026-12-29T17:24:37+01:00",
+  "empreinte_sha256": "970c4afd880911a2f73edbce973088926f684469ac2b4f2892e20c9da8f52859",
+  "resume_sanitise": "Publication de The Hacker News : What Happens When Security Teams Give AI a Goal Instead of a Task. At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+  "ioc_defang": [],
+  "details": {
+    "titre": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "extrait_sanitise": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash"
+  }
+}

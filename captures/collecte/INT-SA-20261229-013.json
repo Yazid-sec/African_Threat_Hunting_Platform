@@ -1,0 +1,40 @@
+{
+  "id": "INT-SA-20261229-013",
+  "source_nom": "Shodan InternetDB",
+  "source_url": "https://internetdb.shodan.io/172.66.44.76",
+  "date_collecte": "2026-12-29T17:24:37+01:00",
+  "empreinte_sha256": "bc141354e7f9c875f404e9db0bb50383c5741da83576fc467a6b901e0db294db",
+  "resume_sanitise": "Résultat public Shodan InternetDB pour l'adresse liée au domaine zavmelo-dazkari-ruldani.pages.dev : 172.66.44.76; ports répertoriés : 80, 443, 2053, 2082, 2083, 2086, 2087, 2095, 8080, 8443; CVE répertoriées : aucune; étiquettes : http3, cdn, pqc.",
+  "ioc_defang": [
+    {
+      "type": "ip",
+      "valeur": "172[.]66[.]44[.]76"
+    },
+    {
+      "type": "domain",
+      "valeur": "zavmelo-dazkari-ruldani[.]pages[.]dev"
+    }
+  ],
+  "details": {
+    "adresse": "172.66.44.76",
+    "ports": [
+      80,
+      443,
+      2053,
+      2082,
+      2083,
+      2086,
+      2087,
+      2095,
+      8080,
+      8443,
+      8880
+    ],
+    "cve": [],
+    "tags": [
+      "http3",
+      "cdn",
+      "pqc"
+    ]
+  }
+}
