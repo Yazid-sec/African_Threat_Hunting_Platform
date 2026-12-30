@@ -1,0 +1,35 @@
+{
+  "id": "INT-HIST-20261230-071",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/nginx-vulnerabilite-critique-vieille-de-dix-ans-dans-http-2/",
+  "date_collecte": "2026-12-30T01:00:03+01:00",
+  "empreinte_sha256": "3c8d73cc92c755d029c5f87ce1a662865336537aad209b108b7c7eee96646661",
+  "empreinte_contenu": "ad33a15423286bb60016da33fd340d1b7ec92e1ef8d11a4e8035469bc9ce2ae5",
+  "resume_sanitise": "NGINX : vulnérabilité critique vieille de dix ans dans HTTP/2. Cinq vulnérabilités critiques ont été corrigées dans NGINX, le serveur web et proxy inverse le plus répandu. La plus grave, référencée CVE-2026-123007 et surnommée « nginx2root » (score CVSS 9.2), existe depuis près de dix ans dans le module HTTP/2. Elle permet à un attaquant non authentifié d’exécuter du code à distance sur tout serveur NGINX dont HTTP/2 est activé, ce qui est le cas de la plupart des sites HTTPS. Une preuve de conc",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/4/",
+    "date_publication_source": "November 19, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

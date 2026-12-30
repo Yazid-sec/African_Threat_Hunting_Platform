@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-063",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/tunnelvision-vulnerabilite-du-contournement-du-vpn",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "d914ebc917cb4e8f9308ae16ed07614d48dc83be4b4132ea3e5f6fdfa7be1f8d",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : Â« TunnelVision Â» VulnÃ©rabilitÃ© du contournement du VPN. 13/05/2024 Â« TunnelVision Â» VulnÃ©rabilitÃ© du contournement du VPN",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2024-05-13",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

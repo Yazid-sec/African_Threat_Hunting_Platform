@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-036",
+  "source_nom": "CERT-GH / CSA - Alerts",
+  "source_url": "https://www.csa.gov.gh/cert-gh-alert23.php",
+  "date_collecte": "2026-12-30T00:55:10+01:00",
+  "empreinte_sha256": "055a74663742b51d915456369392cadc9be8a481ea84468468909d9940d2bd7d",
+  "empreinte_contenu": "75d0e7b39d77d0dcc06e54545f7cfe2a0edc09d92709e0609795b99cda49b68e",
+  "resume_sanitise": "Job Scams on the Rise. Background The Cyber Security Authority (CSA) has over the past few weeks received several reports indicating an increase in job scams using a new approach/tactic. At least fifteen (15) reports have been received through the cybercrime/cybersecurity incident reporting points of contact with victims losing over GH₵ 124,000. Modus Operandi Unsolicited messages are randomly sent to the public via SMS, emails, and messaging platforms like WhatsApp or Telegram. The scammers pos",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.csa.gov.gh/cert-gh-alerts",
+    "date_publication_source": "16 January 2024",
+    "classification_geographique": "avis_national",
+    "pays_source": "GH",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "sms"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

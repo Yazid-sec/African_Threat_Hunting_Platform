@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-065",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-affectant-advantech-webaccessscada",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "809b2469a8789eb919e7a30513e1da0023c6b99ba963975f8e5df2e23c7eff35",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : VulnÃ©rabilitÃ© affectant Advantech WebAccess/SCADA. 22/03/2024 VulnÃ©rabilitÃ© affectant Advantech WebAccess/SCADA",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2024-03-22",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

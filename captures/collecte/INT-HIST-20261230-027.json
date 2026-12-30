@@ -1,0 +1,43 @@
+{
+  "id": "INT-HIST-20261230-027",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/90uMFea",
+  "date_collecte": "2026-12-30T00:54:23+01:00",
+  "empreinte_sha256": "1a2806ac24a21597d3d4cf0a4cd66fe19193edfe10f7047b2c79007efc66bccf",
+  "empreinte_contenu": "183d2d6b5ffe6a3b921f0f33b8f09812e312f5caa90d39263576b1665d366502",
+  "resume_sanitise": "Vulnérabilité de spoofing (XSS) dans Microsoft Exchange Server (Outlook on the web). Autorité Nationale de Cybersécurité 07-12-2026 BULLETIN D'ALERTES Object Vulnérabilité de spoofing (XSS) dans Microsoft Exchange Server (Outlook on the web) Réference 1531 Date de Publication 2026-12-07 Sévérité Critique IMPACT : Exécution de script arbitraire dans la session navigateur de l’utilisateur (Outlook on the web) Lecture et envoi de messages au nom de l’utilisateur compromis Usurpation d’identité (spo",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "07-12-2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-145693": {
+        "date_ajout": "2026-12-07",
+        "fournisseur": "Microsoft",
+        "produit": "Exchange Server",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-42897": {
+        "date_ajout": "2026-05-15",
+        "fournisseur": "Microsoft",
+        "produit": "Microsoft",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

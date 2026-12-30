@@ -1,0 +1,43 @@
+{
+  "id": "INT-HIST-20261230-074",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/LdSgGl9",
+  "date_collecte": "2026-12-30T01:00:18+01:00",
+  "empreinte_sha256": "4038aec790e6298205a48d71eab39d0b39c2515aa9045a70aff45a9945df8b2f",
+  "empreinte_contenu": "735a2fc6097da62cc87d6d77039dd7eced8747543b04788d30413e8fcc953a84",
+  "resume_sanitise": "Vulnérabilité Critique dans les distributions Linux. Autorité Nationale de Cybersécurité 03-05-2026 BULLETIN D'ALERTES Object Vulnérabilité Critique dans les distributions Linux Réference 1465 Date de Publication 2026-05-03 Sévérité Critique IMPACT : Elévation de privilèges ; Injection du code arbitraire ; SYSTÉME AFFECTÉ : Linux kernel versions 4.14 et ultérieures, versions antérieures à 6.18.22, 6.19.12 et 7.0 (y compris les branches en fin de vie intégrant le commit 72548b093ee3). DÉSCRIPTION",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "03-05-2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-31431": {
+        "date_ajout": "2026-05-01",
+        "fournisseur": "Linux",
+        "produit": "Kernel",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

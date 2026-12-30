@@ -1,0 +1,50 @@
+{
+  "id": "INT-HIST-20261230-025",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-d-link-les-acces-distants-des-entreprises-exposes-2/",
+  "date_collecte": "2026-12-30T00:54:15+01:00",
+  "empreinte_sha256": "85b895549c354c358fb8f83d4435b6aa67d6c39aca9a67ec17605c364e8a2296",
+  "empreinte_contenu": "4648d2e1cf17781c50e368d494a099441239e98e638d14f1e670a6738566561a",
+  "resume_sanitise": "[CRITIQUE] D-Link : les accès distants des entreprises exposés. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans D-Link. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif à appliquer. 3 d’ent",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/",
+    "date_publication_source": "December 19, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-146888": {
+        "date_ajout": "2026-12-18",
+        "fournisseur": "Mitel",
+        "produit": "MiCollab",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-152070": {
+        "date_ajout": "2026-12-18",
+        "fournisseur": "Acronis",
+        "produit": "Acronis Backup",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-152079": {
+        "date_ajout": "2026-12-18",
+        "fournisseur": "Acronis",
+        "produit": "Acronis Backup",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-001",
+  "source_nom": "bjCSIRT - Alertes et Avis",
+  "source_url": "https://csirt.bj/vulnerabilite-de-type-cross-site-scripting-xss-dans-microsoft-exchange-server-2/",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "15e42c07d719141e6740ebaa42a49beaec3f7732638fb56c0dbfa189264dab98",
+  "resume_sanitise": "Avis national publié par bjCSIRT - Alertes et Avis : Vulnérabilité de type Cross-Site Scripting (XSS) dans Microsoft Exchange Server. Vulnérabilité de type Cross-Site Scripting (XSS) dans Microsoft Exchange Server Publication publiée : 7 décembre 2026 Origine : bjCSIRT Numéro : 2026/ALERTE/155 APERÇU : Une vulnérabilité critique affectant Microsoft Exchange Server permettrait à un acteur malveillant non authentifié d'exécuter des scripts JavaScript dans le navigateur d'un utilisateur et d'accéde",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/3/",
+    "date_publication_source": "2026-12-07",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "cisa_kev": {}
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-056",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/UnAGWK7",
+  "date_collecte": "2026-12-30T00:58:28+01:00",
+  "empreinte_sha256": "37e3c9e04b02cf2cc88e241cd9279a352095a3e5ab0ad13538068de0ef7fad95",
+  "empreinte_contenu": "92bb055324cf490cfe3aae011610b4092af48579c0c50397216215e9467f6c31",
+  "resume_sanitise": "Vulnérabilité Critique dans Palo Alto Networks GlobalProtect VPN. Autorité Nationale de Cybersécurité 01-06-2026 BULLETIN D'ALERTES Object Vulnérabilité Critique dans Palo Alto Networks GlobalProtect VPN Réference 1481 Date de Publication 2026-06-01 Sévérité Critique IMPACT : Contournement d’authentification Accès non autorisé au réseau interne Exécution de code à distance possible Risque élevé de compromission complète du périmètre SYSTÉME AFFECTÉ : Palo Alto Networks PAN-OS versions 9.1, 10.1,",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "01-06-2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-0257": {
+        "date_ajout": "2026-05-29",
+        "fournisseur": "Palo Alto Networks",
+        "produit": "PAN-OS",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

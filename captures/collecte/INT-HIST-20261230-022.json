@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-022",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-plusieurs-plugins-wordpress-1",
+  "date_collecte": "2026-12-30T00:53:30+01:00",
+  "empreinte_sha256": "f46e17660299d57ff99742a7f5ac911aa3f88df709a9c5f21afbe7a08bd21be4",
+  "empreinte_contenu": "a17608b7f6026ead9cdee208c99f9e2866373174a619613e49888bc47e4bc731",
+  "resume_sanitise": "Vulnérabilités affectant plusieurs plugins WordPress. Titre Vulnérabilités affectant plusieurs plugins WordPress Numéro de Référence Numéro de Référence 73582512/26 Date de publication Date de publication 25 décembre 2026 Niveau de Risque Niveau de Risque Important Niveau d'Impact Niveau d'Impact Important Systèmes affectés: Systèmes affectés Plugin « Challan Pro » versions antérieures ou égales à 5.0.1 Plugin « WooCommerce Multiple Email Recipients » versions antérieures ou égales à 1.2.16 Plug",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "25 décembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "sms"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-061",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/polyfillio-supply-chain-attack",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "efd93320e920747fc62d93c53d09f57fc2b68d084ba1c7e68a86d4cb942b8584",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : âPolyfill.ioâ Supply Chain Attack. 12/07/2024 âPolyfill.ioâ Supply Chain Attack",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2024-07-12",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

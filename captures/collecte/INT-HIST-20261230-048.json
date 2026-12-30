@@ -1,0 +1,29 @@
+{
+  "id": "INT-HIST-20261230-048",
+  "source_nom": "CERT.tg — Archives des alertes de sécurité",
+  "source_url": "https://cert.tg/wp-content/uploads/2025/05/20250515-CERT-TG_Alerte-Phishing_SMS-et-Messagerie-v0.1.pdf",
+  "date_collecte": "2026-12-30T00:56:44+01:00",
+  "empreinte_sha256": "c09a574bf6d5475b27781f735d5adf0d2be582268ffef80e14490ccec8669636",
+  "empreinte_contenu": "733d98bd8996c629ed919501a879a58e6f24a5b1cb8051d6aa1abfd271e60235",
+  "resume_sanitise": "Alerte de sécurité – campagne active de phishing par SMS et Messagerie sur Telegram, WhatsApp et autres réseaux sociaux.. Alerte de sécurité – campagne active de phishing par SMS et Messagerie sur Telegram, WhatsApp et autres réseaux sociaux.",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.tg/fr/security-alerts-2/page/3/",
+    "date_publication_source": "2025-05-15T17:40:46+00:00",
+    "classification_geographique": "avis_national",
+    "pays_source": "TG",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie",
+          "sms"
+        ]
+      }
+    ],
+    "contenu_disponible": "notice_seulement_piece_jointe_non_analysee",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-015",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/fuite-didentifiants-de-pare-feu-et-passerelles-ssl-vpn-de-fortinet",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "afaec316fd5dde79ab9e225fb156a5b497840c215dc9c254aad1c5d41ecf0a50",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : Fuite dâidentifiants de Pare-feu et passerelles SSL VPN de Fortinet. 18/06/2026 Fuite dâidentifiants de Pare-feu et passerelles SSL VPN de Fortinet",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2026-06-18",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

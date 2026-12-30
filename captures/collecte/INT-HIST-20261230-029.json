@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-029",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/yVq3vRt",
+  "date_collecte": "2026-12-30T00:54:25+01:00",
+  "empreinte_sha256": "9f8940d49c13976db30255987ea0065d18cf48f3e04d3eeff40e4173d52e80e9",
+  "empreinte_contenu": "15f35dfc6a5c105527569db0ce946d552809657b5cbe4268ed5ce93f5440350e",
+  "resume_sanitise": "Multiples vulnérabilités dans OpenVPN. Autorité Nationale de Cybersécurité 06-12-2026 BULLETIN D'ALERTES Object Multiples vulnérabilités dans OpenVPN Réference 1530 Date de Publication 2026-12-06 Sévérité Critique IMPACT : Déni de service à distance (arrêt du processus OpenVPN) Consommation excessive de ressources CPU (blocage du service) Élévation de privilèges locale vers root (plateformes POSIX) SYSTÉME AFFECTÉ : OpenVPN versions 2.4.0 à 2.7.9 (CVE-2026-142094) OpenVPN versions 2.6.0 à 2.7.9 ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "06-12-2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

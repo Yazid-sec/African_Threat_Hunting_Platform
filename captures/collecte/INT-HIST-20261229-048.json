@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-048",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-dans-hpe-aruba-networking-private-5g-core",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "e99a7446af959d1ba9b9446906ec5ccf6f72157b31fe9f2309cfcbb706e319aa",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : VulnÃ©rabilitÃ© dans HPE Aruba Networking Private 5G Core. 11/06/2025 VulnÃ©rabilitÃ© dans HPE Aruba Networking Private 5G Core",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2025-06-11",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

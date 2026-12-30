@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-075",
+  "source_nom": "TZ-CERT - Security Advisories",
+  "source_url": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-25-0102-multiple-critical-vulnerabilities-in-wordpress-cve-2025-5486-cve-2025-5701-cve-2025-4797-cve-2025-4607-cve-2025-4631-cve-2025-48330-cve-2025-32291-cve-2025-48267",
+  "date_collecte": "2026-12-30T01:00:31+01:00",
+  "empreinte_sha256": "7bfb6ca6191ac41be018596c20cc9e97fae9be83ca4fac30f99487b91bfcc688",
+  "empreinte_contenu": "67ecec1541378461a91073b45923bec2044a33e2ae17b85d9c1dafbaca5bc0fe",
+  "resume_sanitise": "Multiple Critical Vulnerabilities in WordPress (CVE-2025-5486, CVE-2025-5701, CVE-2025-4797, CVE-2025-4607, CVE-2025-4631, CVE-2025-48330, CVE-2025-32291, CVE-2025-48267). Multiple Critical Vulnerabilities in WordPress (CVE-2025-5486, CVE-2025-5701, CVE-2025-4797, CVE-2025-4607, CVE-2025-4631, CVE-2025-48330, CVE-2025-32291, CVE-2025-48267) Published On: Jun 16, 2025 08:57 Advisory No: TZCERT-SA-25-0102 Source: Wordfence Software Affected: wp-email-debug, hypercomments, golo, psw-login-and-regis",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.tzcert.go.tz/index.php/security-releases/advisories?page=5",
+    "date_publication_source": "Published On: Jun 16, 2025 08:57",
+    "classification_geographique": "avis_national",
+    "pays_source": "TZ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "subscriber"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

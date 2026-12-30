@@ -1,0 +1,50 @@
+{
+  "id": "INT-HIST-20261230-003",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-3-failles-deja-exploitees-cisco-et-windows-en-premiere-ligne/",
+  "date_collecte": "2026-12-30T00:40:08+01:00",
+  "empreinte_sha256": "75a9fef65c76c017cc2f8bea71fd63ed10748b80cb8b1a7891d30b211582e0f8",
+  "empreinte_contenu": "f61703f04750a27f3f38ce1b35eb7eaedd27e2c87456830972f55dc9a356dcbe",
+  "resume_sanitise": "[CRITIQUE] 3 failles déjà exploitées : Cisco et Windows en première ligne. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans Cisco et Windows. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/",
+    "date_publication_source": "December 28, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2025-29927": {
+        "date_ajout": "2026-12-16",
+        "fournisseur": "Vercel",
+        "produit": "Next.js",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-131524": {
+        "date_ajout": "2026-12-16",
+        "fournisseur": "Cisco",
+        "produit": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-145705": {
+        "date_ajout": "2026-12-16",
+        "fournisseur": "Microsoft",
+        "produit": "Windows",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

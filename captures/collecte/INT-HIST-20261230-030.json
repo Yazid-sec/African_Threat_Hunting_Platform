@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-030",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/0HEGkjO",
+  "date_collecte": "2026-12-30T00:54:33+01:00",
+  "empreinte_sha256": "7d3b547ed33727c61536341f828400ab04846947b916501f7b782bde4a5c7bfb",
+  "empreinte_contenu": "eff762e234d2896a13a01dd662f076e017ea154e1258d41b1186e534889bfee4",
+  "resume_sanitise": "Vulnérabilité dans VMware vCenter Server. Autorité Nationale de Cybersécurité 24-11-2026 BULLETIN D'ALERTES Object Vulnérabilité dans VMware vCenter Server Réference 1519 Date de Publication 2026-11-24 Sévérité Critique IMPACT : Contournement de l'authentification Accès non autorisé au système vCenter SYSTÉME AFFECTÉ : VMware vCenter Server 8.0 et 7.0 VMware Cloud Foundation 5.x VMware Cloud Foundation et VMware vSphere Foundation (composant vCenter) 9.0.x.x et 9.1.x.x VMware Telco Cloud Platfor",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "24-11-2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telco"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-123890": {
+        "date_ajout": "2026-11-20",
+        "fournisseur": "Broadcom",
+        "produit": "VMware vCenter",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

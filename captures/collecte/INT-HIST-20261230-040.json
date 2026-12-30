@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-040",
+  "source_nom": "CERT-GH / CSA - Alerts",
+  "source_url": "https://www.csa.gov.gh/cert-gh-alert16.php",
+  "date_collecte": "2026-12-30T00:55:17+01:00",
+  "empreinte_sha256": "a02aba58de3fb25ef19c040d9c2bcdbf3d2f35a5819dedfdb494e50580a2b427",
+  "empreinte_contenu": "edbec489c26265b1fb3a15759f355753504c6fb1a07fad6d8afbe74a0863a002",
+  "resume_sanitise": "Legitimate Mobile Application, “iRecorder” Turns Malicious. Background Information security researchers at ESET, a cybersecurity service provider have discovered that a previously legitimate screen recording mobile application “iRecorder”, has become malicious over the last year and now presents a serious threat to users’ privacy. With over 50,000 installs, the app was first uploaded to the Google Play Store on September 19, 2021. Google has since taken down the application from its Play Store f",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.csa.gov.gh/cert-gh-alerts",
+    "date_publication_source": "30 June 2023",
+    "classification_geographique": "avis_national",
+    "pays_source": "GH",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

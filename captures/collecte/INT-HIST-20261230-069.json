@@ -1,0 +1,50 @@
+{
+  "id": "INT-HIST-20261230-069",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-cisco-execution-de-code-a-distance-3-failles-deja-exploitees/",
+  "date_collecte": "2026-12-30T01:00:02+01:00",
+  "empreinte_sha256": "f9c487c460f3570530916642d3d50acceac22edd6cf7f15ea1f3ae4182a88d95",
+  "empreinte_contenu": "dd5ab226c184c550fc0a23a17fb06a72e40e4ca25dce2b84953719eedd68df84",
+  "resume_sanitise": "[CRITIQUE] Cisco : exécution de code à distance, 3 failles déjà exploitées. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans Cisco et D-Link. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/4/",
+    "date_publication_source": "November 20, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-102895": {
+        "date_ajout": "2026-11-09",
+        "fournisseur": "GPUStack",
+        "produit": "GPUStack",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-111793": {
+        "date_ajout": "2026-11-10",
+        "fournisseur": "Openwave Messaging Limited",
+        "produit": "Webtop Media Transcoder",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-20320": {
+        "date_ajout": "2026-11-10",
+        "fournisseur": "Cisco",
+        "produit": "BroadWorks",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-064",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-openvpn-0",
+  "date_collecte": "2026-12-30T00:59:42+01:00",
+  "empreinte_sha256": "9b9acbd37175de7d45f4265aed4d2df30e66b777675797845989dcff731c85b7",
+  "empreinte_contenu": "f1bc30235fa745bbacf66ea6dbe321322a0980c89981c648d0c1c24184563b40",
+  "resume_sanitise": "Vulnérabilités dans OpenVPN. Titre Vulnérabilités dans OpenVPN Numéro de Référence Numéro de Référence 72831612/26 Date de publication Date de publication 16 décembre 2026 Niveau de Risque Niveau de Risque Important Niveau d'Impact Niveau d'Impact Important Systèmes affectés: Systèmes affectés OpenVPN de la version 2.4.0 à la version 2.7.9 OpenVPN de la version 2.7_alpha1 à la version 2.7.9 Identificateurs externes: Identificateurs externes CVE-2026-142094; CVE-2026-135412; CVE-2026-142125 Bilan",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "16 décembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-051",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/supply-chain-attaque-compromission-de-rvtools",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "88938b5e5c358c711e3ab1bc208c377e76d37d753f2f4d2bceb5cdd9046541f5",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : Â« Supply chain attaque Â» Compromission de RVTools. 20/05/2025 Â« Supply chain attaque Â» Compromission de RVTools",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2025-05-20",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

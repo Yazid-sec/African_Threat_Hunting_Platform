@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-045",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-dans-aws-client-vpn-pour-windows",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "b80b4a9f9fc4e37d828dd6b05b41ca8d0e95290848a1ac037a3ae307d80b2a9f",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : VulnÃ©rabilitÃ© critique dans AWS Client VPN pour Windows. 24/07/2025 VulnÃ©rabilitÃ© critique dans AWS Client VPN pour Windows",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2025-07-24",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

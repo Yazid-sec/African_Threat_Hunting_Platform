@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-013",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-dans-ubuntu",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "ad005be06f977f24d1d62cce77a2d1a0ab78ab76ce3e90e4d4823ce76289dd0d",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : VulnÃ©rabilitÃ© critique dans Ubuntu. 23/07/2026 VulnÃ©rabilitÃ© critique dans Ubuntu",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2026-07-23",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

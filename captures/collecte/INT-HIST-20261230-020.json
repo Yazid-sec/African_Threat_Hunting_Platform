@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-020",
+  "source_nom": "CERT-GH / CSA - Alerts",
+  "source_url": "https://www.csa.gov.gh/cert-gh-alert29.php",
+  "date_collecte": "2026-12-30T00:53:12+01:00",
+  "empreinte_sha256": "ad07386ea1e805d5386bcc23b7605a36bd4636ea0a18e9a646b6716a6761b705",
+  "empreinte_contenu": "e85bae5ff71632f80438f007f86f77ab67fd0435146ba85f485d65dca9421cdc",
+  "resume_sanitise": "Malicious Backdoor Identified in Linux Compression Library. Background A backdoor has been discovered in the open-source compression library, XZ Utils versions 5.6.0 and 5.6.1 for Linux operating systems. This vulnerability, tracked as CVE-2024-3094 and rated 10 in CVSS severity is a supply chain attack that compromises the integrity of Secure Shell (SSH) and allows attackers to use a predefined encrypted private key to execute commands on the victim’s machine with administrator permissions. Imp",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.csa.gov.gh/cert-gh-alerts",
+    "date_publication_source": "20 June 2024",
+    "classification_geographique": "avis_national",
+    "pays_source": "GH",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "supply chain"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

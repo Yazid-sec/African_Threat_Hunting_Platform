@@ -1,0 +1,29 @@
+{
+  "id": "INT-HIST-20261230-021",
+  "source_nom": "CERT-MU - Security Alerts",
+  "source_url": "https://cert-mu.govmu.org/cert-mu/wp-content/uploads/2026/04/Security-Alert-MT-Phishing-Scam.pdf",
+  "date_collecte": "2026-12-30T00:53:24+01:00",
+  "empreinte_sha256": "b3fb85c7bfbe03faffee23e5cae34ff294b21e7798003f04b87a88c8f10599a4",
+  "empreinte_contenu": "f8205f87c62d2c6f2c5f22e0f5d76ce40a14587da7683362a2f2da19c07f44b8",
+  "resume_sanitise": "Phishing attempts impersonating Mauritius Telecom (Lucky Draw). Phishing attempts impersonating Mauritius Telecom (Lucky Draw) Phishing attempts impersonating Mauritius Telecom (Lucky Draw)",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert-mu.govmu.org/cert-mu/?page_id=1439",
+    "date_publication_source": "17 April 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MU",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telecom",
+          "télécom"
+        ]
+      }
+    ],
+    "contenu_disponible": "notice_seulement_piece_jointe_non_analysee",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

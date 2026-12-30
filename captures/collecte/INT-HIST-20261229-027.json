@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-027",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-dans-strongswan-vpn",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "f0ae5331902dee8d22357b67d50515cebd4f6f93fec47d7e0fdbb2b85303faf6",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : VulnÃ©rabilitÃ© dans strongSwan VPN. 01/04/2026 VulnÃ©rabilitÃ© dans strongSwan VPN",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2026-04-01",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-060",
+  "source_nom": "Uganda National CERT - Advisories",
+  "source_url": "https://www.cert.ug/two-critical-sharepoint-server-flaws-allow-unauthenticated-remote-code-execution-cve-2026-130196",
+  "date_collecte": "2026-12-30T00:58:57+01:00",
+  "empreinte_sha256": "c9f6c69ad15b08dfa9e36b794c5a002b98eaa87b8f57d5aa3b45cc1c6db35a26",
+  "empreinte_contenu": "72c451dcf8679b916e43470f66b181d6272079c6042ccd0e2031a4671c1a00ff",
+  "resume_sanitise": "Two Critical SharePoint Server Flaws Allow Unauthenticated Remote Code Execution (CVE-2026-130196 / CVE-2026-136562). Scope: Microsoft SharePoint Server. Check Microsoft's advisories for the affected editions. Severity: Amber Both flaws are rated 9.8 and need no login. CVE-2026-130196 comes from deserialization of untrusted data, and CVE-2026-136562 is a heap based buffer overflow. Both are reachable over the network, and Microsoft rates exploitation as more likely. No exploitation has been repo",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.cert.ug/Advisory?page=3",
+    "date_publication_source": "9 December 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "UG",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-142748": {
+        "date_ajout": "2026-12-09",
+        "fournisseur": "Microsoft",
+        "produit": ".NET Framework",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

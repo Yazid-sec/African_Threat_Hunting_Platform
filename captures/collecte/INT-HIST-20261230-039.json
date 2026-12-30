@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-039",
+  "source_nom": "CERT-GH / CSA - Alerts",
+  "source_url": "https://www.csa.gov.gh/cert-gh-alert20.php",
+  "date_collecte": "2026-12-30T00:55:13+01:00",
+  "empreinte_sha256": "56062c9c1fe47c9f62229f3370d38a32b7fd1a8a0b2a57fe5b9a026ac3f4c207",
+  "empreinte_contenu": "0aee85b19c1e0e3937aa677d57318f4847b953729caf8a1021fb7f14542be874",
+  "resume_sanitise": "Online Shopping Scams – Brand Impersonation. Background The Cyber Security Authority (CSA) has noticed a variation of online shopping scam involving the impersonation of well-known local brands. It involves the creation and promotion of false contact information by malicious actors with the intention of defrauding victims. Key Findings Brand Impersonation: The scammers create contact information on Google Maps mimicking known brands, complete with phone numbers that lead to them rather than the ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.csa.gov.gh/cert-gh-alerts",
+    "date_publication_source": "25 September 2023",
+    "classification_geographique": "avis_national",
+    "pays_source": "GH",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

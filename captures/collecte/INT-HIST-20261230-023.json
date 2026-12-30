@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-023",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/execution-de-code-arbitraire-a-distance-affectant-fortinet-forticlient/",
+  "date_collecte": "2026-12-30T00:54:08+01:00",
+  "empreinte_sha256": "eb496a85228dddde6c81bebddb6d303caadbdbd008e44128c8832c8e293cad7b",
+  "empreinte_contenu": "960430c0d0580a37219741ab145bac37ad34ebb0ff479297cfd8127acc0a73e1",
+  "resume_sanitise": "Exécution de code arbitraire à distance affectant Fortinet FortiClient. Origine : bjCSIRT Numéro : 2026/ALERTE/144 APERÇU : Une vulnérabilité affectant Fortinet FortiClient permettrait à un acteur malveillant non authentifié d’exécuter du code arbitraire à distance sur les systèmes affectés. DESCRIPTION : FortiClient est un logiciel de sécurité des postes de travail développé par Fortinet , utilisé par les organisations pour protéger leurs terminaux Windows et macOS et permettre aux utilisateurs",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/5/",
+    "date_publication_source": "Publication publiée : 13 novembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

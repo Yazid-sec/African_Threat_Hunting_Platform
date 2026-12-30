@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-054",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/dysfonctionnement-des-serveurs-microsoft-exchange-apres-installation-des-mises-a-jour-de-securite-windows-server-doctobre-2026/",
+  "date_collecte": "2026-12-30T00:57:58+01:00",
+  "empreinte_sha256": "2dc8f5a399435507936725977b60ff8c60b2da386dcc3140c4866ca380f6c184",
+  "empreinte_contenu": "25f50fc19ac045355e492ad81c8a14ce508d6dae30debf5ab5d2ed8a4aa7c663",
+  "resume_sanitise": "Dysfonctionnement des serveurs Microsoft Exchange après installation des mises à jour de sécurité Windows Server d’octobre 2026. Origine : bjCSIRT Numéro : 2026/ALERTE/129 APERÇU : Les mises à jour de sécurité de Windows Server d’ octobre 2026 peuvent empêcher la connexion des utilisateurs à Outlook , bloquer l’acheminement des courriers électroniques et perturber la réplication des boîtes aux lettres sur les serveurs Exchange . DESCRIPTION : Microsoft Exchange Server est la solution de messager",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/7/",
+    "date_publication_source": "Publication publiée : 21 octobre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

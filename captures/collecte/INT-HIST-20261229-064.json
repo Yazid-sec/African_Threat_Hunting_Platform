@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-064",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/supply-chain-attaque-contre-xz-utils",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "3de5bc1b473012fb3c21209fc9590a8a35ea61338040af474eb890dfcdd03421",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : Â« Supply chain Â» attaque contre XZ Utils. 01/04/2024 Â« Supply chain Â» attaque contre XZ Utils",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2024-04-01",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-042",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-produits-scada-de-siemens",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "a15dce485ecb0b05f8914dd0396e06497b5b319b57ae08821770f714ecb847a9",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : VulnÃ©rabilitÃ©s dans les produits SCADA de Siemens. 10/09/2025 VulnÃ©rabilitÃ©s dans les produits SCADA de Siemens",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2025-09-10",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

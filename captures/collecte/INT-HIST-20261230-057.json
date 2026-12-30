@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-057",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/ovah3QC",
+  "date_collecte": "2026-12-30T00:58:30+01:00",
+  "empreinte_sha256": "4169b527bc71ae05aa4ab112959c00548572b3f6c4d21289bb758df6ed395614",
+  "empreinte_contenu": "2108185b83bcfaa2173087e4f0272294ec0966b31df2c6097dc0b23b791b9cde",
+  "resume_sanitise": "Multiples vulnérabilités dans les plugins WordPress. Autorité Nationale de Cybersécurité 23-05-2026 BULLETIN D'ALERTES Object Multiples vulnérabilités dans les plugins WordPress Réference 1477 Date de Publication 2026-05-22 Sévérité Critique IMPACT : Exécution du code arbitraire à distance ; Injection de code malveillant ; Elévation de privilèges ; Accès aux informations confidentielles ; Compromission de site web ; SYSTÉME AFFECTÉ : Plugin « easy-elements » versions antérieures ou égale 1.4.5 ;",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "22-05-2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "ERP",
+          "erp"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

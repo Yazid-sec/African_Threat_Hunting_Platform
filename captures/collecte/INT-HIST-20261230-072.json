@@ -1,0 +1,35 @@
+{
+  "id": "INT-HIST-20261230-072",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/KoFdxnw",
+  "date_collecte": "2026-12-30T01:00:15+01:00",
+  "empreinte_sha256": "181a9fc65fceda1b52cf530468eb994dbbef09b257b13914bf727607dc145393",
+  "empreinte_contenu": "bbd95d9b7fd666d7d6eb7e2cde6946db956b25a21fd32ac062bfeb878272a125",
+  "resume_sanitise": "Vulnerabilites Critique sur les Systemes Linux. Autorité Nationale de Cybersécurité 09-05-2026 BULLETIN D'ALERTES Object Vulnerabilites Critique sur les Systemes Linux Réference 1467 Date de Publication 2026-05-09 Sévérité Critique IMPACT : Élévation de privilèges SYSTÉME AFFECTÉ : La vulnérabilité touche les noyaux Linux publiés depuis 2017. Toutes les distributions actuelles sont considérées comme vulnérables (Ubuntu, Debian, RHEL, AlmaLinux, Rocky Linux, Fedora, etc.). DÉSCRIPTION : Le 8 mai ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "09-05-2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-050",
+  "source_nom": "CERT-GH / CSA - Alerts",
+  "source_url": "https://www.csa.gov.gh/cert-gh-alert7.php",
+  "date_collecte": "2026-12-30T00:57:12+01:00",
+  "empreinte_sha256": "6e8a2b013456c080b886345c0556ceb87082cfd682354c6202a2a2cf45671e39",
+  "empreinte_contenu": "a42a88b5050300942dbf7b578aaf5749a512dd37f2cb2dd76da992cd619d6407",
+  "resume_sanitise": "Shopping Season Scams. Background “Black Friday” and “Cyber Monday” mark the beginning of the Christmas shopping season for many households around the world. Many retailers in Ghana are running one promotion or the other to drive sales. With the increasing availability of digital shopping channels, the CSA anticipates a surge in the number of shopping scams such as fake online shops and malware attacks. Modus Operandi Online Fraud Malicious actors create online profiles to promote and sell non-e",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.csa.gov.gh/cert-gh-alerts",
+    "date_publication_source": "23 November 2022",
+    "classification_geographique": "avis_national",
+    "pays_source": "GH",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

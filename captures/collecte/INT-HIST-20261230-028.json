@@ -1,0 +1,35 @@
+{
+  "id": "INT-HIST-20261230-028",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/TrsYkD4",
+  "date_collecte": "2026-12-30T00:54:24+01:00",
+  "empreinte_sha256": "319885790a08866a526edf897482840ccbbb34166681bb09f133212af0febaad",
+  "empreinte_contenu": "4df06eb7be7f820936a409dd7b465711f38244f497aed84851e6d91f176ec8dc",
+  "resume_sanitise": "Vulnérabilité dans le serveur Telnet netkit telnetd (Debian et dérivées). Autorité Nationale de Cybersécurité 06-12-2026 BULLETIN D'ALERTES Object Vulnérabilité dans le serveur Telnet netkit telnetd (Debian et dérivées) Réference 1529 Date de Publication 2026-12-06 Sévérité Critique IMPACT : Élévation de privilèges à distance non authentifiée Exécution de code arbitraire avec les privilèges root (dans certaines configurations) Compromission complète de la confidentialité, de l’intégrité et de la",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "06-12-2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

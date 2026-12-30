@@ -1,0 +1,50 @@
+{
+  "id": "INT-HIST-20261230-002",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-sonicwall-contournement-dauthentification-3-failles-deja-exploitees/",
+  "date_collecte": "2026-12-30T00:40:07+01:00",
+  "empreinte_sha256": "eb5044dabb296155b6f82ae67e6d73d0304ef592f8486a4dc22dc9a02c339702",
+  "empreinte_contenu": "ae35e7f1560a9e62a0976e976e34c48bcb8ad5c6d6d76a0861767b856bc97e62",
+  "resume_sanitise": "[CRITIQUE] SonicWall : contournement d’authentification, 3 failles déjà exploitées. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans SonicWall et D-Link. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/",
+    "date_publication_source": "December 29, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-139968": {
+        "date_ajout": "2026-12-28",
+        "fournisseur": "Six Apart",
+        "produit": "Movable Type",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-152654": {
+        "date_ajout": "2026-12-28",
+        "fournisseur": "SonicWall",
+        "produit": "SMA1000 Appliances",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-155261": {
+        "date_ajout": "2026-12-28",
+        "fournisseur": "Rocket Software",
+        "produit": "Rocket Terminal Emulator",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

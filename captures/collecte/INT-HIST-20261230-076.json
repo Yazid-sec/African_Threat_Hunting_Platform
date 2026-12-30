@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-076",
+  "source_nom": "TZ-CERT - Security Advisories",
+  "source_url": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-25-0099-multiple-rce-vulnerabilities-in-hp-products-cve-2025-31651-cve-2024-38476-cve-2025-37099-cve-2025-37093-cve-2024-5171",
+  "date_collecte": "2026-12-30T01:00:34+01:00",
+  "empreinte_sha256": "57e67d01a4fabd229ac9774e111d50c17d22193cb4dfaa5314530fec9d1413a9",
+  "empreinte_contenu": "6d74c23ac436ce11721661ee850a346984afb321d0f79548af88bd5996310506",
+  "resume_sanitise": "Multiple RCE Vulnerabilities in HP products (CVE-2025-31651, CVE-2024-38476, CVE-2025-37099, CVE-2025-37093, CVE-2024-5171). Multiple RCE Vulnerabilities in HP products (CVE-2025-31651, CVE-2024-38476, CVE-2025-37099, CVE-2025-37093, CVE-2024-5171) Published On: Jun 16, 2025 08:57 Advisory No: TZCERT-SA-25-0099 Source: HP Software Affected: HPE Telco Service Orchestrator, HPE OneView, HPE Insight Remote Support (IRS), HPE StoreOnce Software, HP ThinPro Overview Five HPE products are affected by ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.tzcert.go.tz/index.php/security-releases/advisories?page=5",
+    "date_publication_source": "Published On: Jun 16, 2025 08:57",
+    "classification_geographique": "avis_national",
+    "pays_source": "TZ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telco"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-060",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-affectant-sonicwall-sonicos-ipsec-vpn",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "0c75912ecd01533644885b0d1b0f9c1673ff9af0fa065aa67abd9e4740452683",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : VulnÃ©rabilitÃ© affectant SonicWall SONICOS IPSEC VPN. 19/07/2024 VulnÃ©rabilitÃ© affectant SonicWall SONICOS IPSEC VPN",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2024-07-19",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

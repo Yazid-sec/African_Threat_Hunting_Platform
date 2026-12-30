@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-018",
+  "source_nom": "CERT-GH / CSA - Alerts",
+  "source_url": "https://www.csa.gov.gh/cert-gh-alert33.php",
+  "date_collecte": "2026-12-30T00:53:08+01:00",
+  "empreinte_sha256": "e2a99dd585e5487b15845069a90b11f82f1443459a914c36442a62396e01284c",
+  "empreinte_contenu": "b2cec4c9c98dcf83de6b609726a1d63a4a072dfc4d435fcade008e0b9f7ca6ee",
+  "resume_sanitise": "Investment Scams on the Rise. Background The Cyber Security Authority (CSA) has observed a sharp rise in online investment scams. 149 reports have been received through the cybercrime/cybersecurity incident reporting points of contact (PoC) between January and August, with a total of GH₵ 1,986,057 lost. In contrast, there were 63 reports with loses amounting to GH₵ 421,621 for the year 2023. Modus Operandi Fraudsters clone the websites of legitimate investment companies, promising high returns w",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.csa.gov.gh/cert-gh-alerts",
+    "date_publication_source": "17 September 2024",
+    "classification_geographique": "avis_national",
+    "pays_source": "GH",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

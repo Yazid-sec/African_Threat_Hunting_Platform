@@ -1,0 +1,43 @@
+{
+  "id": "INT-HIST-20261230-001",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/multiples-vulnerabilites-affectant-les-produits-vmware-4/",
+  "date_collecte": "2026-12-30T00:39:58+01:00",
+  "empreinte_sha256": "667c2ef897957db2f02241ebdeff8710c22f174d68ffeccc76d59efbf7f8f40e",
+  "empreinte_contenu": "a4dae0cef2facf6bf87d37a957323d78d2530c821fbfdfb70116a2871aa5256b",
+  "resume_sanitise": "Multiples vulnérabilités affectant les produits VMware. Origine : bjCSIRT Numéro : 2026/ALERTE/151 APERÇU : Multiples vulnérabilités de sévérité critique et élevée affectant VMware vCenter Server, VMware ESX, VMware Workstation et VMware Fusion permettraient à un acteur malveillant de contourner l’authentification, d’exécuter du code arbitraire et d’élever ses privilèges sur les systèmes affectés. DESCRIPTION : VMware vCenter Server est l’utilitaire de gestion centralisée de l’infrastructure VMw",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/4/",
+    "date_publication_source": "Publication publiée : 25 novembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telco"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-123890": {
+        "date_ajout": "2026-11-20",
+        "fournisseur": "Broadcom",
+        "produit": "VMware vCenter",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-123903": {
+        "date_ajout": "2026-12-15",
+        "fournisseur": "Broadcom",
+        "produit": "VMware vCenter Server",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "INT-HIST-20261230-006",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/JNqYzLS",
+  "date_collecte": "2026-12-30T00:51:28+01:00",
+  "empreinte_sha256": "a7b737c274ddd12d201c83323d46d62bfa081423361d645983c8b7441ae65410",
+  "empreinte_contenu": "eb845bd044534050a3db038eeb8c9a6e751571823b91bdfd1093ac6da0565d7b",
+  "resume_sanitise": "Vulnérabilité dans la bibliothèque GNU C (glibc). Autorité Nationale de Cybersécurité 10-12-2026 BULLETIN D'ALERTES Object Vulnérabilité dans la bibliothèque GNU C (glibc) Réference 1537 Date de Publication 2026-12-10 Sévérité Elevé IMPACT : Élévation de privilèges locale Exécution de code avec des privilèges élevés via des programmes setuid Compromission de la confidentialité, de l’intégrité et de la disponibilité SYSTÉME AFFECTÉ : GNU C Library (glibc) versions 2.2 à 2.44 inclus Distributions ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "10-12-2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

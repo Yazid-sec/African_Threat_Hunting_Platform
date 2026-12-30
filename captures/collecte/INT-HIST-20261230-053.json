@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-053",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/vulnerabilite-contournement-authentification-globalprotect-paloaltonetworks/",
+  "date_collecte": "2026-12-30T00:57:56+01:00",
+  "empreinte_sha256": "dad45a6aa56dee422ae6ebf9e9dd226c3ab9e12beb902c214d0e127782cf4a73",
+  "empreinte_contenu": "0a9c06e1c9f54b304a064768c257359e364262fa350975ac75154abca1761421",
+  "resume_sanitise": "Vulnérabilité de contournement d’authentification affectant GlobalProtect de Palo Alto Networks. Origine : bjCSIRT Numéro : 2026/ALERTE/131 APERÇU : Une vulnérabilité affectant GlobalProtect de Palo Alto Networks permettrait à un acteur malveillant non authentifié de contourner les restrictions de sécurité et d’établir une connexion VPN non autorisée sur les systèmes affectés. Cette vulnérabilité fait l’objet d’une exploitation avérée. DESCRIPTION : GlobalProtect est une solution de Palo Alto Ne",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/7/",
+    "date_publication_source": "Publication publiée : 21 octobre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-0257": {
+        "date_ajout": "2026-05-29",
+        "fournisseur": "Palo Alto Networks",
+        "produit": "PAN-OS",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

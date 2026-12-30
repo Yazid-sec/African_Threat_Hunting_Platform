@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-020",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/supply-chain-attaque-des-packages-npm-officiels-de-sap",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "2ff1904aefd1bb2ef2b8d059b0dc886951752a8e5b128ebda5e1b75572febecb",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : Â« Supply chain attaque Â» des packages npm officiels de SAP. 30/04/2026 Â« Supply chain attaque Â» des packages npm officiels de SAP",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2026-04-30",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}
