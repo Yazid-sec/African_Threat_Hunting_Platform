@@ -1,18 +1,26 @@
 {
   "plafonds": {
-    "openphish": 50,
     "rss_par_flux": 200,
-    "telegram_par_canal": 0
+    "telegram_par_canal": 20,
+    "flux_cti": 200
   },
   "flux_cti": {
-    "nom": "OpenPhish Community Feed",
-    "url": "https://www.openphish.com/feed.txt",
-    "cotation": "C2",
+    "actif": true,
+    "nom": "Phishing.Database - Domaines actifs",
+    "famille": "flux_cti",
+    "cotation": "C3",
+    "url": "https://phish.co.za/latest/phishing-domains-ACTIVE.txt",
     "hotes_autorises": [
-      "www.openphish.com",
-      "openphish.com"
+      "phish.co.za"
     ],
-    "famille": "flux_cti"
+    "max_octets": 26214400,
+    "domaines_max_par_execution": 3000,
+    "licence": {
+      "nom": "MIT",
+      "url": "https://github.com/Phishing-Database/Phishing.Database/blob/master/LICENSE",
+      "notice": "MIT License\n\nCopyright (c) 2018-2026 Mitchell Krog - github.com/mitchellkrogza\nCopyright (c) 2018-2026 Nissar Chababy - github.com/funilrys\nCopyright (c) 2018-2026 Phishing.Database Contributors - github.com/Phishing-Database\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    },
+    "note": "Lecture du flux uniquement. L’extension géographique du domaine ne localise pas les victimes. Aucune visite ni résolution DNS des domaines signalés. Aucun profil fictif attribué automatiquement."
   },
   "kev": {
     "nom": "CISA Known Exploited Vulnerabilities",
@@ -261,24 +269,24 @@
     }
   ],
   "telegram": {
-    "jours": 90,
-    "pages_max": 1,
+    "actif": true,
+    "jours": 365,
+    "pages_max": 2,
+    "requetes_par_execution": 4,
     "requetes": [
       "africa",
-      "sim swap",
-      "telecom africa",
-      "vpn access africa",
-      "ransomware africa",
-      "scada"
+      "afrique"
     ],
     "canaux": [
       {
-        "nom": "Dark Web Informer",
-        "canal": "SliceForLifeee",
-        "cotation": "C3"
+        "nom": "The Hacker News",
+        "canal": "thehackernews",
+        "cotation": "C3",
+        "actif": true,
+        "source_verification": "https://t.me/s/thehackernews",
+        "note": "Aperçu public consultable sans compte. L'accès HTTP peut être refusé selon le réseau ; le bilan doit signaler l'erreur sans compter de nouvelles fiches."
       }
-    ],
-    "actif": false
+    ]
   },
   "tld_afrique": [
     "ao",
@@ -1049,7 +1057,9 @@
     "url": "https://internetdb.shodan.io/",
     "plafond": 15,
     "tentatives_max": 100,
-    "cotation": "B3"
+    "cotation": "B3",
+    "actif": false,
+    "note": "Enrichissement seulement ; non compté comme famille indépendante. Désactivé pour les domaines réels non attribués aux profils fictifs."
   },
   "territoires_africains": {
     "RE": [
@@ -1101,7 +1111,13 @@
     "timeout_secondes": 25,
     "tentatives_http": 3,
     "pause_secondes": 1,
-    "reponse_max_octets": 10485760
+    "reponse_max_octets": 10485760,
+    "parts_veille": {
+      "flux_cti": 20,
+      "telegram": 25,
+      "telemetrie_reseau": 25,
+      "rss": 30
+    }
   },
   "historique": {
     "actif": true,
@@ -1385,7 +1401,7 @@
         "pays": "ZM",
         "url": "https://www.cirt.zm/vulns.php",
         "actif": false,
-        "note": "Disabled recommended due observed source integrity issue: listing id=0 title Linux9.8 Jan9 2023 resolved detail Linux8.8 Jan3 2023. 10 index records, numeric pages1..17, final2 records April6 2021. Before enabling either check title/date mismatches and quarantine or treat index-only reference clearly; do not merge wrong detail data."
+        "note": "Désactivée : des liens de la liste renvoyaient vers un avis différent (titre et date incohérents). Lecture fiable à valider avant activation."
       },
       {
         "id": "NG_AVIS",
@@ -1393,7 +1409,7 @@
         "pays": "NG",
         "url": "https://cert.gov.ng/advisories/",
         "actif": false,
-        "note": "Existence and contents verified in web search; direct GET returned403 and web open inaccessible. No selector assumed; source needs independent permitted verification, no bypass."
+        "note": "Archive identifiée ; accès HTTP 403 lors de la vérification. Aucun contournement ni parseur supposé."
       },
       {
         "id": "RW_CERT",
@@ -1401,7 +1417,7 @@
         "pays": "RW",
         "url": "https://cert.gov.rw/",
         "actif": false,
-        "note": "Official website displays JavaScript required in web read; parser and data feed unverified, no archive endpoint invented."
+        "note": "Site officiel identifié ; contenu dépendant de JavaScript. Flux et lecture d’archive non validés."
       },
       {
         "id": "BF",
@@ -1414,5 +1430,36 @@
     ]
   },
   "perimetre": "afrique_entiere",
-  "note_perimetre": "Les YAML déterminent les secteurs et technologies ; les pays des YAML ne limitent pas les archives."
+  "note_perimetre": "Les YAML déterminent les secteurs et technologies ; les pays des YAML ne limitent pas les archives.",
+  "telemetrie_reseau": {
+    "actif": true,
+    "id": "IODA",
+    "nom": "IODA / Georgia Tech - Connectivite Internet",
+    "famille": "telemetrie_reseau",
+    "cotation": "B3",
+    "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/outages/events",
+    "hotes_autorises": [
+      "api.ioda.inetintel.cc.gatech.edu"
+    ],
+    "jours": 2,
+    "pays_par_lot": 8,
+    "elements_par_page": 100,
+    "pages_max_par_execution": 12,
+    "remplacement_dark_web": "propose_a_valider_par_encadrant",
+    "documentation": "https://api.ioda.inetintel.cc.gatech.edu/v2/docs"
+  },
+  "diversification": {
+    "familles_preparees": [
+      "institutionnel",
+      "osint",
+      "flux_cti",
+      "telegram",
+      "telemetrie_reseau"
+    ],
+    "dark_web": {
+      "actif": false,
+      "motif": "Choix utilisateur : fonctionnement Windows sans Whonix ni Tor."
+    },
+    "substitution_BF06": "La télémétrie réseau est une famille supplémentaire proposée ; elle ne valide pas BF-06 sans accord de l’encadrant."
+  }
 }

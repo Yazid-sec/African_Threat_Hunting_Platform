@@ -28,14 +28,14 @@ DOSSIER = Path(__file__).resolve().parent
 RACINE = DOSSIER.parent
 FICHIER_CONFIG = DOSSIER / 'config_etendu.json'
 CONFIG = json.loads(FICHIER_CONFIG.read_text(encoding='utf-8-sig'))
-VERSION = '3.0'
+VERSION = '3.1'
 MAINTENANT = datetime.now().astimezone()
 HORODATAGE = MAINTENANT.isoformat(timespec='seconds')
 DATE_TAG = MAINTENANT.strftime('%Y%m%d')
 EXECUTION = MAINTENANT.strftime('%Y%m%d_%H%M%S_%f')
 DOSSIER_PREUVES = RACINE / 'captures' / 'collecte'
 ATOM = '{http://www.w3.org/2005/Atom}'
-ENTETES = {'User-Agent': 'PIC-CTI-Collector/3.0 (public passive collection)'}
+ENTETES = {'User-Agent': 'PIC-CTI-Collector/3.1 (public passive collection)'}
 SESSION = requests.Session()
 SESSION.mount('https://', HTTPAdapter(max_retries=0))
 SESSION.mount('http://', HTTPAdapter(max_retries=0))
@@ -120,12 +120,12 @@ def url_autorisee(url, hotes):
             and not p.username and not p.password and p.port in (None, 443))
 
 
-def recuperer(url, budget, hotes=None, timeout=None):
+def recuperer(url, budget, hotes=None, timeout=None, max_octets=None):
     hotes = set(hotes or [urlparse(url).hostname])
     reglages = CONFIG['collecte']
     timeout = timeout or reglages['timeout_secondes']
     essais = reglages['tentatives_http']
-    limite = reglages['reponse_max_octets']
+    limite = max_octets or reglages['reponse_max_octets']
     actuelle = url
     derniere_erreur = None
     for tentative in range(essais):
@@ -416,17 +416,34 @@ class Registre:
     def nouvelle_entree(self, source, document, correspondances, references, classification='avis_national'):
         url = normaliser_url_cti(document['url'])
         cle = document.get('cle_document', url)
+        texte = nettoyer(document['texte'])
+        ordre_tlp = ('RED', 'AMBER+STRICT', 'AMBER', 'GREEN', 'CLEAR')
+        marques = set(re.findall(
+            r'\bTLP\s*:\s*(RED|AMBER\+STRICT|AMBER|GREEN|CLEAR)\b',
+            (document['titre'] + ' ' + texte).upper()))
+        for declaration in (source.get('tlp'), document.get('tlp')):
+            if declaration:
+                valeur = re.sub(r'\s+', '', str(declaration)).upper()
+                if valeur not in {'TLP:' + marque for marque in ordre_tlp}:
+                    raise ValueError('Marquage TLP non reconnu : ' + valeur)
+                marques.add(valeur[4:])
+        tlp = 'TLP:' + next((marque for marque in ordre_tlp if marque in marques), 'CLEAR')
         signature = empreinte({'titre': document['titre'].strip(),
                               'texte': re.sub(r'\s+', ' ', document['texte']).strip(),
                               'date_publication': document.get('date'),
-                              'enrichissement_internetdb': document.get('internetdb')})
+                              'enrichissement_internetdb': document.get('internetdb'),
+                              **({'tlp': tlp} if tlp != 'TLP:CLEAR' else {}),
+                              **({'observation_reseau': document['observation_reseau']}
+                                 if document.get('observation_reseau') else {})})
         if signature in self.versions.get(cle, set()) or signature == references.get(cle):
             return None
         if cle in self.anciens and cle not in references:
             # Première relecture d'une ancienne fiche : référence, sans doublon de migration.
             references[cle] = signature
             return None
-        prefixe = 'HIST' if classification == 'avis_national' else 'OSINT'
+        prefixe = {'institutionnel': 'HIST', 'flux_cti': 'CTI',
+                   'telegram': 'TG', 'telemetrie_reseau': 'NET'}.get(
+                       source.get('famille', 'institutionnel'), 'OSINT')
         for _ in range(len(self.ids) + 1):
             self.compteurs[prefixe] = self.compteurs.get(prefixe, 0) + 1
             identifiant = f'INT-{prefixe}-{DATE_TAG}-{self.compteurs[prefixe]:03d}'
@@ -434,18 +451,18 @@ class Registre:
                 break
         self.ids.add(identifiant)
         maintenant = datetime.now().astimezone().isoformat(timespec='seconds')
-        texte = nettoyer(document['texte'])
         cves = sorted(set(re.findall(r'\bCVE-\d{4}-\d{4,}\b', texte.upper())))
         mots = sorted(set(m for c in correspondances for m in c['mots']), key=lambda mot: (normaliser(mot), mot))
         entree = {
-            'id': identifiant, 'statut': 'RÉEL', 'niveau': 'secteur',
+            'id': identifiant, 'statut': 'RÉEL', 'niveau': document.get('niveau', 'secteur'),
             'famille_source': source.get('famille', 'institutionnel'),
             'source_nom': source['nom'], 'source_url': url, 'capture': None,
             'date_collecte': maintenant, 'collecte_par': 'Yazid KABRE',
             'resume': nettoyer(document['titre'] + '. ' + texte)[:500],
             'titre': nettoyer(document['titre']), 'client_concerne': None,
             'actif_concerne': None, 'iocs': document.get('iocs', []),
-            'cotation_amiraute': source.get('cotation', 'C3'), 'tlp': 'TLP:CLEAR',
+            'cotation_amiraute': source.get('cotation', 'C3'),
+            'tlp': tlp,
             'score': None, 'hypothese_liee': None,
             'cotation_statut': 'proposée, à valider par un analyste',
             'pertinence_regionale': 'afrique', 'classification_geographique': classification,
@@ -460,6 +477,9 @@ class Registre:
             entree['pays_source'] = source['pays']
         if document.get('pays_mentions'):
             entree['pays_mentionnes'] = document['pays_mentions']
+        for champ in ('observation_reseau', 'qualification', 'date_observation', 'licence_source'):
+            if document.get(champ) is not None:
+                entree[champ] = copy.deepcopy(document[champ])
         if cves:
             entree['vulnerabilites'] = cves
         if cle in self.derniers:
@@ -473,8 +493,13 @@ class Registre:
                    'profils_correspondants': correspondances,
                    'contenu_disponible': entree['contenu_disponible'],
                    'cisa_kev': document.get('cisa_kev', {}),
-                   'internetdb': document.get('internetdb')}
+                   'internetdb': document.get('internetdb'),
+                   'observation_reseau': document.get('observation_reseau'),
+                   'qualification': document.get('qualification'),
+                   'date_observation': document.get('date_observation'),
+                   'licence_source': document.get('licence_source')}
         preuve = {'id': identifiant, 'source_nom': source['nom'], 'source_url': url,
+                  'tlp': entree['tlp'],
                   'date_collecte': maintenant, 'empreinte_sha256': entree['empreinte_sha256'],
                   'empreinte_contenu': signature, 'resume_sanitise': entree['resume'],
                   'ioc_defang': [{'type': i['type'], 'valeur': defang(i['valeur'])} for i in entree['iocs']],
@@ -843,9 +868,15 @@ def collecter_archives(sources, etat, chemin, registre, exporteur, criteres, cat
             budget.verifier()
             identifiant = source['id']
             suivi = etat['sources'][identifiant]
+            bilan.setdefault(identifiant, {'nom': source['nom'], 'famille': 'institutionnel',
+                'actif': True, 'etat': 'non_lance', 'examines': 0, 'retenus': 0,
+                'doublons': 0, 'hors_profil': 0, 'erreurs': 0, 'consultations_reussies': 0})
+            item = bilan[identifiant]
             if identifiant in suspendues or time.time() < suivi.get('reprendre_apres', 0):
                 continue
             etat['rotation'] = (sources.index(source) + 1) % len(sources)
+            requetes_avant = budget.requetes
+            item['etat'] = 'en_cours'
             try:
                 if tour == 0:
                     reprendre_erreurs(source, suivi, etat, chemin, registre, exporteur, criteres, catalogue, budget)
@@ -866,12 +897,22 @@ def collecter_archives(sources, etat, chemin, registre, exporteur, criteres, cat
                         bilan[identifiant][cle] += valeur
                     print(f"{source['nom']} : {stats['examines']} examinés, {stats['retenus']} fiches, "
                           f"{stats['doublons']} déjà connues, {stats['erreurs']} erreurs.", flush=True)
+                item['etat'] = 'consulte' if budget.requetes > requetes_avant else 'reprise_locale'
+                if budget.requetes > requetes_avant:
+                    item['consultations_reussies'] += 1
+            except FinBudget:
+                item['etat'] = 'budget_atteint'
+                raise
             except SourceDifferee as erreur:
+                item.update({'etat': 'differe', 'derniere_erreur': str(erreur)})
+                item['erreurs'] += 1
                 etat['sources'][identifiant]['reprendre_apres'] = time.time() + erreur.secondes
                 etat['sources'][identifiant]['derniere_erreur'] = str(erreur)
                 suspendues.add(identifiant)
                 print(f"{source['nom']} : {erreur}", flush=True)
             except (requests.RequestException, ValueError) as erreur:
+                item.update({'etat': 'erreur', 'derniere_erreur': str(erreur)})
+                item['erreurs'] += 1
                 etat['sources'][identifiant]['derniere_erreur'] = str(erreur)
                 suspendues.add(identifiant)
                 print(f"{source['nom']} : {erreur} Reprise conservée.", flush=True)
@@ -880,6 +921,8 @@ def collecter_archives(sources, etat, chemin, registre, exporteur, criteres, cat
 
 def lire_flux(contenu):
     racine = ET.fromstring(contenu)
+    if racine.tag.rsplit('}', 1)[-1].lower() not in ('rss', 'feed', 'rdf'):
+        raise ValueError('La réponse ne contient pas un flux RSS ou Atom reconnu.')
     elements = racine.findall('.//item')
     if not elements:
         elements = racine.findall('.//' + ATOM + 'entry')
@@ -907,10 +950,14 @@ def lire_flux(contenu):
 
 
 def collecter_rss(flux, registre, exporteur, criteres, catalogue, budget, references):
+    if not flux.get('actif', True) or CONFIG['plafonds']['rss_par_flux'] <= 0:
+        return 0, 0
     articles = lire_flux(recuperer(flux['url'], budget, flux.get('hotes_autorises')).content)
     nouvelles, pertinents = [], 0
     for doc in articles:
         texte = doc['titre'] + ' ' + doc['texte']
+        if re.search(r'\bTLP\s*:\s*(RED|AMBER|GREEN)\b', texte, flags=re.I):
+            continue
         pays, indices = correspondance_afrique(texte)
         correspondances = correspondances_profils(texte, criteres)
         if not indices or not correspondances:
@@ -948,102 +995,457 @@ def enrichir_internetdb(hote, budget):
     return None
 
 
-def collecter_indicateurs(profils, registre, exporteur, budget, references):
-    domaines = {}
-    for profil in profils:
-        if profil.get('fictive'):
-            continue
-        for domaine in extraire_textes(profil.get('domaines')):
-            hote = domaine.casefold().strip().rstrip('.')
-            if any(hote.endswith('.' + tld) for tld in CONFIG['tld_afrique']):
-                domaines[hote] = profil
-    if not domaines:
-        return {'nom': 'OpenPhish / InternetDB', 'etat': 'aucun_domaine_reel_de_profil',
-                'note': 'Les profils fictifs ne prouvent pas le secteur d’un IOC public.'}
+def domaine_de_flux(valeur):
+    valeur = str(valeur).strip().lower().rstrip('.')
+    if not valeur or valeur.startswith('#') or any(c in valeur for c in '/:@?#\\'):
+        return None
+    try:
+        valeur = valeur.encode('idna').decode('ascii')
+    except UnicodeError:
+        return None
+    if len(valeur) > 253 or not re.fullmatch(
+            r'(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}', valeur):
+        return None
+    return valeur
+
+
+def collecter_indicateurs(profils, registre, exporteur, budget, references, suivi=None):
     source = CONFIG['flux_cti']
-    rep = recuperer(source['url'], budget, source.get('hotes_autorises'))
-    nouvelles, lus, enrichissements = [], 0, {}
-    for url in rep.text.splitlines():
-        url = url.strip()
-        hote = (urlparse(url).hostname or '').casefold()
-        profil = next((p for d, p in domaines.items() if hote == d or hote.endswith('.' + d)), None)
-        if not profil:
+    resultat = {'nom': source['nom'], 'famille': 'flux_cti', 'etat': 'desactive',
+                'examines': 0, 'retenus': 0, 'deja_connus': 0, 'consultations_reussies': 0,
+                'domaines_a_extension_africaine': 0, 'extensions_observees': []}
+    if not source.get('actif', True) or CONFIG['plafonds']['flux_cti'] <= 0:
+        return resultat
+    if suivi is None:
+        suivi = {}
+    reponse = recuperer(source['url'], budget, source['hotes_autorises'],
+                       max_octets=source.get('max_octets', 25 * 1024 * 1024))
+    if 'html' in reponse.headers.get('Content-Type', '').lower() or reponse.text.lstrip().startswith('<'):
+        raise ValueError('Le flux CTI a renvoyé une page HTML au lieu de sa liste de domaines.')
+    domaines, valides = {}, 0
+    suffixes = set(CONFIG['tld_afrique'])
+    for rang, ligne in enumerate(reponse.text.splitlines()):
+        if rang % 2000 == 0 and time.monotonic() >= budget.fin:
+            raise FinBudget('Durée maximale atteinte pendant la lecture du flux CTI.')
+        hote = domaine_de_flux(ligne)
+        if hote is None:
             continue
-        lus += 1
-        doc = {'url': source['url'], 'titre': 'URL signalée par OpenPhish', 'date': None,
-               'texte': 'Signalement du domaine ' + hote + ' : ' + defang(url),
-               'cle_document': 'ioc:' + empreinte([('url', normaliser_url_cti(url))]),
-               'niveau_lecture': 'indicateur_flux', 'iocs': [{'type': 'url', 'valeur': url}]}
-        if hote not in enrichissements and len(enrichissements) < CONFIG['internetdb']['plafond']:
-            try:
-                enrichissements[hote] = enrichir_internetdb(hote, budget)
-            except (requests.RequestException, OSError, ValueError, SourceDifferee):
-                enrichissements[hote] = None
-        doc['internetdb'] = enrichissements.get(hote)
-        correspondances = [{'profil': profil['_fichier'], 'secteur': profil['secteur'], 'mots': [hote]}]
-        entree = registre.nouvelle_entree(source, doc, correspondances, references, 'indicateur_a_qualifier')
-        if entree:
-            nouvelles.append(entree)
-            exporteur.ajouter([entree])
-        if lus >= CONFIG['plafonds']['openphish']:
-            break
-    return {'nom': 'OpenPhish', 'examines': lus, 'retenus': len(nouvelles)}
+        valides += 1
+        suffixe = hote.rsplit('.', 1)[-1]
+        if suffixe in suffixes:
+            domaines.setdefault(suffixe, set()).add(hote)
+    if not valides:
+        raise ValueError('Le flux CTI ne contient aucun domaine valide ; réponse non reconnue.')
+    resultat.update({'etat': 'consulte', 'examines': valides, 'consultations_reussies': 1,
+                     'domaines_a_extension_africaine': sum(len(v) for v in domaines.values()),
+                     'extensions_observees': sorted(domaines)})
+    # Répartir la lecture entre extensions pour ne pas remplir chaque lot avec le même pays.
+    classes = {suffixe: sorted(hotes) for suffixe, hotes in domaines.items()}
+    positions = {}
+    dernier = suivi.setdefault('dernier_domaine', {})
+    for suffixe, hotes in classes.items():
+        precedent = dernier.get(suffixe, '')
+        positions[suffixe] = next((i for i, hote in enumerate(hotes) if hote > precedent), 0)
+    suffixes = sorted(classes)
+    depart = int(suivi.get('rotation_extension', 0)) % max(1, len(suffixes))
+    suffixes = suffixes[depart:] + suffixes[:depart]
+    restants = {s: len(classes[s]) for s in suffixes}
+    plafond = int(CONFIG['plafonds']['flux_cti'])
+    maximum_examines = int(source.get('domaines_max_par_execution', 3000))
+    analyses = 0
+    try:
+        while any(restants.values()) and resultat['retenus'] < plafond and analyses < maximum_examines:
+            for suffixe in suffixes:
+                if not restants[suffixe]:
+                    continue
+                if time.monotonic() >= budget.fin:
+                    raise FinBudget('Durée maximale atteinte pendant le filtrage CTI.')
+                hotes = classes[suffixe]
+                hote = hotes[positions[suffixe]]
+                code = suffixe.upper()
+                document = {
+                    'url': source['url'], 'titre': 'Domaine signalé par ' + source['nom'],
+                    'texte': 'Domaine présent dans la liste publique de phishing : ' + defang(hote) + '. '
+                             'L’extension .' + suffixe + ' constitue seulement un indice géographique. '
+                             'Le secteur, la localisation des victimes et une attaque en Afrique ne sont pas établis.',
+                    'date': None, 'date_brute': None,
+                    'date_observation': datetime.now(timezone.utc).isoformat(timespec='seconds'),
+                    'cle_document': 'ioc:' + empreinte([('domain', hote)]),
+                    'niveau': 'pays', 'niveau_lecture': 'indicateur_flux',
+                    'iocs': [{'type': 'domain', 'valeur': hote}],
+                    'licence_source': copy.deepcopy(source['licence']),
+                    'qualification': {'indice_geographique': 'extension_du_domaine',
+                                      'extension': suffixe,
+                                      'code_reference': code if code in CONFIG['pays'] or code in CONFIG.get('territoires_africains', {}) else None,
+                                      'secteur_confirme': False, 'victime_localisee': False,
+                                      'verifie_par_visite_du_domaine': False,
+                                      'validite': 'signalement présent lors de la collecte ; pas une consigne de blocage permanente'},
+                }
+                entree = registre.nouvelle_entree(source, document, [], references, 'indicateur_tld_a_qualifier')
+                if entree:
+                    exporteur.ajouter([entree])
+                    resultat['retenus'] += 1
+                else:
+                    resultat['deja_connus'] += 1
+                # Le domaine est mémorisé seulement après son export ou sa déduplication.
+                dernier[suffixe] = hote
+                positions[suffixe] = (positions[suffixe] + 1) % len(hotes)
+                restants[suffixe] -= 1
+                analyses += 1
+                suivi['rotation_extension'] = (sorted(classes).index(suffixe) + 1) % len(classes)
+                if resultat['retenus'] >= plafond or analyses >= maximum_examines:
+                    break
+    except FinBudget:
+        resultat['etat'] = 'budget_atteint'
+    resultat['indicateurs_examines'] = analyses
+    suivi['dernier_bilan'] = resultat
+    return resultat
 
 
-def collecter_telegram(profils, registre, exporteur, criteres, catalogue, budget, references):
+def lire_page_telegram(contenu, canal):
+    if not re.fullmatch(r'[A-Za-z][A-Za-z0-9_]{4,31}', canal):
+        raise ValueError('Nom de canal Telegram invalide.')
+    page = BeautifulSoup(contenu, 'html.parser')
+    blocs = page.select('div.tgme_widget_message[data-post]')
+    if not blocs and page.select_one('.tgme_channel_info') is None:
+        raise ValueError('Aperçu Telegram public absent ou inaccessible.')
+    messages, numeros, vus, invalides = [], [], set(), 0
+    for bloc in blocs:
+        post = re.fullmatch(re.escape(canal) + r'/([1-9][0-9]*)',
+                            str(bloc.get('data-post', '')), flags=re.I)
+        if not post:
+            continue
+        numero = int(post.group(1))
+        if numero in vus:
+            continue
+        vus.add(numero)
+        numeros.append(numero)
+        zone = bloc.select_one('.tgme_widget_message_text')
+        balise_date = bloc.select_one('a.tgme_widget_message_date time[datetime]')
+        if zone is None:
+            continue
+        date_brute = balise_date.get('datetime', '') if balise_date else ''
+        try:
+            date = datetime.fromisoformat(date_brute.replace('Z', '+00:00'))
+            if date.tzinfo is None:
+                raise ValueError('Fuseau absent.')
+            date = date.astimezone(timezone.utc)
+        except (TypeError, ValueError, OverflowError):
+            invalides += 1
+            continue
+        texte = nettoyer(zone.get_text(' ', strip=True))
+        if texte:
+            messages.append({'numero': numero, 'url': f'https://t.me/{canal}/{numero}',
+                             'date': date, 'date_brute': date_brute, 'texte': texte})
+    return messages, numeros, invalides
+
+
+def requetes_telegram_afrique():
+    requetes = list(CONFIG['telegram'].get('requetes', []))
+    for code, noms in sorted(CONFIG['pays'].items()):
+        if noms:
+            requetes.append(noms[0])
+    return list(dict.fromkeys(str(q).strip() for q in requetes if str(q).strip()))
+
+
+def collecter_telegram(profils, registre, exporteur, criteres, catalogue, budget,
+                       references, suivi=None):
     reglages = CONFIG['telegram']
-    if not reglages.get('actif') or CONFIG['plafonds']['telegram_par_canal'] <= 0:
-        return
-    for canal in reglages.get('canaux', []):
-        nouvelles = []
-        crees = 0
-        source = {'nom': 'Telegram public (' + canal['nom'] + ')', 'famille': 'telegram', 'cotation': canal['cotation']}
-        for requete in reglages.get('requetes', []):
-            avant, pages_vues = None, set()
-            for _ in range(reglages.get('pages_max', 1)):
-                url = 'https://t.me/s/' + canal['canal'] + '?q=' + quote_plus(requete)
-                if avant is not None:
-                    url += '&before=' + str(avant)
-                if url in pages_vues:
-                    break
-                pages_vues.add(url)
-                page = BeautifulSoup(recuperer(url, budget).content, 'html.parser')
-                numeros = []
-                for bloc in page.select('div.tgme_widget_message[data-post]'):
-                    texte = bloc.select_one('.tgme_widget_message_text')
-                    lien = bloc.select_one('a.tgme_widget_message_date')
-                    try:
-                        numero = int(bloc['data-post'].rsplit('/', 1)[1])
-                    except (KeyError, ValueError, IndexError):
-                        continue
-                    numeros.append(numero)
-                    if texte is None or lien is None:
-                        continue
-                    texte = nettoyer(texte.get_text(' ', strip=True))
-                    pays, indices = correspondance_afrique(texte)
-                    correspondances = correspondances_profils(texte, criteres)
-                    if not indices or not correspondances:
-                        continue
-                    date_brute = texte_selection(lien, 'time')
-                    doc = {'url': lien['href'], 'titre': 'Publication publique de ' + canal['nom'],
-                           'texte': texte, 'date': date_archive(date_brute), 'date_brute': date_brute,
-                           'pays_mentions': pays, 'niveau_lecture': 'publication_telegram'}
-                    enrichir_kev(doc, catalogue)
-                    entree = registre.nouvelle_entree(source, doc, correspondances, references, 'signalement_a_verifier')
-                    if entree:
-                        nouvelles.append(entree)
-                        crees += 1
-                    if crees >= CONFIG['plafonds']['telegram_par_canal']:
+    plafond = int(CONFIG['plafonds']['telegram_par_canal'])
+    resultat = {'nom': 'Telegram public', 'famille': 'telegram', 'etat': 'desactive',
+                'examines': 0, 'retenus': 0, 'deja_connus': 0, 'sources': []}
+    if not reglages.get('actif') or plafond <= 0:
+        return resultat
+    if suivi is None:
+        suivi = {}
+    resultat['etat'] = 'aucune_source'
+    maintenant = datetime.now(timezone.utc)
+    limite = maintenant - timedelta(days=int(reglages.get('jours', 365)))
+    requetes = requetes_telegram_afrique()
+    nombre_requetes = max(0, int(reglages.get('requetes_par_execution', 4)))
+    pages_max = max(1, int(reglages.get('pages_max', 2)))
+    etats_canaux = suivi.setdefault('canaux', {})
+    canaux = [c for c in reglages.get('canaux', []) if c.get('actif', True)]
+    debut_canaux = int(suivi.get('rotation_canaux', 0)) % max(1, len(canaux))
+    for rang in range(len(canaux)):
+        canal = canaux[(debut_canaux + rang) % len(canaux)]
+        identifiant = canal['canal']
+        if not re.fullmatch(r'[A-Za-z][A-Za-z0-9_]{4,31}', identifiant):
+            raise ValueError('Nom de canal Telegram invalide : ' + identifiant)
+        suivi['rotation_canaux'] = (debut_canaux + rang + 1) % len(canaux)
+        progression = etats_canaux.setdefault(identifiant, {'rotation_requetes': 0})
+        source = {'nom': 'Telegram public (' + canal['nom'] + ')',
+                  'famille': 'telegram', 'cotation': canal.get('cotation', 'C3')}
+        bilan = {'nom': source['nom'], 'famille': 'telegram', 'etat': 'en_cours',
+                 'pages_lues': 0, 'examines': 0, 'retenus': 0, 'deja_connus': 0,
+                 'dates_ignorees': 0, 'restrictions_tlp': 0, 'erreurs': []}
+        resultat['sources'].append(bilan)
+        depart = int(progression.get('rotation_requetes', 0)) % max(1, len(requetes))
+        selection_requetes = [('', None)]
+        selection_requetes.extend((requetes[(depart + i) % len(requetes)],
+                                   (depart + i + 1) % len(requetes))
+                                  for i in range(min(nombre_requetes, len(requetes))))
+        messages_vus = set()
+        arret_budget = False
+        try:
+            for requete, rotation_suivante in selection_requetes:
+                avant = None
+                for _ in range(pages_max):
+                    budget.verifier()
+                    params = {}
+                    if requete:
+                        params['q'] = requete
+                    if avant is not None:
+                        params['before'] = avant
+                    url = 'https://t.me/s/' + identifiant
+                    if params:
+                        url += '?' + urlencode(params)
+                    reponse = recuperer(url, budget, ['t.me'])
+                    messages, numeros, invalides = lire_page_telegram(reponse.content, identifiant)
+                    bilan['pages_lues'] += 1
+                    bilan['dates_ignorees'] += invalides
+                    for message in messages:
+                        if message['numero'] in messages_vus:
+                            continue
+                        messages_vus.add(message['numero'])
+                        bilan['examines'] += 1
+                        if message['date'] < limite or message['date'] > maintenant + timedelta(minutes=5):
+                            bilan['dates_ignorees'] += 1
+                            continue
+                        texte = message['texte']
+                        if re.search(r'\bTLP\s*:\s*(RED|AMBER|GREEN)\b', texte, flags=re.I):
+                            bilan['restrictions_tlp'] += 1
+                            continue
+                        pays, indices = correspondance_afrique(texte)
+                        correspondances = correspondances_profils(texte, criteres)
+                        if not indices or not correspondances:
+                            continue
+                        doc = {'url': message['url'], 'titre': 'Publication publique de ' + canal['nom'],
+                               'texte': texte, 'date': message['date'].date().isoformat(),
+                               'date_brute': message['date_brute'], 'pays_mentions': pays,
+                               'niveau_lecture': 'publication_telegram', 'page_archive': url}
+                        enrichir_kev(doc, catalogue)
+                        entree = registre.nouvelle_entree(source, doc, correspondances, references,
+                                                          'signalement_a_verifier')
+                        if entree:
+                            exporteur.ajouter([entree])
+                            bilan['retenus'] += 1
+                        else:
+                            bilan['deja_connus'] += 1
+                        if bilan['retenus'] >= plafond:
+                            break
+                    if bilan['retenus'] >= plafond:
                         break
-                exporteur.ajouter(nouvelles)
-                nouvelles = []
-                if crees >= CONFIG['plafonds']['telegram_par_canal']:
+                    if not numeros or (avant is not None and min(numeros) >= avant):
+                        break
+                    if messages and all(m['date'] < limite for m in messages):
+                        break
+                    avant = min(numeros)
+                if rotation_suivante is not None:
+                    progression['rotation_requetes'] = rotation_suivante
+                if bilan['retenus'] >= plafond:
                     break
-                if not numeros or (avant is not None and min(numeros) >= avant):
-                    break
-                avant = min(numeros)
-            if crees >= CONFIG['plafonds']['telegram_par_canal']:
+            bilan['etat'] = 'consulte'
+        except FinBudget:
+            bilan['etat'] = 'budget_atteint'
+            arret_budget = True
+        except (requests.RequestException, ValueError, SourceDifferee) as erreur:
+            bilan['etat'] = 'erreur'
+            bilan['erreurs'].append(type(erreur).__name__ + ' : ' + str(erreur))
+        finally:
+            resultat['examines'] += bilan['examines']
+            resultat['retenus'] += bilan['retenus']
+            resultat['deja_connus'] += bilan['deja_connus']
+            progression['dernier_bilan'] = bilan
+            print(f"{source['nom']} : {bilan['examines']} examinés, {bilan['retenus']} fiches, "
+                  f"{len(bilan['erreurs'])} erreur(s).", flush=True)
+        if arret_budget:
+            resultat['etat'] = 'budget_atteint'
+            return resultat
+    if resultat['sources']:
+        resultat['etat'] = ('consulte' if all(s['etat'] == 'consulte' for s in resultat['sources'])
+                            else 'partiel' if any(s['pages_lues'] for s in resultat['sources']) else 'erreur')
+    return resultat
+
+
+def profils_telecom(profils):
+    return [
+        {'profil': profil['_fichier'], 'secteur': profil['secteur'],
+         'mots': ['connectivite Internet'],
+         'motif': 'Mesure agregee du reseau, pertinente pour le secteur telecommunications.'}
+        for profil in profils
+        if normaliser(profil.get('secteur', '')) in
+        {'telecommunications', 'telecommunication', 'telecom', 'telecoms'}
+    ]
+
+def document_ioda(evenement, source_url, pays_autorises, attribution):
+    """Conserve une observation de mesure sans en déduire une cyberattaque."""
+    if not isinstance(evenement, dict):
+        raise ValueError('Evenement IODA invalide.')
+    lieu = str(evenement.get('location', ''))
+    if not re.fullmatch(r'country/[A-Z]{2}', lieu):
+        return None
+    code = lieu.rsplit('/', 1)[1]
+    if code not in pays_autorises:
+        return None
+    if evenement.get('overlaps_window') is False:
+        return None
+    debut = evenement.get('start')
+    duree = evenement.get('duration')
+    if (isinstance(debut, bool) or not isinstance(debut, (int, float))
+            or not float(debut).is_integer() or debut < 0):
+        raise ValueError('Date de mesure IODA invalide.')
+    if (duree is not None and (isinstance(duree, bool)
+            or not isinstance(duree, (int, float)) or duree < 0
+            or duree != duree or abs(duree) == float('inf'))):
+        raise ValueError('Duree IODA invalide.')
+    signal = str(evenement.get('datasource') or '')
+    methode = str(evenement.get('method') or '')
+    if not signal or not methode:
+        raise ValueError('Signal ou methode IODA absent.')
+    date = datetime.fromtimestamp(debut, timezone.utc).isoformat()
+    nom = nettoyer(evenement.get('location_name') or code)
+    identite = {'lieu': lieu, 'debut': int(debut), 'signal': signal, 'methode': methode}
+    mesure = {
+        'lieu': lieu, 'debut_observe': date, 'signal': signal, 'methode': methode,
+        'duree_retournee_secondes': duree,
+        'fin_confirmee': False,
+        'interpretation': 'Anomalie de connectivite observee. Cause non determinee ; '
+                          'une fin bornee par la requete ne prouve pas un retablissement.',
+        'attribution': attribution,
+    }
+    texte = (
+        f'IODA signale une anomalie de connectivite pour {nom} ({code}), '
+        f'debut observe le {date}, signal {signal}, methode {methode}. '
+        'Il s\'agit d\'une observation a l\'echelle du pays. '
+        'La cause est indeterminee ; aucune cyberattaque ni entreprise touchee n\'est etablie.'
+    )
+    if duree is not None:
+        texte += f' Duree retournee dans la fenetre consultee : {duree:g} secondes ; fin non confirmee.'
+    return {
+        'url': source_url,
+        'cle_document': 'ioda:' + empreinte(identite),
+        'titre': f'IODA : anomalie de connectivite au {nom} ({code})',
+        'texte': texte,
+        'date': None,
+        'date_brute': None,
+        'date_observation': date,
+        'pays_mentions': [code],
+        'niveau': 'pays',
+        'niveau_lecture': 'mesure_agregee_api',
+        'observation_reseau': mesure,
+        'qualification': {'cause': 'indeterminee', 'cyberattaque_confirmee': False,
+                          'portee': 'mesure_agregee_pays',
+                          'date_observation': date,
+                          'date_publication': 'non_communiquee_par_api'},
+        'page_archive': source_url,
+        'iocs': [],
+    }
+
+def collecter_telemetrie(profils, registre, exporteur, budget, references, etat, chemin):
+    source = CONFIG['telemetrie_reseau']
+    resultat = {'nom': source['nom'], 'famille': source['famille'], 'examines': 0,
+                'retenus': 0, 'deja_connus': 0, 'requetes': 0,
+                'consultations_reussies': 0, 'erreurs': []}
+    if not source.get('actif'):
+        resultat['etat'] = 'desactivee'
+        return resultat
+    correspondances = profils_telecom(profils)
+    if not correspondances:
+        resultat['etat'] = 'aucun_profil_telecom'
+        return resultat
+    pays = sorted(CONFIG['pays'])
+    maintenant = int(datetime.now(timezone.utc).timestamp())
+    fin = maintenant - maintenant % 3600
+    suivi = etat.setdefault('telemetrie_reseau', {}).setdefault(source['id'], {})
+    if not suivi.get('lots') or all(lot['termine'] for lot in suivi['lots']):
+        if suivi.get('fin', 0) >= fin:
+            resultat['etat'] = 'fenetre_deja_parcourue'
+            return resultat
+        largeur = source['pays_par_lot']
+        suivi.update({
+            'debut': fin - source['jours'] * 86400, 'fin': fin, 'rotation': 0,
+            'lots': [{'pays': pays[i:i + largeur], 'page': 0, 'termine': False}
+                     for i in range(0, len(pays), largeur)],
+        })
+        ecrire_json(chemin, etat)
+    limites = source['elements_par_page']
+    suivi['dernier_bilan'] = resultat
+    consultes = set()
+    for _ in range(source['pages_max_par_execution']):
+        try:
+            budget.verifier()
+        except FinBudget:
+            resultat['etat'] = 'budget_atteint'
+            ecrire_json(chemin, etat)
+            raise
+        lots = suivi['lots']
+        index = next(((suivi['rotation'] + i) % len(lots) for i in range(len(lots))
+                      if not lots[(suivi['rotation'] + i) % len(lots)]['termine']
+                      and (suivi['rotation'] + i) % len(lots) not in consultes), None)
+        if index is None:
+            break
+        lot = lots[index]
+        suivi['rotation'] = (index + 1) % len(lots)
+        parametres = {'entityType': 'country', 'entityCode': ','.join(lot['pays']),
+                      'from': suivi['debut'], 'until': suivi['fin'],
+                      'limit': limites, 'page': lot['page'],
+                      'includeAlerts': 'false', 'overall': 'false'}
+        url = source['url'] + '?' + urlencode(parametres)
+        try:
+            resultat['requetes'] += 1
+            reponse = recuperer(url, budget, source['hotes_autorises']).json()
+            if (not isinstance(reponse, dict) or reponse.get('error')
+                    or reponse.get('type') != 'outages.events'
+                    or not isinstance(reponse.get('data'), list)):
+                raise ValueError('Reponse IODA non reconnue.')
+            donnees = reponse['data']
+            resultat['examines'] += len(donnees)
+            empreinte_page = empreinte(donnees)
+            if donnees and lot.get('derniere_page') == empreinte_page:
+                raise ValueError('IODA repete la page precedente ; reprise reportee.')
+            documents = [document_ioda(e, url, set(lot['pays']), reponse.get('copyright'))
+                         for e in donnees]
+            resultat['consultations_reussies'] += 1
+            for document in documents:
+                if document is None:
+                    continue
+                entree = registre.nouvelle_entree(source, document, correspondances, references,
+                                                 'anomalie_connectivite_pays')
+                if entree:
+                    exporteur.ajouter([entree])
+                    resultat['retenus'] += 1
+                else:
+                    resultat['deja_connus'] += 1
+            lot['page'] += 1
+            lot['derniere_page'] = empreinte_page
+            lot['termine'] = len(donnees) < limites
+            lot.pop('derniere_erreur', None)
+            if lot['termine']:
+                consultes.add(index)
+            ecrire_json(chemin, etat)
+        except FinBudget:
+            resultat['etat'] = 'budget_atteint'
+            ecrire_json(chemin, etat)
+            raise
+        except (requests.RequestException, ValueError, SourceDifferee) as erreur:
+            message = type(erreur).__name__ + ' : ' + str(erreur)
+            lot['derniere_erreur'] = message
+            resultat['erreurs'].append({'pays': lot['pays'], 'message': message})
+            consultes.add(index)
+            ecrire_json(chemin, etat)
+            if isinstance(erreur, SourceDifferee):
                 break
+    resultat['pays_parcourus'] = sorted(code for lot in suivi['lots'] if lot['termine']
+                                       for code in lot['pays'])
+    resultat['pays_en_attente'] = sorted(code for lot in suivi['lots'] if not lot['termine']
+                                        for code in lot['pays'])
+    resultat['fenetre'] = {'debut': suivi['debut'], 'fin': suivi['fin']}
+    resultat['etat'] = 'succes' if not resultat['pays_en_attente'] else 'partiel_reprise'
+    if not resultat['consultations_reussies'] and resultat['erreurs']:
+        resultat['etat'] = 'erreur'
+    ecrire_json(chemin, etat)
+    return resultat
 
 
 def sources_actives():
@@ -1056,6 +1458,24 @@ def verifier_config():
             raise ValueError('Limite positive obligatoire : collecte.' + cle)
     if CONFIG['collecte']['duree_max_secondes'] > 43200:
         raise ValueError('La durée d’une exécution ne doit pas dépasser douze heures.')
+    for famille in ('flux_cti', 'telegram', 'telemetrie_reseau', 'rss'):
+        part = CONFIG['collecte'].get('parts_veille', {}).get(famille)
+        if not isinstance(part, int) or isinstance(part, bool) or part <= 0:
+            raise ValueError('Part de budget positive obligatoire : ' + famille)
+    for cle in ('flux_cti', 'telegram_par_canal', 'rss_par_flux'):
+        valeur = CONFIG['plafonds'].get(cle)
+        if not isinstance(valeur, int) or isinstance(valeur, bool) or valeur < 0:
+            raise ValueError('Plafond invalide : ' + cle)
+    for nom in ('flux_cti', 'telemetrie_reseau'):
+        source = CONFIG[nom]
+        if source.get('actif', False) and not url_autorisee(source['url'], source['hotes_autorises']):
+            raise ValueError('Source hors domaine autorisé : ' + nom)
+    for cle in ('jours', 'pays_par_lot', 'elements_par_page', 'pages_max_par_execution'):
+        valeur = CONFIG['telemetrie_reseau'].get(cle)
+        if not isinstance(valeur, int) or isinstance(valeur, bool) or valeur <= 0:
+            raise ValueError('Paramètre télémétrie invalide : ' + cle)
+    if CONFIG['flux_cti'].get('actif') and not CONFIG['flux_cti'].get('licence', {}).get('notice'):
+        raise ValueError('Notice de licence du flux CTI absente.')
     for cle in ('elements_par_lot', 'lots_max_par_source', 'recents_par_source', 'revision_complete_jours'):
         if not isinstance(CONFIG['historique'].get(cle), int) or CONFIG['historique'][cle] <= 0:
             raise ValueError('Entier positif obligatoire : historique.' + cle)
@@ -1098,11 +1518,18 @@ def ecrire_bilan(registre, exporteur, etat, bilan, erreurs, budget, raison, raci
     for item in bilan.values():
         item['retenus'] = comptes.get(item['nom'], 0)
         item['resultat'] = item['retenus']
+    familles = bilan_familles(bilan, exporteur.entrees)
     rapport = {'version_collecteur': VERSION, 'date_execution': HORODATAGE, 'raison_arret': raison,
         'elements_uniques_collectes': len(exporteur.entrees),
         'export_fiches': exporteur.chemin.name if exporteur.entrees else None,
         'requetes_http': budget.requetes, 'octets_recus': budget.octets,
         'sources': list(bilan.values()), 'archives': details, 'erreurs': erreurs,
+        'familles': familles,
+        'familles_configurees': sum(f['sources_configurees'] > 0 for f in familles),
+        'familles_consultees': sum(f['sources_consultees'] > 0 for f in familles),
+        'familles_avec_nouvelles_fiches': sum(f['nouvelles_fiches'] > 0 for f in familles),
+        'dark_web': 'non_collecte',
+        'substitution_BF06': CONFIG['diversification']['substitution_BF06'],
         'pays_sans_archive_active': sorted(set(CONFIG['pays']) - actifs),
         'doublons_anciens_a_examiner': registre.doublons_existants,
         'note': 'Le périmètre inclut toute l’Afrique. Une source non intégrée n’est pas une preuve d’absence d’archive. '
@@ -1116,30 +1543,152 @@ def ecrire_bilan(registre, exporteur, etat, bilan, erreurs, budget, raison, raci
             ajouter_au_journal(exporteur.chemin,
                 [(v.get('nom', ''), v.get('retenus', 0)) for v in bilan.values()], len(exporteur.entrees))
     print(f'Bilan : {chemin.relative_to(racine)}', flush=True)
+    print(f"Familles : {rapport['familles_configurees']} configurées, "
+          f"{rapport['familles_consultees']} consultées, "
+          f"{rapport['familles_avec_nouvelles_fiches']} avec de nouvelles fiches.", flush=True)
 
 
 def collecter_recent(profils, registre, exporteur, criteres, catalogue, budget, etat, chemin, bilan, erreurs):
-    try:
-        bilan['indicateurs'] = collecter_indicateurs(profils, registre, exporteur, budget, etat['references_anciennes'])
-    except (requests.RequestException, ValueError, SourceDifferee) as erreur:
-        erreurs.append('OpenPhish : ' + str(erreur))
-    flux = CONFIG['flux_rss']
-    debut = etat.get('rotation_rss', 0) % max(1, len(flux))
-    for i in range(len(flux)):
-        budget.verifier()
-        source = flux[(debut + i) % len(flux)]
-        etat['rotation_rss'] = (debut + i + 1) % len(flux)
+    references = etat['references_anciennes']
+
+    def indicateurs():
+        resultat = collecter_indicateurs(profils, registre, exporteur, budget, references,
+                                         suivi=etat.setdefault('flux_cti', {}))
+        bilan['indicateurs'].update(resultat)
+        print(f"{resultat['nom']} : {resultat['examines']} domaines lus, {resultat['retenus']} nouvelles fiches.", flush=True)
+
+    def telegram():
+        resultat = collecter_telegram(profils, registre, exporteur, criteres, catalogue, budget,
+                                      references, suivi=etat.setdefault('telegram', {}))
+        for source in resultat['sources']:
+            bilan[source['nom']].update(source)
+
+    def telemetrie():
+        suivi = etat.setdefault('telemetrie_reseau', {}).setdefault(CONFIG['telemetrie_reseau']['id'], {})
+        suivi.pop('dernier_bilan', None)
         try:
-            lus, gardes = collecter_rss(source, registre, exporteur, criteres, catalogue, budget, etat['references_anciennes'])
-            bilan[source['nom']] = {'nom': source['nom'], 'examines': lus, 'retenus': gardes}
-            print(f"{source['nom']} : {gardes} nouvelle(s) fiche(s).", flush=True)
-        except (requests.RequestException, ValueError, ET.ParseError, SourceDifferee) as erreur:
-            erreurs.append(source['nom'] + ' : ' + str(erreur))
-        ecrire_json(chemin, etat)
+            resultat = collecter_telemetrie(profils, registre, exporteur, budget, references, etat, chemin)
+            bilan['telemetrie'].update(resultat)
+        finally:
+            dernier = etat.get('telemetrie_reseau', {}).get(CONFIG['telemetrie_reseau']['id'], {}).get('dernier_bilan')
+            if dernier:
+                bilan['telemetrie'].update(dernier)
+
+    def rss():
+        if CONFIG['plafonds']['rss_par_flux'] <= 0:
+            return
+        flux = [s for s in CONFIG['flux_rss'] if s.get('actif', True)]
+        debut = int(etat.get('rotation_rss', 0)) % max(1, len(flux))
+        for i in range(len(flux)):
+            budget.verifier()
+            source = flux[(debut + i) % len(flux)]
+            etat['rotation_rss'] = (debut + i + 1) % len(flux)
+            item = bilan[source['nom']]
+            item['etat'] = 'en_cours'
+            try:
+                lus, gardes = collecter_rss(source, registre, exporteur, criteres, catalogue, budget, references)
+                item.update({'examines': lus, 'retenus': gardes, 'etat': 'consulte', 'consultations_reussies': 1})
+                print(f"{source['nom']} : {gardes} nouvelle(s) fiche(s).", flush=True)
+            except FinBudget:
+                item['etat'] = 'budget_atteint'
+                raise
+            except (requests.RequestException, ValueError, ET.ParseError, SourceDifferee) as erreur:
+                item.update({'etat': 'erreur', 'erreurs': 1, 'derniere_erreur': str(erreur)})
+                erreurs.append(source['nom'] + ' : ' + str(erreur))
+            finally:
+                ecrire_json(chemin, etat)
+
+    groupes = [('flux_cti', indicateurs, 'indicateurs'), ('telegram', telegram, None),
+               ('telemetrie_reseau', telemetrie, 'telemetrie'), ('rss', rss, None)]
+    parts = CONFIG['collecte']['parts_veille']
+    fin, maximum = budget.fin, budget.maximum
     try:
-        collecter_telegram(profils, registre, exporteur, criteres, catalogue, budget, etat['references_anciennes'])
-    except (requests.RequestException, ValueError, SourceDifferee) as erreur:
-        erreurs.append('Telegram : ' + str(erreur))
+        for i, (nom, fonction, cle_bilan) in enumerate(groupes):
+            budget.fin, budget.maximum = fin, maximum
+            budget.verifier()
+            reste_parts = sum(parts[g[0]] for g in groupes[i:])
+            part = parts[nom] / reste_parts
+            budget.fin = min(fin, time.monotonic() + max(0.1, (fin - time.monotonic()) * part))
+            budget.maximum = min(maximum, budget.requetes + max(1, int((maximum - budget.requetes) * part)))
+            if cle_bilan:
+                bilan[cle_bilan]['etat'] = 'en_cours'
+            try:
+                fonction()
+            except FinBudget:
+                if cle_bilan:
+                    bilan[cle_bilan]['etat'] = 'budget_atteint'
+                print(f'{nom} : budget de cette famille atteint ; les autres familles peuvent continuer.', flush=True)
+            except (requests.RequestException, ValueError, SourceDifferee) as erreur:
+                erreurs.append(nom + ' : ' + str(erreur))
+                if cle_bilan:
+                    bilan[cle_bilan].update({'etat': 'erreur', 'erreurs': 1, 'derniere_erreur': str(erreur)})
+                print(f'{nom} : {erreur}', flush=True)
+            finally:
+                ecrire_json(chemin, etat)
+    finally:
+        budget.fin, budget.maximum = fin, maximum
+
+
+def initialiser_bilan(mode):
+    bilan = {}
+
+    def ajouter(cle, nom, famille, actif=True, prevu=True):
+        bilan[cle] = {'nom': nom, 'famille': famille, 'actif': bool(actif),
+                      'etat': 'non_lance' if actif and prevu else 'non_prevu' if actif else 'desactive',
+                      'examines': 0, 'retenus': 0, 'doublons': 0, 'hors_profil': 0,
+                      'erreurs': 0, 'consultations_reussies': 0}
+
+    for source in CONFIG['historique']['sources']:
+        ajouter(source['id'], source['nom'], 'institutionnel', source.get('actif', True), mode != 'recent')
+    for source in CONFIG['flux_rss']:
+        ajouter(source['nom'], source['nom'], source['famille'],
+                source.get('actif', True) and CONFIG['plafonds']['rss_par_flux'] > 0, mode != 'historique')
+    ajouter('indicateurs', CONFIG['flux_cti']['nom'], 'flux_cti',
+            CONFIG['flux_cti'].get('actif', True) and CONFIG['plafonds']['flux_cti'] > 0, mode != 'historique')
+    for canal in CONFIG['telegram'].get('canaux', []):
+        nom = 'Telegram public (' + canal['nom'] + ')'
+        ajouter(nom, nom, 'telegram', CONFIG['telegram'].get('actif', False)
+                and canal.get('actif', True) and CONFIG['plafonds']['telegram_par_canal'] > 0, mode != 'historique')
+    ajouter('telemetrie', CONFIG['telemetrie_reseau']['nom'], 'telemetrie_reseau',
+            CONFIG['telemetrie_reseau'].get('actif', False), mode != 'historique')
+    return bilan
+
+
+def bilan_familles(bilan, entrees):
+    libelles = {'institutionnel': 'Avis institutionnels', 'osint': 'Articles publics OSINT',
+                'flux_cti': 'Flux publics d’indicateurs', 'telegram': 'Telegram public',
+                'telemetrie_reseau': 'Mesures de connectivité Internet'}
+    resultat = []
+    for famille, libelle in libelles.items():
+        sources = [s for s in bilan.values() if s.get('famille') == famille and s.get('actif', True)]
+        consultees = [s for s in sources if s.get('consultations_reussies', 0) > 0
+                      or s.get('pages_lues', 0) > 0
+                      or any(e['source_nom'] == s['nom'] for e in entrees)]
+        echecs = 0
+        for source in sources:
+            valeur = source.get('erreurs', 0)
+            echecs += len(valeur) if isinstance(valeur, list) else int(valeur or 0)
+        resultat.append({'famille': famille, 'libelle': libelle,
+                         'sources_configurees': len(sources), 'sources_consultees': len(consultees),
+                         'nouvelles_fiches': sum(e.get('famille_source') == famille for e in entrees),
+                         'erreurs': echecs})
+    return resultat
+
+
+def afficher_familles():
+    bilan = initialiser_bilan('quotidien')
+    fichiers = sorted((RACINE / 'reports').glob('bilan_collecte_*.json'))
+    dernier = json.loads(fichiers[-1].read_text(encoding='utf-8-sig')) if fichiers else {}
+    details = {f['famille']: f for f in dernier.get('familles', [])}
+    print('Familles préparées ; la consultation réelle dépend du dernier lancement.')
+    for ligne in bilan_familles(bilan, []):
+        famille = ligne['famille']
+        resultat = details.get(famille)
+        suite = (f"{resultat['sources_consultees']} source(s) consultée(s), {resultat['nouvelles_fiches']} fiche(s)"
+                 if resultat else 'pas encore de bilan détaillé')
+        print(f"{famille} : {ligne['sources_configurees']} source(s) configurée(s) ; {suite}")
+    print('Dark web : désactivé. La télémétrie réseau ne valide pas BF-06 sans accord de l’encadrant.')
+    print('InternetDB : enrichissement, pas une famille indépendante.')
 
 
 def _executer_collecte(mode, secondes, requetes):
@@ -1160,7 +1709,7 @@ def _executer_collecte(mode, secondes, requetes):
             etat['sources'][source['id']]['erreurs_documents'] = ancien['erreurs_documents']
         print('Critères des profils modifiés : archives à réexaminer, anciennes fiches conservées.', flush=True)
     etat['signature_profils'] = signature_profils
-    bilan, erreurs, raison, catalogue = {}, [], 'lots_prévus_terminés', {}
+    bilan, erreurs, raison, catalogue = initialiser_bilan(mode), [], 'lots_prévus_terminés', {}
     ecrire_json(chemin, etat)
     print(f'Afrique entière | {len(profils)} profils | {len(sources)} archives actives | '
           f'limite {secondes // 60} min / {requetes} requêtes.', flush=True)
@@ -1260,6 +1809,23 @@ def self_test():
     assert not correspondance_afrique('Papua New Guinea mobile network')[0]
     assert set(correspondance_afrique('South Sudan')[0]) == {'SS'}
     assert correspondances_profils('Ubuntu security advisory', criteres)
+    assert domaine_de_flux('Exemple.co.za.') == 'exemple.co.za'
+    assert domaine_de_flux('https://exemple.co.za/page') is None
+    assert domaine_de_flux('utilisateur@exemple.co.za') is None
+    assert domaine_de_flux('<html>Refus</html>') is None
+    erreur_telegram = {'telegram': {'nom': 'Essai', 'famille': 'telegram',
+                                   'actif': True, 'etat': 'erreur', 'erreurs': 1}}
+    ligne = next(f for f in bilan_familles(erreur_telegram, []) if f['famille'] == 'telegram')
+    assert ligne['sources_consultees'] == 0 and ligne['nouvelles_fiches'] == 0
+    erreur_telegram['telegram'].update({'etat': 'consulte', 'consultations_reussies': 1, 'erreurs': 0})
+    ligne = next(f for f in bilan_familles(erreur_telegram, []) if f['famille'] == 'telegram')
+    assert ligne['sources_consultees'] == 1 and ligne['nouvelles_fiches'] == 0
+    mesure = document_ioda({'location': 'country/NG', 'start': 1798588800,
+                           'duration': 120, 'datasource': 'bgp', 'method': 'median'},
+                          'https://example.com/api', {'NG'}, 'Source de test')
+    assert mesure['date'] is None and mesure['date_brute'] is None
+    assert mesure['qualification']['cyberattaque_confirmee'] is False
+    assert mesure['observation_reseau']['fin_confirmee'] is False
     etat = {'version': 1, 'sources': {
         'BJ': {'url': 'https://csirt.bj/category/alertes-et-avis/page/4/', 'offset': 0, 'lots_traites': 3, 'termine': False},
         'MA': {'url': 'https://www.dgssi.gov.ma/fr/bulletins/', 'offset': 60, 'lots_traites': 3, 'termine': True}}}
@@ -1288,9 +1854,10 @@ def self_test():
         pass
     else:
         raise AssertionError('La limite de requêtes ne fonctionne pas.')
-    print('TEST LOCAL RÉUSSI — aucun accès réseau ; essais de reprise et déduplication en dossier temporaire.')
+    print('TEST LOCAL RÉUSSI — sans réseau ; reprise, déduplication, indicateurs et bilan des familles.')
     print(f'{len(profils)} profils | {len(sources_actives())} archives actives | Afrique entière')
     print('Sans option : veille récente + historique ; --historique : archives seulement.')
+    print('Cinq familles préparées ; --familles affiche leurs résultats réels. Dark web désactivé.')
 
 
 def main(mode, secondes, requetes):
@@ -1308,8 +1875,8 @@ def main(mode, secondes, requetes):
             if processus.is_alive():
                 processus.kill()
                 processus.join(5)
-            print('Arrêt contrôlé : durée maximale ou interruption. Les lots validés et le checkpoint sont conservés.')
-            return
+            print('Arrêt du processus : durée dépassée ou interruption. Les lots validés sont conservés ; bilan final non garanti.')
+            raise SystemExit(2)
         if processus.exitcode:
             raise SystemExit(processus.exitcode)
 
@@ -1321,6 +1888,7 @@ def point_entree():
     actions.add_argument('--historique', action='store_true', help='Archives seules, reprise du checkpoint.')
     actions.add_argument('--sans-historique', action='store_true', help='Veille récente seulement.')
     actions.add_argument('--etat', action='store_true', help='Afficher la progression, sans réseau.')
+    actions.add_argument('--familles', action='store_true', help='Afficher les familles préparées et le dernier bilan, sans réseau.')
     actions.add_argument('--audit', action='store_true', help='Contrôler les exports existants, sans les modifier.')
     actions.add_argument('--installer-tache', action='store_true')
     actions.add_argument('--supprimer-tache', action='store_true')
@@ -1332,6 +1900,8 @@ def point_entree():
         self_test()
     elif args.etat:
         afficher_etat()
+    elif args.familles:
+        afficher_familles()
     elif args.audit:
         registre = Registre()
         print(f'{len(registre.ids)} identifiants réservés ; {len(registre.doublons_existants)} doublon(s) exact(s) repéré(s).')

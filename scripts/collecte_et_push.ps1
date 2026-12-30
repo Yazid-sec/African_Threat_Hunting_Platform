@@ -112,34 +112,80 @@ function Est-EtatLocal([string]$Chemin) {
     return $Chemin -in @('reports/collecte_historique_checkpoint.json', '.collecte_cti.lock')
 }
 
-function Lire-Json([string]$Chemin) {
-    ConvertFrom-Json -InputObject ([IO.File]::ReadAllText($Chemin, [Text.Encoding]::UTF8))
+function Lire-ContenuProjet([string]$Chemin, [string]$Revision = '') {
+    if ($Revision) {
+        return Lire-Git @('show', ('{0}:{1}' -f $Revision, $Chemin))
+    }
+    $absolu = if ([IO.Path]::IsPathRooted($Chemin)) { $Chemin } else { Join-Path $Racine $Chemin }
+    return [IO.File]::ReadAllText($absolu, [Text.Encoding]::UTF8)
 }
 
-function Verifier-Export([string]$Chemin) {
-    $texte = [IO.File]::ReadAllText($Chemin, [Text.Encoding]::UTF8)
-    if ($texte.TrimStart().StartsWith('[')) { $fiches = @(ConvertFrom-Json -InputObject $texte) }
-    else {
-        $objet = ConvertFrom-Json -InputObject $texte
-        if (-not $objet.PSObject.Properties['renseignements']) { throw "Format d'export inconnu : $Chemin" }
-        $fiches = @($objet.renseignements)
+function Lire-Json([string]$Chemin, [string]$Revision = '') {
+    ConvertFrom-Json -InputObject (Lire-ContenuProjet $Chemin $Revision)
+}
+
+function Lire-Fiches([string]$Chemin, [string]$Revision = '') {
+    $texte = Lire-ContenuProjet $Chemin $Revision
+    if ($texte.TrimStart().StartsWith('[')) { return @(ConvertFrom-Json -InputObject $texte) }
+    $objet = ConvertFrom-Json -InputObject $texte
+    if (-not $objet.PSObject.Properties['renseignements']) { throw "Format d'export inconnu : $Chemin" }
+    return @($objet.renseignements)
+}
+
+function Verifier-Preuve($Fiche, [string]$Revision = '') {
+    if ($Fiche.tlp -cne 'TLP:CLEAR') {
+        throw "La fiche $($Fiche.id) n'est pas TLP:CLEAR. Elle reste locale."
     }
-    foreach ($fiche in $fiches) {
-        if (-not $fiche.id -or -not $fiche.empreinte_sha256 -or $fiche.capture -notmatch '^captures/collecte/[^/\\]+\.json$') {
-            throw "Fiche ou chemin de preuve incomplet dans $Chemin."
-        }
-        $preuve = Lire-Json (Join-Path $Racine $fiche.capture)
-        if ($preuve.id -ne $fiche.id -or $preuve.empreinte_sha256 -ne $fiche.empreinte_sha256) {
-            throw "Preuve incoherente pour $($fiche.id). Les donnees restent locales."
-        }
+    if (-not $Fiche.id -or $Fiche.empreinte_sha256 -notmatch '^[a-fA-F0-9]{64}$' -or $Fiche.capture -notmatch '^captures/collecte/[^/\\]+\.json$') {
+        throw 'Fiche ou chemin de preuve incomplet.'
     }
+    $preuve = Lire-Json $Fiche.capture $Revision
+    if ($preuve.id -cne $Fiche.id -or $preuve.empreinte_sha256 -cne $Fiche.empreinte_sha256) {
+        throw "Preuve incoherente pour $($Fiche.id). Les donnees restent locales."
+    }
+    if ($preuve.PSObject.Properties['tlp'] -and $preuve.tlp -cne 'TLP:CLEAR') {
+        throw "La preuve $($Fiche.capture) n'est pas TLP:CLEAR. Elle reste locale."
+    }
+}
+
+function Verifier-Export([string]$Chemin, [string]$Revision = '') {
+    $fiches = @(Lire-Fiches $Chemin $Revision)
+    foreach ($fiche in $fiches) { Verifier-Preuve $fiche $Revision }
     return $fiches.Count
 }
 
-function Verifier-Fichiers([string[]]$Chemins) {
+function Verifier-Fichiers([string[]]$Chemins, [string]$Revision = '') {
+    $captures = @($Chemins | Where-Object { $_ -like 'captures/collecte/*' })
+    $liens = [Collections.Generic.Dictionary[string,object]]::new([StringComparer]::Ordinal)
     foreach ($chemin in $Chemins) {
-        if ($chemin -like 'exports/*') { [void](Verifier-Export (Join-Path $Racine $chemin)) }
-        elseif ($chemin -like '*.json') { [void](Lire-Json (Join-Path $Racine $chemin)) }
+        if ($chemin -like 'exports/*') { [void](Verifier-Export $chemin $Revision) }
+        elseif ($chemin -like '*.json') { [void](Lire-Json $chemin $Revision) }
+    }
+    if ($captures.Count -eq 0) { return }
+    if ($Revision) {
+        $exports = @(Chemins-Git @('ls-tree', '-r', '--name-only', '-z', $Revision, '--', 'exports/'))
+    }
+    else {
+        $exports = @(Chemins-Git @('ls-files', '-z', '--', 'exports/')) + @($Chemins | Where-Object { $_ -like 'exports/*' })
+    }
+    $exports = @($exports | Where-Object { Est-Publiable $_ } | Sort-Object -Unique)
+    foreach ($export in $exports) {
+        foreach ($fiche in @(Lire-Fiches $export $Revision)) {
+            if ($fiche.capture -notin $captures) { continue }
+            Verifier-Preuve $fiche $Revision
+            if ($liens.ContainsKey($fiche.capture)) {
+                $precedente = $liens[$fiche.capture]
+                if ($precedente.id -cne $fiche.id -or $precedente.empreinte_sha256 -cne $fiche.empreinte_sha256) {
+                    throw "Deux fiches incompatibles utilisent la preuve $($fiche.capture)."
+                }
+            }
+            $liens[$fiche.capture] = $fiche
+        }
+    }
+    foreach ($capture in $captures) {
+        if (-not $liens.ContainsKey($capture)) {
+            throw "Preuve sans fiche TLP:CLEAR associee : $capture. Elle reste locale."
+        }
     }
 }
 
@@ -187,6 +233,7 @@ function Verifier-CommitsSortants([string]$Base, [string]$Sommet) {
         if ($interdits.Count -gt 0 -or $supprimes.Count -gt 0) {
             throw 'Un commit local contient du code, des reglages ou des suppressions. Publier ce commit manuellement.'
         }
+        Verifier-Fichiers $chemins $commit
     }
 }
 
@@ -380,27 +427,17 @@ function Installer-Tache {
     if ($premiereExecution -le (Get-Date)) { $premiereExecution = $premiereExecution.AddDays(1) }
     $declencheur = New-ScheduledTaskTrigger -Daily -At $premiereExecution
     $reglages = New-ScheduledTaskSettingsSet -Compatibility Win8 -MultipleInstances IgnoreNew -StartWhenAvailable -WakeToRun -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -RunOnlyIfNetworkAvailable -ExecutionTimeLimit (New-TimeSpan -Minutes ($Minutes + 15))
-    $principal = New-ScheduledTaskPrincipal -UserId $compte -LogonType Password -RunLevel Limited
-    $definition = New-ScheduledTask -Action $action -Trigger $declencheur -Settings $reglages -Principal $principal -Description 'Collecte CTI et publication des donnees sur la branche configuree.'
-    $identifiants = $null
+    $principal = New-ScheduledTaskPrincipal -UserId $compte -LogonType Interactive -RunLevel Limited
+    $definition = New-ScheduledTask -Action $action -Trigger $declencheur -Settings $reglages -Principal $principal -Description 'Collecte CTI quotidienne en session ouverte et publication des donnees TLP:CLEAR sur la branche configuree.'
     try {
-        $identifiants = Get-Credential -UserName $compte -Message 'Mot de passe du compte Windows, pas le code PIN. Saisie locale uniquement.'
-        if (-not $identifiants) { throw 'Installation annulee.' }
-        $sidSaisi = Resoudre-SidCompte -Nom $identifiants.UserName -CompteCourant $compte -SidCourant $sid.Value
-        if ($sidSaisi -ne $sid.Value) { throw "Le compte saisi doit rester '$compte'." }
-        if ($identifiants.Password.Length -eq 0) { throw 'Un mot de passe de compte est requis pour cette execution session fermee.' }
-        try {
-            Register-ScheduledTask -TaskName $NomTache -TaskPath '\' -InputObject $definition -User $compte -Password ($identifiants.GetNetworkCredential().Password) -Force | Out-Null
-        }
-        catch {
-            $code = '0x{0:X8}' -f $_.Exception.HResult
-            throw "Windows a refuse l'enregistrement ($code) : $($_.Exception.Message). En cas d'acces refuse, relancer PowerShell en administrateur avec ce meme compte. Sauvegarde : $sauvegarde"
-        }
+        Register-ScheduledTask -TaskName $NomTache -TaskPath '\' -InputObject $definition -Force | Out-Null
     }
-    finally {
-        if ($identifiants) { $identifiants.Password.Dispose(); $identifiants = $null }
+    catch {
+        $code = '0x{0:X8}' -f $_.Exception.HResult
+        throw "Windows a refuse l'enregistrement ($code) : $($_.Exception.Message). Definition precedente sauvegardee : $sauvegarde"
     }
-    Ecrire-Log "Tache enregistree pour $compte a $Heure, selon l'horloge Windows."
+    Ecrire-Log "Tache enregistree pour $compte a $Heure, selon l'horloge Windows, session ouverte. Aucun mot de passe enregistre."
+    Ecrire-Log 'Le reveil est demande a Windows, selon les capacites du PC. Un PC completement eteint ne peut pas executer la collecte.'
     Afficher-Tache
 }
 
