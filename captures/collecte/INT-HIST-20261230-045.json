@@ -1,0 +1,43 @@
+{
+  "id": "INT-HIST-20261230-045",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-f5-et-cisco-les-pare-feu-perimetriques-exposes/",
+  "date_collecte": "2026-12-30T00:56:16+01:00",
+  "empreinte_sha256": "59e08335f5884c7bb9b7d84a24474bf026cbb1f5f7dfc4e22d657a47c9f1cb64",
+  "empreinte_contenu": "249c3f923bb6e845de1975b13896c5dd9601b29ccaee9aed3e47ed1f052eb1fb",
+  "resume_sanitise": "[CRITIQUE] F5 et Cisco : les pare-feu périmétriques exposés. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans F5 et Cisco. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif à appliquer. 2 d’e",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/2/",
+    "date_publication_source": "December 14, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-131530": {
+        "date_ajout": "2026-12-09",
+        "fournisseur": "Cisco",
+        "produit": "Secure Email Gateway",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-144435": {
+        "date_ajout": "2026-12-09",
+        "fournisseur": "F5",
+        "produit": "AI Guardrails and Red Team",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

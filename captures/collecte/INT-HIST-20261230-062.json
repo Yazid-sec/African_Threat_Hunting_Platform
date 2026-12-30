@@ -1,0 +1,38 @@
+{
+  "id": "INT-HIST-20261230-062",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-activement-exploitee-affectant-cisco-secure-firewall-adaptive-0",
+  "date_collecte": "2026-12-30T00:59:28+01:00",
+  "empreinte_sha256": "f9d1a2a4ee22c42b87d81cf55143c0911814765f1833405b45fd995e0e09dd83",
+  "empreinte_contenu": "8c8eddf84c07db427822ccd6d97f578e487996442c42cf5f6a09c2d6648a1fbf",
+  "resume_sanitise": "Vulnérabilité critique activement exploitée affectant Cisco Secure Firewall Adaptive Security Appliance et Secure Firewall Threat Defense Software. Titre Vulnérabilité critique activement exploitée affectant Cisco Secure Firewall Adaptive Security Appliance et Secure Firewall Threat Defense Software Numéro de Référence Numéro de Référence 72911712/26 Date de publication Date de publication 17 décembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèm",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "17 décembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access",
+          "ssl vpn",
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-131524": {
+        "date_ajout": "2026-12-16",
+        "fournisseur": "Cisco",
+        "produit": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-014",
+  "source_nom": "CERT-GH / CSA - Alerts",
+  "source_url": "https://www.csa.gov.gh/cert-gh-alert38.php",
+  "date_collecte": "2026-12-30T00:53:03+01:00",
+  "empreinte_sha256": "f4535a35acc3fc54558225fcfb821ca83472aab982122de64608e960ba604670",
+  "empreinte_contenu": "3a4680ca57e85504f47b581637bdf45fd332b5367e9d1fabff82cbd4ff8f426e",
+  "resume_sanitise": "Surge in Online Blackmail/Sextortion Cases. Background The Cyber Security Authority (CSA) has reported an increase in financial losses linked to online blackmail and sextortion. The CSA recorded 155 reported cases between January and April 2024, with associated losses of GH¢103,663. An updated analysis covering January to April 2025 indicates a slight increase in reported cases but a significant rise in financial losses, reaching GH¢499,044. The data points to increasingly sophisticated methods ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.csa.gov.gh/cert-gh-alerts",
+    "date_publication_source": "2 May 2025",
+    "classification_geographique": "avis_national",
+    "pays_source": "GH",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

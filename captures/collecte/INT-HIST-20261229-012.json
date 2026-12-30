@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-012",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-activement-exploitee-affectant-cisco-secure-firewall-adaptive",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "0d9abf99a16f1da0d978f98bccaa23090828814b7acffc1e51bd6085f937c7bc",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : VulnÃ©rabilitÃ© critique activement exploitÃ©e affectant Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software Remote Access SSL VPN. 12/08/2026 VulnÃ©rabilitÃ© critique activement exploitÃ©e affectant Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software Remote Access SSL VPN",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2026-08-12",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

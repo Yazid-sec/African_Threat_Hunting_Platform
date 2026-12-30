@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-073",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/DoqkpKA",
+  "date_collecte": "2026-12-30T01:00:17+01:00",
+  "empreinte_sha256": "7bdd8d63e6b03c7c5d4ad059b852b753d38450cf560b76eb10edce4408bedd82",
+  "empreinte_contenu": "0514eaac7aabbaca6e1e1383aacbef477535b7f7eb86c8e4e1e258e1846addc4",
+  "resume_sanitise": "Vulnérabilité critique dans cPanel & WHM. Autorité Nationale de Cybersécurité 03-05-2026 BULLETIN D'ALERTES Object Vulnérabilité critique dans cPanel & WHM Réference 1464 Date de Publication 2026-05-03 Sévérité Critique IMPACT : • Exécution de code arbitraire (à distance) • Élévation de privilèges • Contournement de la politique de sécurité • Atteinte à la confidentialité des données • Atteinte à l'intégrité des données SYSTÉME AFFECTÉ : • cPanel & WHM toutes versions supérieures à 11.40 jusqu'à",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "03-05-2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-41940": {
+        "date_ajout": "2026-04-30",
+        "fournisseur": "WebPros",
+        "produit": "cPanel & WHM and WP2 (WordPress Squared)",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

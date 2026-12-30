@@ -1,0 +1,202 @@
+[
+  {
+    "id": "INT-HIST-20261230-001",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "bjCSIRT — Alertes et avis",
+    "source_url": "https://csirt.bj/multiples-vulnerabilites-affectant-les-produits-vmware-4/",
+    "capture": "captures/collecte/INT-HIST-20261230-001.json",
+    "date_collecte": "2026-12-30T00:39:58+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Multiples vulnérabilités affectant les produits VMware. Origine : bjCSIRT Numéro : 2026/ALERTE/151 APERÇU : Multiples vulnérabilités de sévérité critique et élevée affectant VMware vCenter Server, VMware ESX, VMware Workstation et VMware Fusion permettraient à un acteur malveillant de contourner l’authentification, d’exécuter du code arbitraire et d’élever ses privilèges sur les systèmes affectés. DESCRIPTION : VMware vCenter Server est l’utilitaire de gestion centralisée de l’infrastructure VMw",
+    "titre": "Multiples vulnérabilités affectant les produits VMware",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "telco"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telco"
+        ]
+      }
+    ],
+    "cle_document": "https://csirt.bj/multiples-vulnerabilites-affectant-les-produits-vmware-4/",
+    "empreinte_contenu": "a4dae0cef2facf6bf87d37a957323d78d2530c821fbfdfb70116a2871aa5256b",
+    "date_publication": "2026-11-25",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "BJ",
+    "vulnerabilites": [
+      "CVE-2026-123890",
+      "CVE-2026-123903",
+      "CVE-2026-123904",
+      "CVE-2026-123912",
+      "CVE-2026-123913"
+    ],
+    "empreinte_sha256": "667c2ef897957db2f02241ebdeff8710c22f174d68ffeccc76d59efbf7f8f40e"
+  },
+  {
+    "id": "INT-HIST-20261230-002",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-sonicwall-contournement-dauthentification-3-failles-deja-exploitees/",
+    "capture": "captures/collecte/INT-HIST-20261230-002.json",
+    "date_collecte": "2026-12-30T00:40:07+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] SonicWall : contournement d’authentification, 3 failles déjà exploitées. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans SonicWall et D-Link. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité ",
+    "titre": "[CRITIQUE] SonicWall : contournement d’authentification, 3 failles déjà exploitées",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-sonicwall-contournement-dauthentification-3-failles-deja-exploitees/",
+    "empreinte_contenu": "ae35e7f1560a9e62a0976e976e34c48bcb8ad5c6d6d76a0861767b856bc97e62",
+    "date_publication": "2026-12-29",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-139968",
+      "CVE-2026-152654",
+      "CVE-2026-155261",
+      "CVE-2026-158539",
+      "CVE-2026-158540"
+    ],
+    "empreinte_sha256": "eb5044dabb296155b6f82ae67e6d73d0304ef592f8486a4dc22dc9a02c339702"
+  },
+  {
+    "id": "INT-HIST-20261230-003",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-3-failles-deja-exploitees-cisco-et-windows-en-premiere-ligne/",
+    "capture": "captures/collecte/INT-HIST-20261230-003.json",
+    "date_collecte": "2026-12-30T00:40:08+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] 3 failles déjà exploitées : Cisco et Windows en première ligne. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans Cisco et Windows. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif",
+    "titre": "[CRITIQUE] 3 failles déjà exploitées : Cisco et Windows en première ligne",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-3-failles-deja-exploitees-cisco-et-windows-en-premiere-ligne/",
+    "empreinte_contenu": "f61703f04750a27f3f38ce1b35eb7eaedd27e2c87456830972f55dc9a356dcbe",
+    "date_publication": "2026-12-28",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2025-29927",
+      "CVE-2026-131524",
+      "CVE-2026-145705",
+      "CVE-2026-156911",
+      "CVE-2026-157089"
+    ],
+    "empreinte_sha256": "75a9fef65c76c017cc2f8bea71fd63ed10748b80cb8b1a7891d30b211582e0f8"
+  },
+  {
+    "id": "INT-HIST-20261230-004",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-campagnes-actives-contre-f5-et-fortinet/",
+    "capture": "captures/collecte/INT-HIST-20261230-004.json",
+    "date_collecte": "2026-12-30T00:40:09+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Campagnes actives contre F5 et Fortinet. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans F5 et Fortinet. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif à appliquer. 3 d’entre e",
+    "titre": "[CRITIQUE] Campagnes actives contre F5 et Fortinet",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-campagnes-actives-contre-f5-et-fortinet/",
+    "empreinte_contenu": "7c4f44f417b262f8561855620cb28b27e982ff843f96446d64493af8d66942c3",
+    "date_publication": "2026-12-26",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-142383",
+      "CVE-2026-144980",
+      "CVE-2026-156281",
+      "CVE-2026-156354",
+      "CVE-2026-41225"
+    ],
+    "empreinte_sha256": "075ecf0496a7eda3de2b150c33acb2ba3dfe3923ced70b744209395ac22fb53b"
+  }
+]

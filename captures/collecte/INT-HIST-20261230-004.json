@@ -1,0 +1,50 @@
+{
+  "id": "INT-HIST-20261230-004",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-campagnes-actives-contre-f5-et-fortinet/",
+  "date_collecte": "2026-12-30T00:40:09+01:00",
+  "empreinte_sha256": "075ecf0496a7eda3de2b150c33acb2ba3dfe3923ced70b744209395ac22fb53b",
+  "empreinte_contenu": "7c4f44f417b262f8561855620cb28b27e982ff843f96446d64493af8d66942c3",
+  "resume_sanitise": "[CRITIQUE] Campagnes actives contre F5 et Fortinet. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans F5 et Fortinet. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif à appliquer. 3 d’entre e",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/",
+    "date_publication_source": "December 26, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-142383": {
+        "date_ajout": "2026-12-16",
+        "fournisseur": "Fortinet",
+        "produit": "FortiWeb",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-144980": {
+        "date_ajout": "2026-12-23",
+        "fournisseur": "Six Apart",
+        "produit": "Movable Type",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-41225": {
+        "date_ajout": "2026-12-16",
+        "fournisseur": "F5",
+        "produit": "BIG-IP",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

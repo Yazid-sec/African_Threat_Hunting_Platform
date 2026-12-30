@@ -1,0 +1,37 @@
+{
+  "id": "INT-HIST-20261230-052",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-plusieurs-plugins-wordpress-0",
+  "date_collecte": "2026-12-30T00:57:43+01:00",
+  "empreinte_sha256": "8a9206f36e3526b3a8417baa664abf4fa166b9a68859f1a62ee40075b3f5e102",
+  "empreinte_contenu": "630e5d8b5de6f8b25e1bda66e8f2225b357b6db7997cf944e79ce6db80d36795",
+  "resume_sanitise": "Vulnérabilités affectant plusieurs plugins WordPress. Titre Vulnérabilités affectant plusieurs plugins WordPress Numéro de Référence Numéro de Référence 73061812/26 Date de publication Date de publication 18 décembre 2026 Niveau de Risque Niveau de Risque Important Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés Plugin « Testimonial » versions antérieures ou égales à 3.0.4 Plugin « Checkout Field Manager (Checkout Manager) for WooCommerce » versions antérieures ou é",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "18 décembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "ERP",
+          "erp"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "sms",
+          "subscriber"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

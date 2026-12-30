@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-061",
+  "source_nom": "CERT-GH / CSA - Alerts",
+  "source_url": "https://www.csa.gov.gh/cert-gh-alert1.php",
+  "date_collecte": "2026-12-30T00:59:05+01:00",
+  "empreinte_sha256": "246a38aa57dec74f02b6272125f68cafe3d52ee75f8f21b3c500ddab54623662",
+  "empreinte_contenu": "ee72266bc2bec9eb75b3ef7cde49db9fd10458940d41a948886ca9e177d7c93e",
+  "resume_sanitise": "Android malware harvesting banking credential. Background A new Android banking trojan (Xenomorph) with over 50,000 installations has been observed distributed via the official Google Play Store to harvest sensitive information, especially financial information of its users. The malware masquerades itself as a legitimate productivity application such as “Fast Cleaner”, a generic performance-boosting app ostensibly meant to clear junk, increase device speed and optimize battery life to trick unaw",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.csa.gov.gh/cert-gh-alertspage2",
+    "date_publication_source": "23 February 2022",
+    "classification_geographique": "avis_national",
+    "pays_source": "GH",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "sms"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

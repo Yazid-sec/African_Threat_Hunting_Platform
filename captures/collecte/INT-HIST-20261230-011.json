@@ -1,0 +1,29 @@
+{
+  "id": "INT-HIST-20261230-011",
+  "source_nom": "CERT-GH / CSA - Alerts",
+  "source_url": "https://www.csa.gov.gh/cert-gh-alert44.php",
+  "date_collecte": "2026-12-30T00:52:51+01:00",
+  "empreinte_sha256": "f9cb89216d3a917bf78baa8ebb2d8b6681b554e05bc472649a23fcfab1ba543a",
+  "empreinte_contenu": "e5d3ab037fdc59fb7437bcf9d07b7f187da9089b8f935cb6f940b0618c044914",
+  "resume_sanitise": "Fraudulent Online Business Impersonation Schemes. Background The Cyber Security Authority (CSA) has noted a growing trend of fraudsters impersonating legitimate businesses by creating fake listings on search engines and online map services. Victims who interact with these fraudulent listings are subsequently socially engineered to part with funds or disclose sensitive personal and financial information. From January 1 to April 26, 2026, the CSA received fifty-four (54) such cases, which have res",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.csa.gov.gh/cert-gh-alerts",
+    "date_publication_source": "30 April 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "GH",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money",
+          "mobile network"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

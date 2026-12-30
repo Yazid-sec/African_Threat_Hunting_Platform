@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-010",
+  "source_nom": "CERT-GH / CSA - Alerts",
+  "source_url": "https://www.csa.gov.gh/cert-gh-alert45.php",
+  "date_collecte": "2026-12-30T00:52:50+01:00",
+  "empreinte_sha256": "afee1d1ac2a1101eda38766ff6b2a3e236e60c05d70f7a66386d39dde986193d",
+  "empreinte_contenu": "324ea7084680304cd46a044f5cc0f18a4d973fb1106a8f55424133fa886774f1",
+  "resume_sanitise": "Fraudulent Online Investment Schemes. Background The Cyber Security Authority (CSA) has noted a surge in fraudulent online investment schemes operating under various aliases or pseudonyms. These scammers lure victims with promises of high returns on investments and primarily use social media for advertisements and mobile money for transactions. In the first six (6) months of 2026, the CSA recorded 352 of such cases, amounting to a total financial loss of GHS 3,429,447 Modus Operandi In their bid",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.csa.gov.gh/cert-gh-alerts",
+    "date_publication_source": "06 July 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "GH",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

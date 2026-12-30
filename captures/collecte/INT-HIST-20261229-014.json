@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-014",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-le-noyau-dubuntu-4",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "9eb1b6f9747dd90840f116efbe252bee2accad1904235ec86129887e28e00ae7",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : VulnÃ©rabilitÃ©s affectant le noyau dâUbuntu. 21/07/2026 VulnÃ©rabilitÃ©s affectant le noyau dâUbuntu",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2026-07-21",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

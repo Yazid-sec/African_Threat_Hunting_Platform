@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-028",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-dans-hewlett-packard-enterprise-hpe-telco-service-orchestrator",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "b1ac086d29a29e6b784300fdf1a4d30227042a8541208753d351a491c4e3ebc4",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : VulnÃ©rabilitÃ© dans Hewlett Packard Enterprise (HPE) Telco Service Orchestrator. 17/03/2026 VulnÃ©rabilitÃ© dans Hewlett Packard Enterprise (HPE) Telco Service Orchestrator",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2026-03-17",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

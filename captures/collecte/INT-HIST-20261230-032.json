@@ -1,0 +1,38 @@
+{
+  "id": "INT-HIST-20261230-032",
+  "source_nom": "Uganda National CERT - Advisories",
+  "source_url": "https://www.cert.ug/cisco-asa-and-ftd-vpn-flaw-gives-attackers-root-and-has-been-exploited-november-cve-2026-131524",
+  "date_collecte": "2026-12-30T00:55:03+01:00",
+  "empreinte_sha256": "2e9f68bb1e1dce09aaafb447f73c81e8912b6cef652b45e796b2a736afeba389",
+  "empreinte_contenu": "00c1cd1072c25db5b40a46d4f41843b0429257eae417bf99e346500d87986b64",
+  "resume_sanitise": "Cisco ASA and FTD VPN Flaw Gives Attackers Root and Has Been Exploited Since November (CVE-2026-131524). Scope: Cisco Secure Firewall ASA and FTD software with SSL VPN enabled, or IKEv2 remote access VPN with client services enabled. Secure FMC is not affected. Severity: Red On December 16, Cisco published an advisory for CVE-2026-131524, rated 10.0. It is a heap buffer overflow in the VPN web server that lets an unauthenticated remote attacker run code as root or crash the device. Cisco says it",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.cert.ug/Advisory?page=1",
+    "date_publication_source": "17 December 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "UG",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access",
+          "ssl vpn",
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-131524": {
+        "date_ajout": "2026-12-16",
+        "fournisseur": "Cisco",
+        "produit": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

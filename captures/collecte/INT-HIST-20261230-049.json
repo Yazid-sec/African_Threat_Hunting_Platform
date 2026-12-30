@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-049",
+  "source_nom": "Uganda National CERT - Advisories",
+  "source_url": "https://www.cert.ug/f5-big-ip-apm-remote-code-execution-flaw-listed-exploited-cve-2026-145717",
+  "date_collecte": "2026-12-30T00:57:11+01:00",
+  "empreinte_sha256": "6c5284932b8ed442247fd9aa537dc387904702870b57855d55fdea9fc78a04be",
+  "empreinte_contenu": "b31702c762f4128f992612101ee4a9572967b0950ae5718f6aed7cd3b2a3acb0",
+  "resume_sanitise": "F5 BIG-IP APM Remote Code Execution Flaw Listed as Exploited (CVE-2026-145717). Scope: BIG-IP APM 21.1.0, 17.5.x and 17.1.x with a Virtual Desktop Infrastructure (VDI) profile configured Severity: Red CVE-2026-145717 lets an unauthenticated remote attacker run code inside BIG-IP's Traffic Management Microkernel when APM is provisioned with a VDI profile. It is rated 9.8 under CVSS 3.1 and 9.3 under 4.0. F5 published fixes on December 9 under advisory K000163963, and CISA added the flaw to its Kn",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.cert.ug/Advisory?page=2",
+    "date_publication_source": "10 December 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "UG",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-145717": {
+        "date_ajout": "2026-12-09",
+        "fournisseur": "F5",
+        "produit": "BIG-IP APM",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

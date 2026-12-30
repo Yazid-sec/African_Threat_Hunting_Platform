@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-044",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-nouvelles-failles-critiques-les-applications-metier-sous-pression-5/",
+  "date_collecte": "2026-12-30T00:56:15+01:00",
+  "empreinte_sha256": "66f5826b9a420df31d5130e47aa0bf549d0f8d989adac09ca65aa66ccbe0ac58",
+  "empreinte_contenu": "a21541f5a6879652288d3e1ff3b0c155f8e95f1217c880334b445cd257666837",
+  "resume_sanitise": "[CRITIQUE] WAVLINK et Incus : les accès distants des entreprises exposés. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans WAVLINK et Incus. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/2/",
+    "date_publication_source": "December 15, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

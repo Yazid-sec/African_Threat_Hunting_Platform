@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-038",
+  "source_nom": "CERT-GH / CSA - Alerts",
+  "source_url": "https://www.csa.gov.gh/cert-gh-alert21.php",
+  "date_collecte": "2026-12-30T00:55:12+01:00",
+  "empreinte_sha256": "8b54612941ccfe39a60a5f2c925a0844f5b19f61edea813ad4258be847b396ba",
+  "empreinte_contenu": "1195036b7dd861aaf8acb5e7d7b408da47fb27e2837c345b4f26ea131f1c2472",
+  "resume_sanitise": "WhatsApp Account Takeover. Background The Cyber Security Authority (CSA) has noticed an increase in incidents of individuals falling victim to social engineering and unwittingly sharing their WhatsApp verification codes with malicious actors, leading to unauthorised access and account takeover. At least 64 such reports have been recorded starting in April this year. Modus Operandi Malicious actors after compromising an existing WhatsApp group begin to target members of groups that the initial vi",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.csa.gov.gh/cert-gh-alerts",
+    "date_publication_source": "31 October 2023",
+    "classification_geographique": "avis_national",
+    "pays_source": "GH",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

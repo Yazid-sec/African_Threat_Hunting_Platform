@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-051",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-des-produits-de-vmware-0",
+  "date_collecte": "2026-12-30T00:57:21+01:00",
+  "empreinte_sha256": "3ebc0e2f485f816095017c3bc273e5a82bd90554ea126cca2bfca43488b4136b",
+  "empreinte_contenu": "221ab7cd80ab8c81dc44e001cfff54b9ca6d7f20b9d53b02794ab63d10462266",
+  "resume_sanitise": "Vulnérabilités critiques affectant des produits de VMware. Titre Vulnérabilités critiques affectant des produits de VMware Numéro de Référence Numéro de Référence 73171812/26 Date de publication Date de publication 18 décembre 2026 Niveau de Risque Niveau de Risque Important Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés VMware Cloud Foundation VMware Data Services Manager VMware ESX VMware Fusion VMware Remote Console VMware Telco Cloud Infrastructure VMware Telco",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "18 décembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telco"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

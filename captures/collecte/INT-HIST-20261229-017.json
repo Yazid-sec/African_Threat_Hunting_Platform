@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-017",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-affectant-les-serveurs-de-messagerie-exim",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "ac01c1e39808d26a825b9394a7063a5f330f9a80b8d96506a5ff86d86d160b37",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : VulnÃ©rabilitÃ© affectant les serveurs de messagerie Exim. 13/05/2026 VulnÃ©rabilitÃ© affectant les serveurs de messagerie Exim",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2026-05-13",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

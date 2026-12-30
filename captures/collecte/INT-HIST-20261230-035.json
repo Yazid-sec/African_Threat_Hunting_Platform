@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-035",
+  "source_nom": "CERT-GH / CSA - Alerts",
+  "source_url": "https://www.csa.gov.gh/cert-gh-alert24.php",
+  "date_collecte": "2026-12-30T00:55:09+01:00",
+  "empreinte_sha256": "2b228368cfe551477705096ea67ce02fdad558ecd72a035f137cf87219e6792a",
+  "empreinte_contenu": "aaa66eb789e52a964a0733015ca7bf7ce24ab6458162d403bfb250bbc7d57d5f",
+  "resume_sanitise": "Valentine’s Day Scams. Background Valentine’s Day is an occasion when people show their affection for others by sending gifts or items with messages of love. Malicious cyber actors also use the celebration to defraud unsuspecting victims through various schemes. Of the total losses recorded for 2023, at least GH₵ 3,558,940 was lost through online shopping and romance scams.The Cyber Security Authority (CSA) is by this alert reminding the public to exercise caution and due diligence in their onli",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.csa.gov.gh/cert-gh-alerts",
+    "date_publication_source": "14 March 2024",
+    "classification_geographique": "avis_national",
+    "pays_source": "GH",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

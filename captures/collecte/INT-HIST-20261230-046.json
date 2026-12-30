@@ -1,0 +1,50 @@
+{
+  "id": "INT-HIST-20261230-046",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-teamcity-et-fortinet-les-chaines-de-developpement-exposes/",
+  "date_collecte": "2026-12-30T00:56:18+01:00",
+  "empreinte_sha256": "65912ca269a27ff94892a62d0e2053fbdf2e1579e463b3b71a7d809c757ae7f1",
+  "empreinte_contenu": "aa319a10f98d83a1353debb62ebd5a157676257b075cfd55ffe920715df7a881",
+  "resume_sanitise": "[CRITIQUE] TeamCity et Fortinet : les chaînes de développement exposés. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans TeamCity et Fortinet. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correcti",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/2/",
+    "date_publication_source": "December 11, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-0342": {
+        "date_ajout": "2026-12-10",
+        "fournisseur": "Palo Alto Networks",
+        "produit": "PAN-OS",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-136858": {
+        "date_ajout": "2026-12-10",
+        "fournisseur": "JetBrains",
+        "produit": "TeamCity",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-147577": {
+        "date_ajout": "2026-12-10",
+        "fournisseur": "Fortinet",
+        "produit": "FortiAnalyzer and FortiManager",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

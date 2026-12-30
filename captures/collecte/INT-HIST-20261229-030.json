@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-030",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-le-client-de-messagerie-mozilla-thunderbird-13",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "2946bda9e3026162d62fc7bec982dcdfa9df55385c1a7203c40e947978015f26",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : VulnÃ©rabilitÃ©s affectant le client de messagerie Mozilla Thunderbird. 25/02/2026 VulnÃ©rabilitÃ©s affectant le client de messagerie Mozilla Thunderbird",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2026-02-25",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

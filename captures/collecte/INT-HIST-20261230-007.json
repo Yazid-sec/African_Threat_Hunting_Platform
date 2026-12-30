@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-007",
+  "source_nom": "Uganda National CERT - Advisories",
+  "source_url": "https://www.cert.ug/sonicwall-sma-1000-authentication-bypass-under-suspected-attack-cve-2026-152654",
+  "date_collecte": "2026-12-30T00:52:34+01:00",
+  "empreinte_sha256": "7955841f7f1d846c2fb1ce8824f04bdb6dfa85cc91535d3a2930898a4c294433",
+  "empreinte_contenu": "857f8bc023b3f48b2048b5eb267a85cbc48a4580fff353aaf4b581d6a0bededd",
+  "resume_sanitise": "SonicWall SMA 1000 Authentication Bypass Under Suspected Attack (CVE-2026-152654). Scope: SonicWall SMA 1000 models 6210, 7210 and 8200v running firmware 12.4.3-03670 and earlier Severity: Red SonicWall has released a fix for a critical authentication bypass in the management REST API of its SMA 1000 Series remote access appliances. CVE-2026-152654 (CVSS 9.8, advisory SNWLID-2026-0024) lets a remote, unauthenticated attacker bypass authentication, read the appliance configuration and potentially",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.cert.ug/Advisory",
+    "date_publication_source": "23 December 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "UG",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-152654": {
+        "date_ajout": "2026-12-28",
+        "fournisseur": "SonicWall",
+        "produit": "SMA1000 Appliances",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

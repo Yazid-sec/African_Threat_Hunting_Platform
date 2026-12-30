@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-025",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/campagne-de-phishing-par-sms-liee-de-fausses-amendes-routieres",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "5e3f68335ef15b8288f414f572e93b6fbbf9e3797a34597d20e536496341d26f",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : Campagne de phishing par SMS liÃ©e Ã de fausses amendes routiÃ¨res. 03/04/2026 Campagne de phishing par SMS liÃ©e Ã de fausses amendes routiÃ¨res",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2026-04-03",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

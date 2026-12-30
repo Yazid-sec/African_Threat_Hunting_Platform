@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-079",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-dans-synolgy-vpn-serveur",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "be3eeaaddaffd3d9f1b1601dcb9c2cb1fb3b5b72178c050d54936bfeb9e0bee4",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : VulnÃ©rabilitÃ© critique dans Synolgy VPN serveur. 04/01/2023 VulnÃ©rabilitÃ© critique dans Synolgy VPN serveur",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2023-01-04",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

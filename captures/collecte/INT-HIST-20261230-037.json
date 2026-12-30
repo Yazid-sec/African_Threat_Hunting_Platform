@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-037",
+  "source_nom": "CERT-GH / CSA - Alerts",
+  "source_url": "https://www.csa.gov.gh/cert-gh-alert22.php",
+  "date_collecte": "2026-12-30T00:55:11+01:00",
+  "empreinte_sha256": "bd1ec117988d63299c959213afaa70e7b2eea354b38174a24df35bb70b1842de",
+  "empreinte_contenu": "7a9fc11e08c740d002adf44db3191ca9456b3dda5f01a48df55f2684d4d9feb6",
+  "resume_sanitise": "Online Shopping Scams. Background ‘Black Friday’, the most recognised online shopping activity of the year starts on Thursday November 23 but comes along with an increase in shopping scams and fraudulent activities. The Cyber Security Authority (CSA) anticipates a surge in the number of scams such as fake online shops, fake promotions, fake gift card or vouchers and online brand impersonations. As of October 31, 320 cases of online fraud have been reported to the CSA leading to losses of over GH",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.csa.gov.gh/cert-gh-alerts",
+    "date_publication_source": "21 November 2023",
+    "classification_geographique": "avis_national",
+    "pays_source": "GH",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

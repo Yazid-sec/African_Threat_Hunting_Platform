@@ -1,0 +1,29 @@
+{
+  "id": "INT-HIST-20261230-009",
+  "source_nom": "CERT-GH / CSA - Alerts",
+  "source_url": "https://www.csa.gov.gh/cert-gh-alert47.php",
+  "date_collecte": "2026-12-30T00:52:49+01:00",
+  "empreinte_sha256": "295ecdbecb8b5bd40ee5bd129f816364644b4e3f686caa39334d0d635dcabbae",
+  "empreinte_contenu": "d4f4a45777c90489f37d2c6c0ac0dd3a153883b9a484f3881e6836fd0d75fbb6",
+  "resume_sanitise": "Fraudulent SMS Messages Impersonating TraffiTech-GH. Background The Cyber Security Authority (CSA) has observed fraudulent SMS messages impersonating TraffiTech-GH, the Ghana Police Service’s automated traffic offence enforcement system, which was rolled out on Sunday, November 1, 2026. The messages alert recipients of fake traffic violations, particularly speeding, and direct them to links and payment channels to view the alleged offences and settle purported fines Modus Operandi Fraudsters sen",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.csa.gov.gh/cert-gh-alerts",
+    "date_publication_source": "05 November 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "GH",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money",
+          "sms"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

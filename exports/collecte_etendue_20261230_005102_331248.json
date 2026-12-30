@@ -1,0 +1,3767 @@
+[
+  {
+    "id": "INT-HIST-20261230-005",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DJ-CERT — Alertes de sécurité",
+    "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/Dw4Ls2e",
+    "capture": "captures/collecte/INT-HIST-20261230-005.json",
+    "date_collecte": "2026-12-30T00:51:24+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilité critique dans netkit telnetd (paquets Debian). Autorité Nationale de Cybersécurité 14-12-2026 BULLETIN D'ALERTES Object Vulnérabilité critique dans netkit telnetd (paquets Debian) Réference 1540 Date de Publication 2026-12-14 Sévérité Critique IMPACT : Exécution de commandes arbitraires Élévation de privilèges Atteinte potentielle à la confidentialité, à l'intégrité et à la disponibilité des données SYSTÉME AFFECTÉ : Debian 12 (bookworm) : netkit-telnet-ssl version 0.17.41+really0.",
+    "titre": "Vulnérabilité critique dans netkit telnetd (paquets Debian)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "Ubuntu",
+      "ubuntu"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "cle_document": "https://cert.gouv.dj/Alertes/getAlertesDetails/Dw4Ls2e",
+    "empreinte_contenu": "97fbafec969e012bfe86a6808909c94d9d50fb32f3add618e4e64780ef555054",
+    "date_publication": "2026-12-14",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "DJ",
+    "vulnerabilites": [
+      "CVE-2026-141380"
+    ],
+    "empreinte_sha256": "9bbbd46040ef12a75133aa837b8107e1876651341ed09909389cff394f8707c9"
+  },
+  {
+    "id": "INT-HIST-20261230-006",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DJ-CERT — Alertes de sécurité",
+    "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/JNqYzLS",
+    "capture": "captures/collecte/INT-HIST-20261230-006.json",
+    "date_collecte": "2026-12-30T00:51:28+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilité dans la bibliothèque GNU C (glibc). Autorité Nationale de Cybersécurité 10-12-2026 BULLETIN D'ALERTES Object Vulnérabilité dans la bibliothèque GNU C (glibc) Réference 1537 Date de Publication 2026-12-10 Sévérité Elevé IMPACT : Élévation de privilèges locale Exécution de code avec des privilèges élevés via des programmes setuid Compromission de la confidentialité, de l’intégrité et de la disponibilité SYSTÉME AFFECTÉ : GNU C Library (glibc) versions 2.2 à 2.44 inclus Distributions ",
+    "titre": "Vulnérabilité dans la bibliothèque GNU C (glibc)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "Ubuntu",
+      "ubuntu"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "cle_document": "https://cert.gouv.dj/Alertes/getAlertesDetails/JNqYzLS",
+    "empreinte_contenu": "eb845bd044534050a3db038eeb8c9a6e751571823b91bdfd1093ac6da0565d7b",
+    "date_publication": "2026-12-10",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "DJ",
+    "vulnerabilites": [
+      "CVE-2026-136270"
+    ],
+    "empreinte_sha256": "a7b737c274ddd12d201c83323d46d62bfa081423361d645983c8b7441ae65410"
+  },
+  {
+    "id": "INT-HIST-20261230-007",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "Uganda National CERT - Advisories",
+    "source_url": "https://www.cert.ug/sonicwall-sma-1000-authentication-bypass-under-suspected-attack-cve-2026-152654",
+    "capture": "captures/collecte/INT-HIST-20261230-007.json",
+    "date_collecte": "2026-12-30T00:52:34+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "SonicWall SMA 1000 Authentication Bypass Under Suspected Attack (CVE-2026-152654). Scope: SonicWall SMA 1000 models 6210, 7210 and 8200v running firmware 12.4.3-03670 and earlier Severity: Red SonicWall has released a fix for a critical authentication bypass in the management REST API of its SMA 1000 Series remote access appliances. CVE-2026-152654 (CVSS 9.8, advisory SNWLID-2026-0024) lets a remote, unauthenticated attacker bypass authentication, read the appliance configuration and potentially",
+    "titre": "SonicWall SMA 1000 Authentication Bypass Under Suspected Attack (CVE-2026-152654)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "remote access"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access"
+        ]
+      }
+    ],
+    "cle_document": "https://www.cert.ug/sonicwall-sma-1000-authentication-bypass-under-suspected-attack-cve-2026-152654",
+    "empreinte_contenu": "857f8bc023b3f48b2048b5eb267a85cbc48a4580fff353aaf4b581d6a0bededd",
+    "date_publication": "2026-12-23",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "UG",
+    "vulnerabilites": [
+      "CVE-2026-152654"
+    ],
+    "empreinte_sha256": "7955841f7f1d846c2fb1ce8824f04bdb6dfa85cc91535d3a2930898a4c294433"
+  },
+  {
+    "id": "INT-HIST-20261230-008",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert46.php",
+    "capture": "captures/collecte/INT-HIST-20261230-008.json",
+    "date_collecte": "2026-12-30T00:52:48+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Online Shopping Scam – Black Friday Deals. Background “Black Friday” marks a time in the shopping season when retailers offer significant discounts and promotions. The Cyber Security Authority (CSA) anticipates a surge in online shopping scams due to increased online shopping and related activities and urges citizens to be diligent when online. The CSA recorded 676 cases of online shopping fraud from January to October 2026, with monetary losses of over GH₵ 1,737,607 Modus Operandi Brand Imperso",
+    "titre": "Online Shopping Scam – Black Friday Deals",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money",
+      "sms"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money",
+          "sms"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert46.php",
+    "empreinte_contenu": "dc1b76d88dae53ea4e219724be6f1af12c4c92163c396ad63d4be9f99275dc11",
+    "date_publication": "2026-11-22",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "8bc0367929a000bb5648885008da7d4005bb2231d115f65c73955655146b1069"
+  },
+  {
+    "id": "INT-HIST-20261230-009",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert47.php",
+    "capture": "captures/collecte/INT-HIST-20261230-009.json",
+    "date_collecte": "2026-12-30T00:52:49+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Fraudulent SMS Messages Impersonating TraffiTech-GH. Background The Cyber Security Authority (CSA) has observed fraudulent SMS messages impersonating TraffiTech-GH, the Ghana Police Service’s automated traffic offence enforcement system, which was rolled out on Sunday, November 1, 2026. The messages alert recipients of fake traffic violations, particularly speeding, and direct them to links and payment channels to view the alleged offences and settle purported fines Modus Operandi Fraudsters sen",
+    "titre": "Fraudulent SMS Messages Impersonating TraffiTech-GH",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money",
+      "sms"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money",
+          "sms"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert47.php",
+    "empreinte_contenu": "d4f4a45777c90489f37d2c6c0ac0dd3a153883b9a484f3881e6836fd0d75fbb6",
+    "date_publication": "2026-11-05",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "295ecdbecb8b5bd40ee5bd129f816364644b4e3f686caa39334d0d635dcabbae"
+  },
+  {
+    "id": "INT-HIST-20261230-010",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert45.php",
+    "capture": "captures/collecte/INT-HIST-20261230-010.json",
+    "date_collecte": "2026-12-30T00:52:50+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Fraudulent Online Investment Schemes. Background The Cyber Security Authority (CSA) has noted a surge in fraudulent online investment schemes operating under various aliases or pseudonyms. These scammers lure victims with promises of high returns on investments and primarily use social media for advertisements and mobile money for transactions. In the first six (6) months of 2026, the CSA recorded 352 of such cases, amounting to a total financial loss of GHS 3,429,447 Modus Operandi In their bid",
+    "titre": "Fraudulent Online Investment Schemes",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert45.php",
+    "empreinte_contenu": "324ea7084680304cd46a044f5cc0f18a4d973fb1106a8f55424133fa886774f1",
+    "date_publication": "2026-07-06",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "afee1d1ac2a1101eda38766ff6b2a3e236e60c05d70f7a66386d39dde986193d"
+  },
+  {
+    "id": "INT-HIST-20261230-011",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert44.php",
+    "capture": "captures/collecte/INT-HIST-20261230-011.json",
+    "date_collecte": "2026-12-30T00:52:51+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Fraudulent Online Business Impersonation Schemes. Background The Cyber Security Authority (CSA) has noted a growing trend of fraudsters impersonating legitimate businesses by creating fake listings on search engines and online map services. Victims who interact with these fraudulent listings are subsequently socially engineered to part with funds or disclose sensitive personal and financial information. From January 1 to April 26, 2026, the CSA received fifty-four (54) such cases, which have res",
+    "titre": "Fraudulent Online Business Impersonation Schemes",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money",
+      "mobile network"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money",
+          "mobile network"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert44.php",
+    "empreinte_contenu": "e5d3ab037fdc59fb7437bcf9d07b7f187da9089b8f935cb6f940b0618c044914",
+    "date_publication": "2026-04-30",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "f9cb89216d3a917bf78baa8ebb2d8b6681b554e05bc472649a23fcfab1ba543a"
+  },
+  {
+    "id": "INT-HIST-20261230-012",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert43.php",
+    "capture": "captures/collecte/INT-HIST-20261230-012.json",
+    "date_collecte": "2026-12-30T00:52:59+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Fake Parcel Delivery and Clearance Scam Involving Phishing. Background The Cyber Security Authority (CSA) has observed a surge in fraudulent parcel delivery and clearance scams, particularly during this festive season, as the volume of online shopping and courier deliveries increases. The general public is advised to be cautious of unsolicited parcel delivery or clearance messages and to verify their authenticity. Modus Operandi Fraudsters impersonate courier service providers, delivery companie",
+    "titre": "Fake Parcel Delivery and Clearance Scam Involving Phishing",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert43.php",
+    "empreinte_contenu": "af2cf78d8aef12dc9cbefd3fcade2a6d568e8525d9d2b6e31c1f1ace623002b6",
+    "date_publication": "2025-12-30",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "cdea5d57d429c269a11b3de53325d4560f6d25bc260cfdb8eafd4a086bbf6343"
+  },
+  {
+    "id": "INT-HIST-20261230-013",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert41.php",
+    "capture": "captures/collecte/INT-HIST-20261230-013.json",
+    "date_collecte": "2026-12-30T00:53:00+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Online shopping scam – Black Friday deals. Background “Black Friday” marks a period in the shopping season where retailers offer significant discounts and promotions to buyers. The Cyber Security Authority (CSA) anticipates a surge in online shopping scams and urges citizens to conduct due diligence when shopping online. The CSA recorded a total of 266 cases of online shopping fraud from January to October 2025, with monetary losses of over GHS 600,000. Modus Operandi Brand Impersonation: Scamme",
+    "titre": "Online shopping scam – Black Friday deals",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money",
+      "sms"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money",
+          "sms"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert41.php",
+    "empreinte_contenu": "2ef1d6cb7b86a6704767c8a7c97b0c37865bb7b14d97d7cb33a5dcc13a2e783d",
+    "date_publication": "2025-11-28",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "9ac302a151b5d1f5065fbe184ffe397d1629af8d884f136018020d41ee5f64b1"
+  },
+  {
+    "id": "INT-HIST-20261230-014",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert38.php",
+    "capture": "captures/collecte/INT-HIST-20261230-014.json",
+    "date_collecte": "2026-12-30T00:53:03+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Surge in Online Blackmail/Sextortion Cases. Background The Cyber Security Authority (CSA) has reported an increase in financial losses linked to online blackmail and sextortion. The CSA recorded 155 reported cases between January and April 2024, with associated losses of GH¢103,663. An updated analysis covering January to April 2025 indicates a slight increase in reported cases but a significant rise in financial losses, reaching GH¢499,044. The data points to increasingly sophisticated methods ",
+    "titre": "Surge in Online Blackmail/Sextortion Cases",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert38.php",
+    "empreinte_contenu": "3a4680ca57e85504f47b581637bdf45fd332b5367e9d1fabff82cbd4ff8f426e",
+    "date_publication": "2025-05-02",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "f4535a35acc3fc54558225fcfb821ca83472aab982122de64608e960ba604670"
+  },
+  {
+    "id": "INT-HIST-20261230-015",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert37.php",
+    "capture": "captures/collecte/INT-HIST-20261230-015.json",
+    "date_collecte": "2026-12-30T00:53:04+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Eid al-Fitr and Easter Season Scams. Background Eid al-Fitr is the first of two canonical festivals of Islam that marks the end of Ramadan, the Muslim holy month of fasting. Easter is also a major Christian festival that celebrates the death and resurrection of Jesus Christ. Malicious actors have been observed to take advantage of the heightened commercial activity associated with festive seasons to perpetrate online scams. The Cyber Security Authority (CSA) has received 305 cases of online frau",
+    "titre": "Eid al-Fitr and Easter Season Scams",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert37.php",
+    "empreinte_contenu": "3882e6508adf478957d2462374343b39063469fe310410503dd0a998fb203f95",
+    "date_publication": "2025-03-28",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "b50c8d9fc6f5bc572561357acc7867ce47a027aad7067037b19edfdc14f2f5e9"
+  },
+  {
+    "id": "INT-HIST-20261230-016",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert36.php",
+    "capture": "captures/collecte/INT-HIST-20261230-016.json",
+    "date_collecte": "2026-12-30T00:53:05+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Fraudulent Online Investment Schemes. Background The Cyber Security Authority (CSA) has recently identified a surge in fraudulent online investment schemes operating under various aliases or pseudonyms. These scammers lure victims with promises of high returns on investments and primarily use social media for advertisements and communication and mobile money for transactions.Between January 1 and 29, 2025, the CSA recorded ten (10) of such cases amounting to a total financial loss of GHS 65,860.",
+    "titre": "Fraudulent Online Investment Schemes",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert36.php",
+    "empreinte_contenu": "0c9e94453c7a473bc519f7b8f58059132ddbe815135d4a4626b0eac4628f62ab",
+    "date_publication": "2025-01-31",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "afb1cfff1e61ea57b5ce218e34f53c8e9191b83565f8860a0825296509d8f0b8"
+  },
+  {
+    "id": "INT-HIST-20261230-017",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert34.php",
+    "capture": "captures/collecte/INT-HIST-20261230-017.json",
+    "date_collecte": "2026-12-30T00:53:07+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Fraudulent Schemes Targeting BECE Graduates. Background “Black Friday” marks a period in the shopping season where retailers offer significant discounts and promotions to buyers. The Cyber Security Authority (CSA) anticipates a surge in online shopping scams due to the increased online shopping activity and urges citizens to do due diligence when online. The Authority has already recorded 210 cases of online shopping fraud with losses of over GH₵ 410,000 from January to October 2024 Modus Operan",
+    "titre": "Fraudulent Schemes Targeting BECE Graduates",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money",
+      "sms"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money",
+          "sms"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert34.php",
+    "empreinte_contenu": "10179399de6a83c82f298ac5964817aa846574e47e31985b13fb494e2ad253d8",
+    "date_publication": "2024-10-29",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "a252c3add3eb9fc8e9808a35c88bf1f2e98554739cd727340c6797162c3326a7"
+  },
+  {
+    "id": "INT-HIST-20261230-018",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert33.php",
+    "capture": "captures/collecte/INT-HIST-20261230-018.json",
+    "date_collecte": "2026-12-30T00:53:08+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Investment Scams on the Rise. Background The Cyber Security Authority (CSA) has observed a sharp rise in online investment scams. 149 reports have been received through the cybercrime/cybersecurity incident reporting points of contact (PoC) between January and August, with a total of GH₵ 1,986,057 lost. In contrast, there were 63 reports with loses amounting to GH₵ 421,621 for the year 2023. Modus Operandi Fraudsters clone the websites of legitimate investment companies, promising high returns w",
+    "titre": "Investment Scams on the Rise",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert33.php",
+    "empreinte_contenu": "b2cec4c9c98dcf83de6b609726a1d63a4a072dfc4d435fcade008e0b9f7ca6ee",
+    "date_publication": "2024-09-17",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "e2a99dd585e5487b15845069a90b11f82f1443459a914c36442a62396e01284c"
+  },
+  {
+    "id": "INT-HIST-20261230-019",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert30.php",
+    "capture": "captures/collecte/INT-HIST-20261230-019.json",
+    "date_collecte": "2026-12-30T00:53:11+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Resurgence in Cyberbullying by Digital Lending Mobile Application Owners. Background The Cyber Security Authority (CSA) has noted a resurgence in cases of cyberbullying experienced by users of digital lending mobile applications (Apps). The Authority has so far received one hundred and thirty (130) of such reports in 2024 Modus Operandi When a user installs the App, an amount (usually less than GHS 200) is automatically credited into the user’s mobile money wallet even without an actual loan req",
+    "titre": "Resurgence in Cyberbullying by Digital Lending Mobile Application Owners",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert30.php",
+    "empreinte_contenu": "7dc5e72da457ac652f154d5587f0efc001a3205aa57acee8ad1d7802c6789c12",
+    "date_publication": "2024-06-28",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "24107ac45a9632c8f48fd07f408bda77ca4ce9829ceacefbb77bab3e4b7649e6"
+  },
+  {
+    "id": "INT-HIST-20261230-020",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert29.php",
+    "capture": "captures/collecte/INT-HIST-20261230-020.json",
+    "date_collecte": "2026-12-30T00:53:12+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Malicious Backdoor Identified in Linux Compression Library. Background A backdoor has been discovered in the open-source compression library, XZ Utils versions 5.6.0 and 5.6.1 for Linux operating systems. This vulnerability, tracked as CVE-2024-3094 and rated 10 in CVSS severity is a supply chain attack that compromises the integrity of Secure Shell (SSH) and allows attackers to use a predefined encrypted private key to execute commands on the victim’s machine with administrator permissions. Imp",
+    "titre": "Malicious Backdoor Identified in Linux Compression Library",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "supply chain"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "supply chain"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert29.php",
+    "empreinte_contenu": "e85bae5ff71632f80438f007f86f77ab67fd0435146ba85f485d65dca9421cdc",
+    "date_publication": "2024-06-20",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "vulnerabilites": [
+      "CVE-2024-3094"
+    ],
+    "empreinte_sha256": "ad07386ea1e805d5386bcc23b7605a36bd4636ea0a18e9a646b6716a6761b705"
+  },
+  {
+    "id": "INT-HIST-20261230-021",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-MU - Security Alerts",
+    "source_url": "https://cert-mu.govmu.org/cert-mu/wp-content/uploads/2026/04/Security-Alert-MT-Phishing-Scam.pdf",
+    "capture": "captures/collecte/INT-HIST-20261230-021.json",
+    "date_collecte": "2026-12-30T00:53:24+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Phishing attempts impersonating Mauritius Telecom (Lucky Draw). Phishing attempts impersonating Mauritius Telecom (Lucky Draw) Phishing attempts impersonating Mauritius Telecom (Lucky Draw)",
+    "titre": "Phishing attempts impersonating Mauritius Telecom (Lucky Draw)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "telecom",
+      "télécom"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telecom",
+          "télécom"
+        ]
+      }
+    ],
+    "cle_document": "https://cert-mu.govmu.org/cert-mu/wp-content/uploads/2026/04/Security-Alert-MT-Phishing-Scam.pdf",
+    "empreinte_contenu": "f8205f87c62d2c6f2c5f22e0f5d76ce40a14587da7683362a2f2da19c07f44b8",
+    "date_publication": "2026-04-17",
+    "date_publication_statut": "source",
+    "contenu_disponible": "notice_seulement_piece_jointe_non_analysee",
+    "preuve_incident_local": false,
+    "pays_source": "MU",
+    "empreinte_sha256": "b3fb85c7bfbe03faffee23e5cae34ff294b21e7798003f04b87a88c8f10599a4"
+  },
+  {
+    "id": "INT-HIST-20261230-022",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+    "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-plusieurs-plugins-wordpress-1",
+    "capture": "captures/collecte/INT-HIST-20261230-022.json",
+    "date_collecte": "2026-12-30T00:53:30+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilités affectant plusieurs plugins WordPress. Titre Vulnérabilités affectant plusieurs plugins WordPress Numéro de Référence Numéro de Référence 73582512/26 Date de publication Date de publication 25 décembre 2026 Niveau de Risque Niveau de Risque Important Niveau d'Impact Niveau d'Impact Important Systèmes affectés: Systèmes affectés Plugin « Challan Pro » versions antérieures ou égales à 5.0.1 Plugin « WooCommerce Multiple Email Recipients » versions antérieures ou égales à 1.2.16 Plug",
+    "titre": "Vulnérabilités affectant plusieurs plugins WordPress",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "sms"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "sms"
+        ]
+      }
+    ],
+    "cle_document": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-plusieurs-plugins-wordpress-1",
+    "empreinte_contenu": "a17608b7f6026ead9cdee208c99f9e2866373174a619613e49888bc47e4bc731",
+    "date_publication": "2026-12-25",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "MA",
+    "vulnerabilites": [
+      "CVE-2026-100742",
+      "CVE-2026-105393",
+      "CVE-2026-107236",
+      "CVE-2026-107499",
+      "CVE-2026-109451",
+      "CVE-2026-110027",
+      "CVE-2026-112220",
+      "CVE-2026-112229",
+      "CVE-2026-112245",
+      "CVE-2026-112246",
+      "CVE-2026-114411",
+      "CVE-2026-114428",
+      "CVE-2026-115234",
+      "CVE-2026-115238",
+      "CVE-2026-115239",
+      "CVE-2026-115258",
+      "CVE-2026-115344",
+      "CVE-2026-115511",
+      "CVE-2026-116498",
+      "CVE-2026-118069",
+      "CVE-2026-118130",
+      "CVE-2026-118520",
+      "CVE-2026-121487",
+      "CVE-2026-121488",
+      "CVE-2026-121490",
+      "CVE-2026-121634",
+      "CVE-2026-121859",
+      "CVE-2026-121867",
+      "CVE-2026-123048",
+      "CVE-2026-124640",
+      "CVE-2026-126702",
+      "CVE-2026-126718",
+      "CVE-2026-127001",
+      "CVE-2026-127049",
+      "CVE-2026-128103",
+      "CVE-2026-128900",
+      "CVE-2026-129324",
+      "CVE-2026-129439",
+      "CVE-2026-131839",
+      "CVE-2026-132076",
+      "CVE-2026-133328",
+      "CVE-2026-135447",
+      "CVE-2026-135448",
+      "CVE-2026-136602",
+      "CVE-2026-136709",
+      "CVE-2026-136940",
+      "CVE-2026-136948",
+      "CVE-2026-138454",
+      "CVE-2026-141366",
+      "CVE-2026-141369",
+      "CVE-2026-141427",
+      "CVE-2026-141541",
+      "CVE-2026-142460",
+      "CVE-2026-144019",
+      "CVE-2026-144039",
+      "CVE-2026-144120",
+      "CVE-2026-144143",
+      "CVE-2026-144256",
+      "CVE-2026-144347",
+      "CVE-2026-144396",
+      "CVE-2026-144413",
+      "CVE-2026-146734",
+      "CVE-2026-147203",
+      "CVE-2026-147316",
+      "CVE-2026-147384",
+      "CVE-2026-147719",
+      "CVE-2026-147724",
+      "CVE-2026-147727",
+      "CVE-2026-147759",
+      "CVE-2026-147763",
+      "CVE-2026-147790",
+      "CVE-2026-148735",
+      "CVE-2026-148811",
+      "CVE-2026-149114",
+      "CVE-2026-149704",
+      "CVE-2026-149718",
+      "CVE-2026-149806",
+      "CVE-2026-149925",
+      "CVE-2026-150628",
+      "CVE-2026-150850",
+      "CVE-2026-150890",
+      "CVE-2026-150902",
+      "CVE-2026-150906",
+      "CVE-2026-150926",
+      "CVE-2026-150930",
+      "CVE-2026-150967",
+      "CVE-2026-150972",
+      "CVE-2026-150998",
+      "CVE-2026-150999",
+      "CVE-2026-151676",
+      "CVE-2026-151954",
+      "CVE-2026-151963",
+      "CVE-2026-151988",
+      "CVE-2026-151991",
+      "CVE-2026-152300",
+      "CVE-2026-152326",
+      "CVE-2026-152331",
+      "CVE-2026-152337",
+      "CVE-2026-152343",
+      "CVE-2026-152347",
+      "CVE-2026-152352",
+      "CVE-2026-152362",
+      "CVE-2026-152363",
+      "CVE-2026-152365",
+      "CVE-2026-152368",
+      "CVE-2026-152377",
+      "CVE-2026-152378",
+      "CVE-2026-152387",
+      "CVE-2026-152395",
+      "CVE-2026-152399",
+      "CVE-2026-152407",
+      "CVE-2026-152426",
+      "CVE-2026-152427",
+      "CVE-2026-152428",
+      "CVE-2026-152429",
+      "CVE-2026-152430",
+      "CVE-2026-152454",
+      "CVE-2026-152457",
+      "CVE-2026-152460",
+      "CVE-2026-152464",
+      "CVE-2026-152476",
+      "CVE-2026-152492",
+      "CVE-2026-152493",
+      "CVE-2026-152498",
+      "CVE-2026-152505",
+      "CVE-2026-152508",
+      "CVE-2026-152518",
+      "CVE-2026-152537",
+      "CVE-2026-152586",
+      "CVE-2026-15504",
+      "CVE-2026-157002",
+      "CVE-2026-158760",
+      "CVE-2026-6436",
+      "CVE-2026-85039",
+      "CVE-2026-86704",
+      "CVE-2026-87751",
+      "CVE-2026-96569",
+      "CVE-2026-97021"
+    ],
+    "empreinte_sha256": "f46e17660299d57ff99742a7f5ac911aa3f88df709a9c5f21afbe7a08bd21be4"
+  },
+  {
+    "id": "INT-HIST-20261230-023",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "bjCSIRT — Alertes et avis",
+    "source_url": "https://csirt.bj/execution-de-code-arbitraire-a-distance-affectant-fortinet-forticlient/",
+    "capture": "captures/collecte/INT-HIST-20261230-023.json",
+    "date_collecte": "2026-12-30T00:54:08+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Exécution de code arbitraire à distance affectant Fortinet FortiClient. Origine : bjCSIRT Numéro : 2026/ALERTE/144 APERÇU : Une vulnérabilité affectant Fortinet FortiClient permettrait à un acteur malveillant non authentifié d’exécuter du code arbitraire à distance sur les systèmes affectés. DESCRIPTION : FortiClient est un logiciel de sécurité des postes de travail développé par Fortinet , utilisé par les organisations pour protéger leurs terminaux Windows et macOS et permettre aux utilisateurs",
+    "titre": "Exécution de code arbitraire à distance affectant Fortinet FortiClient",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://csirt.bj/execution-de-code-arbitraire-a-distance-affectant-fortinet-forticlient/",
+    "empreinte_contenu": "960430c0d0580a37219741ab145bac37ad34ebb0ff479297cfd8127acc0a73e1",
+    "date_publication": "2026-11-13",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "BJ",
+    "vulnerabilites": [
+      "CVE-2026-121529"
+    ],
+    "empreinte_sha256": "eb496a85228dddde6c81bebddb6d303caadbdbd008e44128c8832c8e293cad7b"
+  },
+  {
+    "id": "INT-HIST-20261230-024",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "bjCSIRT — Alertes et avis",
+    "source_url": "https://csirt.bj/televersement-arbitraire-de-fichiers-affectant-le-plugin-contact-form-7-de-wordpress/",
+    "capture": "captures/collecte/INT-HIST-20261230-024.json",
+    "date_collecte": "2026-12-30T00:54:11+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Téléversement arbitraire de fichiers affectant le plugin Contact Form 7 de WordPress. Origine : bjCSIRT Numéro : 2026/ALERTE/141 APERÇU : Une vulnérabilité affectant le plugin Contact Form 7 de WordPress permettrait à un acteur malveillant non authentifié de téléverser des fichiers arbitraires sur les serveurs hébergeant les sites affectés. DESCRIPTION : Contact Form 7 est une extension (plugin) WordPress largement répandue qui permet de créer et de gérer des formulaires de contact sur les sites",
+    "titre": "Téléversement arbitraire de fichiers affectant le plugin Contact Form 7 de WordPress",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "site web"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "cle_document": "https://csirt.bj/televersement-arbitraire-de-fichiers-affectant-le-plugin-contact-form-7-de-wordpress/",
+    "empreinte_contenu": "c9c1312b6f0dc2f60174a04ca6d2e329854779efe415a93ac5e47d999bcb0d45",
+    "date_publication": "2026-10-30",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "BJ",
+    "empreinte_sha256": "b82bc64ed813150d5a490f91a4efba8b41bcba8d06084343c776121dbb0bce83"
+  },
+  {
+    "id": "INT-HIST-20261230-025",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-d-link-les-acces-distants-des-entreprises-exposes-2/",
+    "capture": "captures/collecte/INT-HIST-20261230-025.json",
+    "date_collecte": "2026-12-30T00:54:15+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] D-Link : les accès distants des entreprises exposés. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans D-Link. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif à appliquer. 3 d’ent",
+    "titre": "[CRITIQUE] D-Link : les accès distants des entreprises exposés",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-d-link-les-acces-distants-des-entreprises-exposes-2/",
+    "empreinte_contenu": "4648d2e1cf17781c50e368d494a099441239e98e638d14f1e670a6738566561a",
+    "date_publication": "2026-12-19",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-146888",
+      "CVE-2026-152070",
+      "CVE-2026-152079",
+      "CVE-2026-152163",
+      "CVE-2026-152749"
+    ],
+    "empreinte_sha256": "85b895549c354c358fb8f83d4435b6aa67d6c39aca9a67ec17605c364e8a2296"
+  },
+  {
+    "id": "INT-HIST-20261230-026",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DJ-CERT — Alertes de sécurité",
+    "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/wLoKPpe",
+    "capture": "captures/collecte/INT-HIST-20261230-026.json",
+    "date_collecte": "2026-12-30T00:54:22+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilité dans la pile TCP du noyau Linux. Autorité Nationale de Cybersécurité 08-12-2026 BULLETIN D'ALERTES Object Vulnérabilité dans la pile TCP du noyau Linux Réference 1533 Date de Publication 2026-12-08 Sévérité Elevé IMPACT : Interception ou détournement de trafic réseau destiné à des services légitimes Liaison et écoute sur un port déjà utilisé par un autre processus Compromission de la confidentialité et de l’intégrité du trafic local SYSTÉME AFFECTÉ : Noyau Linux 7.3 versions antéri",
+    "titre": "Vulnérabilité dans la pile TCP du noyau Linux",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "Ubuntu",
+      "ubuntu"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "cle_document": "https://cert.gouv.dj/Alertes/getAlertesDetails/wLoKPpe",
+    "empreinte_contenu": "3a67f53524272b2d34f706969482992e0016e5f609669cf0b10d52cd148c33f2",
+    "date_publication": "2026-12-08",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "DJ",
+    "vulnerabilites": [
+      "CVE-2026-143532"
+    ],
+    "empreinte_sha256": "e3492cd9cbfc2550149748f131dd551b92c719359b22a88459b10db2f0f80cbe"
+  },
+  {
+    "id": "INT-HIST-20261230-027",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DJ-CERT — Alertes de sécurité",
+    "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/90uMFea",
+    "capture": "captures/collecte/INT-HIST-20261230-027.json",
+    "date_collecte": "2026-12-30T00:54:23+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilité de spoofing (XSS) dans Microsoft Exchange Server (Outlook on the web). Autorité Nationale de Cybersécurité 07-12-2026 BULLETIN D'ALERTES Object Vulnérabilité de spoofing (XSS) dans Microsoft Exchange Server (Outlook on the web) Réference 1531 Date de Publication 2026-12-07 Sévérité Critique IMPACT : Exécution de script arbitraire dans la session navigateur de l’utilisateur (Outlook on the web) Lecture et envoi de messages au nom de l’utilisateur compromis Usurpation d’identité (spo",
+    "titre": "Vulnérabilité de spoofing (XSS) dans Microsoft Exchange Server (Outlook on the web)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "messagerie"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "cle_document": "https://cert.gouv.dj/Alertes/getAlertesDetails/90uMFea",
+    "empreinte_contenu": "183d2d6b5ffe6a3b921f0f33b8f09812e312f5caa90d39263576b1665d366502",
+    "date_publication": "2026-12-07",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "DJ",
+    "vulnerabilites": [
+      "CVE-2026-145693",
+      "CVE-2026-42897"
+    ],
+    "empreinte_sha256": "1a2806ac24a21597d3d4cf0a4cd66fe19193edfe10f7047b2c79007efc66bccf"
+  },
+  {
+    "id": "INT-HIST-20261230-028",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DJ-CERT — Alertes de sécurité",
+    "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/TrsYkD4",
+    "capture": "captures/collecte/INT-HIST-20261230-028.json",
+    "date_collecte": "2026-12-30T00:54:24+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilité dans le serveur Telnet netkit telnetd (Debian et dérivées). Autorité Nationale de Cybersécurité 06-12-2026 BULLETIN D'ALERTES Object Vulnérabilité dans le serveur Telnet netkit telnetd (Debian et dérivées) Réference 1529 Date de Publication 2026-12-06 Sévérité Critique IMPACT : Élévation de privilèges à distance non authentifiée Exécution de code arbitraire avec les privilèges root (dans certaines configurations) Compromission complète de la confidentialité, de l’intégrité et de la",
+    "titre": "Vulnérabilité dans le serveur Telnet netkit telnetd (Debian et dérivées)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "Ubuntu",
+      "ubuntu"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "cle_document": "https://cert.gouv.dj/Alertes/getAlertesDetails/TrsYkD4",
+    "empreinte_contenu": "4df06eb7be7f820936a409dd7b465711f38244f497aed84851e6d91f176ec8dc",
+    "date_publication": "2026-12-06",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "DJ",
+    "vulnerabilites": [
+      "CVE-2026-141380"
+    ],
+    "empreinte_sha256": "319885790a08866a526edf897482840ccbbb34166681bb09f133212af0febaad"
+  },
+  {
+    "id": "INT-HIST-20261230-029",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DJ-CERT — Alertes de sécurité",
+    "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/yVq3vRt",
+    "capture": "captures/collecte/INT-HIST-20261230-029.json",
+    "date_collecte": "2026-12-30T00:54:25+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Multiples vulnérabilités dans OpenVPN. Autorité Nationale de Cybersécurité 06-12-2026 BULLETIN D'ALERTES Object Multiples vulnérabilités dans OpenVPN Réference 1530 Date de Publication 2026-12-06 Sévérité Critique IMPACT : Déni de service à distance (arrêt du processus OpenVPN) Consommation excessive de ressources CPU (blocage du service) Élévation de privilèges locale vers root (plateformes POSIX) SYSTÉME AFFECTÉ : OpenVPN versions 2.4.0 à 2.7.9 (CVE-2026-142094) OpenVPN versions 2.6.0 à 2.7.9 ",
+    "titre": "Multiples vulnérabilités dans OpenVPN",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cert.gouv.dj/Alertes/getAlertesDetails/yVq3vRt",
+    "empreinte_contenu": "15f35dfc6a5c105527569db0ce946d552809657b5cbe4268ed5ce93f5440350e",
+    "date_publication": "2026-12-06",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "DJ",
+    "vulnerabilites": [
+      "CVE-2026-135412",
+      "CVE-2026-142094",
+      "CVE-2026-142125"
+    ],
+    "empreinte_sha256": "9f8940d49c13976db30255987ea0065d18cf48f3e04d3eeff40e4173d52e80e9"
+  },
+  {
+    "id": "INT-HIST-20261230-030",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DJ-CERT — Alertes de sécurité",
+    "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/0HEGkjO",
+    "capture": "captures/collecte/INT-HIST-20261230-030.json",
+    "date_collecte": "2026-12-30T00:54:33+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilité dans VMware vCenter Server. Autorité Nationale de Cybersécurité 24-11-2026 BULLETIN D'ALERTES Object Vulnérabilité dans VMware vCenter Server Réference 1519 Date de Publication 2026-11-24 Sévérité Critique IMPACT : Contournement de l'authentification Accès non autorisé au système vCenter SYSTÉME AFFECTÉ : VMware vCenter Server 8.0 et 7.0 VMware Cloud Foundation 5.x VMware Cloud Foundation et VMware vSphere Foundation (composant vCenter) 9.0.x.x et 9.1.x.x VMware Telco Cloud Platfor",
+    "titre": "Vulnérabilité dans VMware vCenter Server",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "telco"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telco"
+        ]
+      }
+    ],
+    "cle_document": "https://cert.gouv.dj/Alertes/getAlertesDetails/0HEGkjO",
+    "empreinte_contenu": "eff762e234d2896a13a01dd662f076e017ea154e1258d41b1186e534889bfee4",
+    "date_publication": "2026-11-24",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "DJ",
+    "vulnerabilites": [
+      "CVE-2026-123890"
+    ],
+    "empreinte_sha256": "7d3b547ed33727c61536341f828400ab04846947b916501f7b782bde4a5c7bfb"
+  },
+  {
+    "id": "INT-HIST-20261230-031",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "TZ-CERT - Alerts and Warnings",
+    "source_url": "https://www.tzcert.go.tz/index.php/publication/TZCERT-SU-26-4285-ubuntu-security-update",
+    "capture": "captures/collecte/INT-HIST-20261230-031.json",
+    "date_collecte": "2026-12-30T00:54:57+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "TZCERT-SU-26-4285 (Ubuntu Security Update). TZCERT-SU-26-4285 (Ubuntu Security Update) Published On: Dec 24, 2026 15:25 Reference No: TZCERT-SU-26-4285 Ubuntu has released security updates to address vulnerabilities in its multiple products. Exploitation of these vulnerabilities may allow an attacker to take control of an affected system. Users and Administrators are encouraged to review Ubuntu Security Notices dated 21st to 23rd December 2026 and apply necessary updates.",
+    "titre": "TZCERT-SU-26-4285 (Ubuntu Security Update)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "Ubuntu",
+      "ubuntu"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "cle_document": "https://www.tzcert.go.tz/index.php/publication/TZCERT-SU-26-4285-ubuntu-security-update",
+    "empreinte_contenu": "806de65921356c2fd17ddbc749078f40305537364df4c49797e74f2c97d80c80",
+    "date_publication": "2026-12-24",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "TZ",
+    "empreinte_sha256": "ebc3e8f5a74221eaf15b54fa55b190fa0d9945b73f3d83abe3a8ecdc0a7bd71e"
+  },
+  {
+    "id": "INT-HIST-20261230-032",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "Uganda National CERT - Advisories",
+    "source_url": "https://www.cert.ug/cisco-asa-and-ftd-vpn-flaw-gives-attackers-root-and-has-been-exploited-november-cve-2026-131524",
+    "capture": "captures/collecte/INT-HIST-20261230-032.json",
+    "date_collecte": "2026-12-30T00:55:03+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Cisco ASA and FTD VPN Flaw Gives Attackers Root and Has Been Exploited Since November (CVE-2026-131524). Scope: Cisco Secure Firewall ASA and FTD software with SSL VPN enabled, or IKEv2 remote access VPN with client services enabled. Secure FMC is not affected. Severity: Red On December 16, Cisco published an advisory for CVE-2026-131524, rated 10.0. It is a heap buffer overflow in the VPN web server that lets an unauthenticated remote attacker run code as root or crash the device. Cisco says it",
+    "titre": "Cisco ASA and FTD VPN Flaw Gives Attackers Root and Has Been Exploited Since November (CVE-2026-131524)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "remote access",
+      "ssl vpn",
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access",
+          "ssl vpn",
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://www.cert.ug/cisco-asa-and-ftd-vpn-flaw-gives-attackers-root-and-has-been-exploited-november-cve-2026-131524",
+    "empreinte_contenu": "00c1cd1072c25db5b40a46d4f41843b0429257eae417bf99e346500d87986b64",
+    "date_publication": "2026-12-17",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "UG",
+    "vulnerabilites": [
+      "CVE-2026-131524",
+      "CVE-2026-131525"
+    ],
+    "empreinte_sha256": "2e9f68bb1e1dce09aaafb447f73c81e8912b6cef652b45e796b2a736afeba389"
+  },
+  {
+    "id": "INT-HIST-20261230-033",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert27.php",
+    "capture": "captures/collecte/INT-HIST-20261230-033.json",
+    "date_collecte": "2026-12-30T00:55:06+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Surge in WhatsApp Account Takeovers. Background The Cyber Security Authority (CSA) has noticed increased incidents of individuals falling victim to social engineering and sharing their WhatsApp verification codes with malicious actors, leading to unauthorised access and account takeover. One hundred and eighty-seven (187) reports have been recorded as of April 2024, equalling what was recorded for the entire year of 2023. Modus Operandi Malicious actors disguise themselves as familiar contacts o",
+    "titre": "Surge in WhatsApp Account Takeovers",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money",
+      "mobile network",
+      "subscriber"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money",
+          "mobile network",
+          "subscriber"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert27.php",
+    "empreinte_contenu": "d14364533d922ddd4ade6c3addff86b2d8c27ec7bd0748c8e0ec9a14b89e2a17",
+    "date_publication": "2024-05-29",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "cf9144fd937ac1d8646e18914180a8afe23f38c9fdba2870ee307add308f3a23"
+  },
+  {
+    "id": "INT-HIST-20261230-034",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert26.php",
+    "capture": "captures/collecte/INT-HIST-20261230-034.json",
+    "date_collecte": "2026-12-30T00:55:07+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Easter and Eid al-Fitr Season Scams. Background Easter is a major Christian festival that celebrates the death and resurrection of Jesus Christ. Eid al-Fitr is the first of two canonical festivals of Islam that marks the end of Ramadan, the Muslim holy month of fasting. Malicious actors have been observed to take advantage of the heightened commercial activity associated with festive seasons to perpetrate online scams. The Cyber Security Authority (CSA) has between January and March this year, r",
+    "titre": "Easter and Eid al-Fitr Season Scams",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert26.php",
+    "empreinte_contenu": "043bb1fc942db37809c697dc19551d87302750aa80abe2bab61fb9b69cfa5f75",
+    "date_publication": "2024-03-28",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "96616f1a994a5ec4ad060ffcf796594d266660fe94a70f884eef0018d610a3ae"
+  },
+  {
+    "id": "INT-HIST-20261230-035",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert24.php",
+    "capture": "captures/collecte/INT-HIST-20261230-035.json",
+    "date_collecte": "2026-12-30T00:55:09+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Valentine’s Day Scams. Background Valentine’s Day is an occasion when people show their affection for others by sending gifts or items with messages of love. Malicious cyber actors also use the celebration to defraud unsuspecting victims through various schemes. Of the total losses recorded for 2023, at least GH₵ 3,558,940 was lost through online shopping and romance scams.The Cyber Security Authority (CSA) is by this alert reminding the public to exercise caution and due diligence in their onli",
+    "titre": "Valentine’s Day Scams",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert24.php",
+    "empreinte_contenu": "aaa66eb789e52a964a0733015ca7bf7ce24ab6458162d403bfb250bbc7d57d5f",
+    "date_publication": "2024-03-14",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "2b228368cfe551477705096ea67ce02fdad558ecd72a035f137cf87219e6792a"
+  },
+  {
+    "id": "INT-HIST-20261230-036",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert23.php",
+    "capture": "captures/collecte/INT-HIST-20261230-036.json",
+    "date_collecte": "2026-12-30T00:55:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Job Scams on the Rise. Background The Cyber Security Authority (CSA) has over the past few weeks received several reports indicating an increase in job scams using a new approach/tactic. At least fifteen (15) reports have been received through the cybercrime/cybersecurity incident reporting points of contact with victims losing over GH₵ 124,000. Modus Operandi Unsolicited messages are randomly sent to the public via SMS, emails, and messaging platforms like WhatsApp or Telegram. The scammers pos",
+    "titre": "Job Scams on the Rise",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "sms"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "sms"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert23.php",
+    "empreinte_contenu": "75d0e7b39d77d0dcc06e54545f7cfe2a0edc09d92709e0609795b99cda49b68e",
+    "date_publication": "2024-01-16",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "055a74663742b51d915456369392cadc9be8a481ea84468468909d9940d2bd7d"
+  },
+  {
+    "id": "INT-HIST-20261230-037",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert22.php",
+    "capture": "captures/collecte/INT-HIST-20261230-037.json",
+    "date_collecte": "2026-12-30T00:55:11+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Online Shopping Scams. Background ‘Black Friday’, the most recognised online shopping activity of the year starts on Thursday November 23 but comes along with an increase in shopping scams and fraudulent activities. The Cyber Security Authority (CSA) anticipates a surge in the number of scams such as fake online shops, fake promotions, fake gift card or vouchers and online brand impersonations. As of October 31, 320 cases of online fraud have been reported to the CSA leading to losses of over GH",
+    "titre": "Online Shopping Scams",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert22.php",
+    "empreinte_contenu": "7a9fc11e08c740d002adf44db3191ca9456b3dda5f01a48df55f2684d4d9feb6",
+    "date_publication": "2023-11-21",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "bd1ec117988d63299c959213afaa70e7b2eea354b38174a24df35bb70b1842de"
+  },
+  {
+    "id": "INT-HIST-20261230-038",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert21.php",
+    "capture": "captures/collecte/INT-HIST-20261230-038.json",
+    "date_collecte": "2026-12-30T00:55:12+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "WhatsApp Account Takeover. Background The Cyber Security Authority (CSA) has noticed an increase in incidents of individuals falling victim to social engineering and unwittingly sharing their WhatsApp verification codes with malicious actors, leading to unauthorised access and account takeover. At least 64 such reports have been recorded starting in April this year. Modus Operandi Malicious actors after compromising an existing WhatsApp group begin to target members of groups that the initial vi",
+    "titre": "WhatsApp Account Takeover",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert21.php",
+    "empreinte_contenu": "1195036b7dd861aaf8acb5e7d7b408da47fb27e2837c345b4f26ea131f1c2472",
+    "date_publication": "2023-10-31",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "8b54612941ccfe39a60a5f2c925a0844f5b19f61edea813ad4258be847b396ba"
+  },
+  {
+    "id": "INT-HIST-20261230-039",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert20.php",
+    "capture": "captures/collecte/INT-HIST-20261230-039.json",
+    "date_collecte": "2026-12-30T00:55:13+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Online Shopping Scams – Brand Impersonation. Background The Cyber Security Authority (CSA) has noticed a variation of online shopping scam involving the impersonation of well-known local brands. It involves the creation and promotion of false contact information by malicious actors with the intention of defrauding victims. Key Findings Brand Impersonation: The scammers create contact information on Google Maps mimicking known brands, complete with phone numbers that lead to them rather than the ",
+    "titre": "Online Shopping Scams – Brand Impersonation",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert20.php",
+    "empreinte_contenu": "0aee85b19c1e0e3937aa677d57318f4847b953729caf8a1021fb7f14542be874",
+    "date_publication": "2023-09-25",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "56062c9c1fe47c9f62229f3370d38a32b7fd1a8a0b2a57fe5b9a026ac3f4c207"
+  },
+  {
+    "id": "INT-HIST-20261230-040",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert16.php",
+    "capture": "captures/collecte/INT-HIST-20261230-040.json",
+    "date_collecte": "2026-12-30T00:55:17+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Legitimate Mobile Application, “iRecorder” Turns Malicious. Background Information security researchers at ESET, a cybersecurity service provider have discovered that a previously legitimate screen recording mobile application “iRecorder”, has become malicious over the last year and now presents a serious threat to users’ privacy. With over 50,000 installs, the app was first uploaded to the Google Play Store on September 19, 2021. Google has since taken down the application from its Play Store f",
+    "titre": "Legitimate Mobile Application, “iRecorder” Turns Malicious",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "remote access"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert16.php",
+    "empreinte_contenu": "edbec489c26265b1fb3a15759f355753504c6fb1a07fad6d8afbe74a0863a002",
+    "date_publication": "2023-06-30",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "a02aba58de3fb25ef19c040d9c2bcdbf3d2f35a5819dedfdb494e50580a2b427"
+  },
+  {
+    "id": "INT-HIST-20261230-041",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert13.php",
+    "capture": "captures/collecte/INT-HIST-20261230-041.json",
+    "date_collecte": "2026-12-30T00:55:20+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Easter Season Scams. Background Easter is a major Christian festival that celebrates the death, burial and resurrection of Jesus Christ. Malicious actors are likely to take advantage of the season to perpetuate online fraud or scams. The Cyber Security Authority (CSA) is by this alert reminding the public to exercise caution and due diligence during their online activities. Modus Operandi Online Shopping Scams: Malicious actors create fake online shops or impersonate existing businesses on socia",
+    "titre": "Easter Season Scams",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert13.php",
+    "empreinte_contenu": "c306c5e65222c422504956556075144263c77e1bfa9fe85481514128c9e782bb",
+    "date_publication": "2023-04-03",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "e12dffb0e9c1cced055bc2c20ef317bd910d1389ee6815f5e909bd75308cc58b"
+  },
+  {
+    "id": "INT-HIST-20261230-042",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert8.php",
+    "capture": "captures/collecte/INT-HIST-20261230-042.json",
+    "date_collecte": "2026-12-30T00:55:25+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Online Fraudulent Activities Targeting Customers of Banks. Background The Cyber Security Authority (CSA) has received several reports and further observed reports on various social media platforms regarding online fraudulent schemes targeting customers of various banks. Modus Operandi Online Fraud Customers of these Banks first receive an SMS supposedly from their bank informing them that they will be receiving a call from an agent who will be assisting them to link their Ghana Cards with their ",
+    "titre": "Online Fraudulent Activities Targeting Customers of Banks",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "sms"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "sms"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert8.php",
+    "empreinte_contenu": "cb904a604d52fa5b172fc8380592e726c170cd600ff135d9349bf7ff21113257",
+    "date_publication": "2022-11-28",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "37bf011482ba84a1a6f47f0b71243ec2b21189a6caf245c886c08dc0b3ed50df"
+  },
+  {
+    "id": "INT-HIST-20261230-043",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "bjCSIRT — Alertes et avis",
+    "source_url": "https://csirt.bj/ecriture-arbitraire-de-fichiers-affectant-cisco-secure-email-gateway/",
+    "capture": "captures/collecte/INT-HIST-20261230-043.json",
+    "date_collecte": "2026-12-30T00:56:11+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Écriture arbitraire de fichiers affectant Cisco Secure Email Gateway. Origine : bjCSIRT Numéro : 2026/ALERTE/135 APERÇU : Une vulnérabilité critique affectant Cisco Secure Email Gateway permettrait à un acteur malveillant non authentifié d’écrire des fichiers arbitraires et d’exécuter des commandes avec les privilèges root sur les systèmes vulnérables. DESCRIPTION : Cisco Secure Email Gateway est une solution de sécurité destinée à protéger les infrastructures de messagerie électronique contre l",
+    "titre": "Écriture arbitraire de fichiers affectant Cisco Secure Email Gateway",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "messagerie"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "cle_document": "https://csirt.bj/ecriture-arbitraire-de-fichiers-affectant-cisco-secure-email-gateway/",
+    "empreinte_contenu": "f49fe802255bde6061cbd1762c5138f0fae33a8f63e055167c1b05242855e6aa",
+    "date_publication": "2026-10-24",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "BJ",
+    "vulnerabilites": [
+      "CVE-2026-76519"
+    ],
+    "empreinte_sha256": "523589cccef907805af642d0f6d8d5569a043f086d27c75f663875fcb7fbf9e7"
+  },
+  {
+    "id": "INT-HIST-20261230-044",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-nouvelles-failles-critiques-les-applications-metier-sous-pression-5/",
+    "capture": "captures/collecte/INT-HIST-20261230-044.json",
+    "date_collecte": "2026-12-30T00:56:15+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] WAVLINK et Incus : les accès distants des entreprises exposés. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans WAVLINK et Incus. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif ",
+    "titre": "[CRITIQUE] WAVLINK et Incus : les accès distants des entreprises exposés",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-nouvelles-failles-critiques-les-applications-metier-sous-pression-5/",
+    "empreinte_contenu": "a21541f5a6879652288d3e1ff3b0c155f8e95f1217c880334b445cd257666837",
+    "date_publication": "2026-12-15",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-150320",
+      "CVE-2026-150336",
+      "CVE-2026-150340",
+      "CVE-2026-150421",
+      "CVE-2026-150496"
+    ],
+    "empreinte_sha256": "66f5826b9a420df31d5130e47aa0bf549d0f8d989adac09ca65aa66ccbe0ac58"
+  },
+  {
+    "id": "INT-HIST-20261230-045",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-f5-et-cisco-les-pare-feu-perimetriques-exposes/",
+    "capture": "captures/collecte/INT-HIST-20261230-045.json",
+    "date_collecte": "2026-12-30T00:56:16+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] F5 et Cisco : les pare-feu périmétriques exposés. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans F5 et Cisco. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif à appliquer. 2 d’e",
+    "titre": "[CRITIQUE] F5 et Cisco : les pare-feu périmétriques exposés",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-f5-et-cisco-les-pare-feu-perimetriques-exposes/",
+    "empreinte_contenu": "249c3f923bb6e845de1975b13896c5dd9601b29ccaee9aed3e47ed1f052eb1fb",
+    "date_publication": "2026-12-14",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-131530",
+      "CVE-2026-137830",
+      "CVE-2026-143944",
+      "CVE-2026-144435",
+      "CVE-2026-148486"
+    ],
+    "empreinte_sha256": "59e08335f5884c7bb9b7d84a24474bf026cbb1f5f7dfc4e22d657a47c9f1cb64"
+  },
+  {
+    "id": "INT-HIST-20261230-046",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-teamcity-et-fortinet-les-chaines-de-developpement-exposes/",
+    "capture": "captures/collecte/INT-HIST-20261230-046.json",
+    "date_collecte": "2026-12-30T00:56:18+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] TeamCity et Fortinet : les chaînes de développement exposés. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans TeamCity et Fortinet. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correcti",
+    "titre": "[CRITIQUE] TeamCity et Fortinet : les chaînes de développement exposés",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-teamcity-et-fortinet-les-chaines-de-developpement-exposes/",
+    "empreinte_contenu": "aa319a10f98d83a1353debb62ebd5a157676257b075cfd55ffe920715df7a881",
+    "date_publication": "2026-12-11",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-0342",
+      "CVE-2026-136858",
+      "CVE-2026-147577",
+      "CVE-2026-149307",
+      "CVE-2026-149308"
+    ],
+    "empreinte_sha256": "65912ca269a27ff94892a62d0e2053fbdf2e1579e463b3b71a7d809c757ae7f1"
+  },
+  {
+    "id": "INT-HIST-20261230-047",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-drupal-les-sites-web-et-boutiques-en-ligne-exposes/",
+    "capture": "captures/collecte/INT-HIST-20261230-047.json",
+    "date_collecte": "2026-12-30T00:56:23+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Drupal : les sites web et boutiques en ligne exposés. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans Drupal. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif à appliquer. 3 d’en",
+    "titre": "[CRITIQUE] Drupal : les sites web et boutiques en ligne exposés",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "site web"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-drupal-les-sites-web-et-boutiques-en-ligne-exposes/",
+    "empreinte_contenu": "98b5b80ced7610734799610848911b5eccf58f1c8287f54571abdd2134fcda11",
+    "date_publication": "2026-12-06",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-131914",
+      "CVE-2026-132165",
+      "CVE-2026-132224",
+      "CVE-2026-145040",
+      "CVE-2026-145051"
+    ],
+    "empreinte_sha256": "32b908abc4457002bbb3e4775687fbb9169197d7fc3e283f464f9f3f41effa01"
+  },
+  {
+    "id": "INT-HIST-20261230-048",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT.tg — Archives des alertes de sécurité",
+    "source_url": "https://cert.tg/wp-content/uploads/2025/05/20250515-CERT-TG_Alerte-Phishing_SMS-et-Messagerie-v0.1.pdf",
+    "capture": "captures/collecte/INT-HIST-20261230-048.json",
+    "date_collecte": "2026-12-30T00:56:44+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Alerte de sécurité – campagne active de phishing par SMS et Messagerie sur Telegram, WhatsApp et autres réseaux sociaux.. Alerte de sécurité – campagne active de phishing par SMS et Messagerie sur Telegram, WhatsApp et autres réseaux sociaux.",
+    "titre": "Alerte de sécurité – campagne active de phishing par SMS et Messagerie sur Telegram, WhatsApp et autres réseaux sociaux.",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "messagerie",
+      "sms"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie",
+          "sms"
+        ]
+      }
+    ],
+    "cle_document": "https://cert.tg/wp-content/uploads/2025/05/20250515-CERT-TG_Alerte-Phishing_SMS-et-Messagerie-v0.1.pdf",
+    "empreinte_contenu": "733d98bd8996c629ed919501a879a58e6f24a5b1cb8051d6aa1abfd271e60235",
+    "date_publication": "2025-05-15",
+    "date_publication_statut": "source",
+    "contenu_disponible": "notice_seulement_piece_jointe_non_analysee",
+    "preuve_incident_local": false,
+    "pays_source": "TG",
+    "empreinte_sha256": "c09a574bf6d5475b27781f735d5adf0d2be582268ffef80e14490ccec8669636"
+  },
+  {
+    "id": "INT-HIST-20261230-049",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "Uganda National CERT - Advisories",
+    "source_url": "https://www.cert.ug/f5-big-ip-apm-remote-code-execution-flaw-listed-exploited-cve-2026-145717",
+    "capture": "captures/collecte/INT-HIST-20261230-049.json",
+    "date_collecte": "2026-12-30T00:57:11+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "F5 BIG-IP APM Remote Code Execution Flaw Listed as Exploited (CVE-2026-145717). Scope: BIG-IP APM 21.1.0, 17.5.x and 17.1.x with a Virtual Desktop Infrastructure (VDI) profile configured Severity: Red CVE-2026-145717 lets an unauthenticated remote attacker run code inside BIG-IP's Traffic Management Microkernel when APM is provisioned with a VDI profile. It is rated 9.8 under CVSS 3.1 and 9.3 under 4.0. F5 published fixes on December 9 under advisory K000163963, and CISA added the flaw to its Kn",
+    "titre": "F5 BIG-IP APM Remote Code Execution Flaw Listed as Exploited (CVE-2026-145717)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "remote access"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access"
+        ]
+      }
+    ],
+    "cle_document": "https://www.cert.ug/f5-big-ip-apm-remote-code-execution-flaw-listed-exploited-cve-2026-145717",
+    "empreinte_contenu": "b31702c762f4128f992612101ee4a9572967b0950ae5718f6aed7cd3b2a3acb0",
+    "date_publication": "2026-12-10",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "UG",
+    "vulnerabilites": [
+      "CVE-2026-145717"
+    ],
+    "empreinte_sha256": "6c5284932b8ed442247fd9aa537dc387904702870b57855d55fdea9fc78a04be"
+  },
+  {
+    "id": "INT-HIST-20261230-050",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert7.php",
+    "capture": "captures/collecte/INT-HIST-20261230-050.json",
+    "date_collecte": "2026-12-30T00:57:12+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Shopping Season Scams. Background “Black Friday” and “Cyber Monday” mark the beginning of the Christmas shopping season for many households around the world. Many retailers in Ghana are running one promotion or the other to drive sales. With the increasing availability of digital shopping channels, the CSA anticipates a surge in the number of shopping scams such as fake online shops and malware attacks. Modus Operandi Online Fraud Malicious actors create online profiles to promote and sell non-e",
+    "titre": "Shopping Season Scams",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "mobile money"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "mobile money"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert7.php",
+    "empreinte_contenu": "a42a88b5050300942dbf7b578aaf5749a512dd37f2cb2dd76da992cd619d6407",
+    "date_publication": "2022-11-23",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "6e8a2b013456c080b886345c0556ceb87082cfd682354c6202a2a2cf45671e39"
+  },
+  {
+    "id": "INT-HIST-20261230-051",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+    "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-des-produits-de-vmware-0",
+    "capture": "captures/collecte/INT-HIST-20261230-051.json",
+    "date_collecte": "2026-12-30T00:57:21+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilités critiques affectant des produits de VMware. Titre Vulnérabilités critiques affectant des produits de VMware Numéro de Référence Numéro de Référence 73171812/26 Date de publication Date de publication 18 décembre 2026 Niveau de Risque Niveau de Risque Important Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés VMware Cloud Foundation VMware Data Services Manager VMware ESX VMware Fusion VMware Remote Console VMware Telco Cloud Infrastructure VMware Telco",
+    "titre": "Vulnérabilités critiques affectant des produits de VMware",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "telco"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telco"
+        ]
+      }
+    ],
+    "cle_document": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-des-produits-de-vmware-0",
+    "empreinte_contenu": "221ab7cd80ab8c81dc44e001cfff54b9ca6d7f20b9d53b02794ab63d10462266",
+    "date_publication": "2026-12-18",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "MA",
+    "vulnerabilites": [
+      "CVE-2026-149556",
+      "CVE-2026-149557",
+      "CVE-2026-149558",
+      "CVE-2026-149559",
+      "CVE-2026-149560",
+      "CVE-2026-149561",
+      "CVE-2026-149562",
+      "CVE-2026-149563",
+      "CVE-2026-149564",
+      "CVE-2026-149565",
+      "CVE-2026-149566",
+      "CVE-2026-149567"
+    ],
+    "empreinte_sha256": "3ebc0e2f485f816095017c3bc273e5a82bd90554ea126cca2bfca43488b4136b"
+  },
+  {
+    "id": "INT-HIST-20261230-052",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+    "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-plusieurs-plugins-wordpress-0",
+    "capture": "captures/collecte/INT-HIST-20261230-052.json",
+    "date_collecte": "2026-12-30T00:57:43+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilités affectant plusieurs plugins WordPress. Titre Vulnérabilités affectant plusieurs plugins WordPress Numéro de Référence Numéro de Référence 73061812/26 Date de publication Date de publication 18 décembre 2026 Niveau de Risque Niveau de Risque Important Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés Plugin « Testimonial » versions antérieures ou égales à 3.0.4 Plugin « Checkout Field Manager (Checkout Manager) for WooCommerce » versions antérieures ou é",
+    "titre": "Vulnérabilités affectant plusieurs plugins WordPress",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "ERP",
+      "erp",
+      "sms",
+      "subscriber"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "ERP",
+          "erp"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "sms",
+          "subscriber"
+        ]
+      }
+    ],
+    "cle_document": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-plusieurs-plugins-wordpress-0",
+    "empreinte_contenu": "630e5d8b5de6f8b25e1bda66e8f2225b357b6db7997cf944e79ce6db80d36795",
+    "date_publication": "2026-12-18",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "MA",
+    "vulnerabilites": [
+      "CVE-2024-10303",
+      "CVE-2024-23509",
+      "CVE-2025-12179",
+      "CVE-2025-8387",
+      "CVE-2026-104731",
+      "CVE-2026-105075",
+      "CVE-2026-110006",
+      "CVE-2026-110683",
+      "CVE-2026-111742",
+      "CVE-2026-111743",
+      "CVE-2026-112841",
+      "CVE-2026-116521",
+      "CVE-2026-116547",
+      "CVE-2026-118058",
+      "CVE-2026-118236",
+      "CVE-2026-120523",
+      "CVE-2026-120742",
+      "CVE-2026-121015",
+      "CVE-2026-121566",
+      "CVE-2026-121654",
+      "CVE-2026-123126",
+      "CVE-2026-124075",
+      "CVE-2026-124419",
+      "CVE-2026-125002",
+      "CVE-2026-125284",
+      "CVE-2026-125299",
+      "CVE-2026-126700",
+      "CVE-2026-126719",
+      "CVE-2026-127338",
+      "CVE-2026-129325",
+      "CVE-2026-131860",
+      "CVE-2026-132205",
+      "CVE-2026-132253",
+      "CVE-2026-132599",
+      "CVE-2026-133331",
+      "CVE-2026-133408",
+      "CVE-2026-133427",
+      "CVE-2026-135013",
+      "CVE-2026-135648",
+      "CVE-2026-135662",
+      "CVE-2026-136074",
+      "CVE-2026-136086",
+      "CVE-2026-136532",
+      "CVE-2026-136595",
+      "CVE-2026-136603",
+      "CVE-2026-136892",
+      "CVE-2026-137055",
+      "CVE-2026-137118",
+      "CVE-2026-137121",
+      "CVE-2026-137139",
+      "CVE-2026-137947",
+      "CVE-2026-138524",
+      "CVE-2026-138541",
+      "CVE-2026-141003",
+      "CVE-2026-141081",
+      "CVE-2026-141082",
+      "CVE-2026-141368",
+      "CVE-2026-141422",
+      "CVE-2026-141463",
+      "CVE-2026-142461",
+      "CVE-2026-142484",
+      "CVE-2026-143984",
+      "CVE-2026-143989",
+      "CVE-2026-144010",
+      "CVE-2026-144012",
+      "CVE-2026-144024",
+      "CVE-2026-144041",
+      "CVE-2026-144046",
+      "CVE-2026-144056",
+      "CVE-2026-144059",
+      "CVE-2026-144097",
+      "CVE-2026-144105",
+      "CVE-2026-144121",
+      "CVE-2026-144123",
+      "CVE-2026-144149",
+      "CVE-2026-144164",
+      "CVE-2026-144165",
+      "CVE-2026-144168",
+      "CVE-2026-144219",
+      "CVE-2026-144258",
+      "CVE-2026-144398",
+      "CVE-2026-145201",
+      "CVE-2026-145206",
+      "CVE-2026-145549",
+      "CVE-2026-146632",
+      "CVE-2026-146672",
+      "CVE-2026-146736",
+      "CVE-2026-147299",
+      "CVE-2026-147300",
+      "CVE-2026-147306",
+      "CVE-2026-147308",
+      "CVE-2026-147309",
+      "CVE-2026-147315",
+      "CVE-2026-147320",
+      "CVE-2026-147720",
+      "CVE-2026-147781",
+      "CVE-2026-148128",
+      "CVE-2026-148129",
+      "CVE-2026-148132",
+      "CVE-2026-148133",
+      "CVE-2026-148642",
+      "CVE-2026-148645",
+      "CVE-2026-148648",
+      "CVE-2026-148655",
+      "CVE-2026-148658",
+      "CVE-2026-148661",
+      "CVE-2026-148723",
+      "CVE-2026-148730",
+      "CVE-2026-148733",
+      "CVE-2026-148736",
+      "CVE-2026-148738",
+      "CVE-2026-148739",
+      "CVE-2026-148741",
+      "CVE-2026-148743",
+      "CVE-2026-148745",
+      "CVE-2026-148749",
+      "CVE-2026-148756",
+      "CVE-2026-148761",
+      "CVE-2026-148775",
+      "CVE-2026-148777",
+      "CVE-2026-148781",
+      "CVE-2026-148787",
+      "CVE-2026-148795",
+      "CVE-2026-148796",
+      "CVE-2026-148797",
+      "CVE-2026-148799",
+      "CVE-2026-148803",
+      "CVE-2026-148818",
+      "CVE-2026-148819",
+      "CVE-2026-148820",
+      "CVE-2026-148824",
+      "CVE-2026-149544",
+      "CVE-2026-149586",
+      "CVE-2026-149587",
+      "CVE-2026-149593",
+      "CVE-2026-149698",
+      "CVE-2026-149866",
+      "CVE-2026-150449",
+      "CVE-2026-150554",
+      "CVE-2026-150558",
+      "CVE-2026-150559",
+      "CVE-2026-150560",
+      "CVE-2026-150561",
+      "CVE-2026-150563",
+      "CVE-2026-150627",
+      "CVE-2026-150817",
+      "CVE-2026-150851",
+      "CVE-2026-150885",
+      "CVE-2026-150912",
+      "CVE-2026-150913",
+      "CVE-2026-150914",
+      "CVE-2026-150936",
+      "CVE-2026-150955",
+      "CVE-2026-150956",
+      "CVE-2026-150957",
+      "CVE-2026-150960",
+      "CVE-2026-150997",
+      "CVE-2026-151006",
+      "CVE-2026-151007",
+      "CVE-2026-151008",
+      "CVE-2026-151010",
+      "CVE-2026-151013",
+      "CVE-2026-151635",
+      "CVE-2026-151679",
+      "CVE-2026-151749",
+      "CVE-2026-151956",
+      "CVE-2026-151959",
+      "CVE-2026-151961",
+      "CVE-2026-152304",
+      "CVE-2026-152306",
+      "CVE-2026-152319",
+      "CVE-2026-152342",
+      "CVE-2026-152375",
+      "CVE-2026-152413",
+      "CVE-2026-152421",
+      "CVE-2026-152431",
+      "CVE-2026-152461",
+      "CVE-2026-152479",
+      "CVE-2026-152595",
+      "CVE-2026-152596",
+      "CVE-2026-152597",
+      "CVE-2026-152598",
+      "CVE-2026-152856",
+      "CVE-2026-152857",
+      "CVE-2026-152858",
+      "CVE-2026-61999",
+      "CVE-2026-83529",
+      "CVE-2026-89433",
+      "CVE-2026-9020",
+      "CVE-2026-92614",
+      "CVE-2026-93397",
+      "CVE-2026-94172"
+    ],
+    "empreinte_sha256": "8a9206f36e3526b3a8417baa664abf4fa166b9a68859f1a62ee40075b3f5e102"
+  },
+  {
+    "id": "INT-HIST-20261230-053",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "bjCSIRT — Alertes et avis",
+    "source_url": "https://csirt.bj/vulnerabilite-contournement-authentification-globalprotect-paloaltonetworks/",
+    "capture": "captures/collecte/INT-HIST-20261230-053.json",
+    "date_collecte": "2026-12-30T00:57:56+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilité de contournement d’authentification affectant GlobalProtect de Palo Alto Networks. Origine : bjCSIRT Numéro : 2026/ALERTE/131 APERÇU : Une vulnérabilité affectant GlobalProtect de Palo Alto Networks permettrait à un acteur malveillant non authentifié de contourner les restrictions de sécurité et d’établir une connexion VPN non autorisée sur les systèmes affectés. Cette vulnérabilité fait l’objet d’une exploitation avérée. DESCRIPTION : GlobalProtect est une solution de Palo Alto Ne",
+    "titre": "Vulnérabilité de contournement d’authentification affectant GlobalProtect de Palo Alto Networks",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://csirt.bj/vulnerabilite-contournement-authentification-globalprotect-paloaltonetworks/",
+    "empreinte_contenu": "0a9c06e1c9f54b304a064768c257359e364262fa350975ac75154abca1761421",
+    "date_publication": "2026-10-21",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "BJ",
+    "vulnerabilites": [
+      "CVE-2026-0257"
+    ],
+    "empreinte_sha256": "dad45a6aa56dee422ae6ebf9e9dd226c3ab9e12beb902c214d0e127782cf4a73"
+  },
+  {
+    "id": "INT-HIST-20261230-054",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "bjCSIRT — Alertes et avis",
+    "source_url": "https://csirt.bj/dysfonctionnement-des-serveurs-microsoft-exchange-apres-installation-des-mises-a-jour-de-securite-windows-server-doctobre-2026/",
+    "capture": "captures/collecte/INT-HIST-20261230-054.json",
+    "date_collecte": "2026-12-30T00:57:58+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Dysfonctionnement des serveurs Microsoft Exchange après installation des mises à jour de sécurité Windows Server d’octobre 2026. Origine : bjCSIRT Numéro : 2026/ALERTE/129 APERÇU : Les mises à jour de sécurité de Windows Server d’ octobre 2026 peuvent empêcher la connexion des utilisateurs à Outlook , bloquer l’acheminement des courriers électroniques et perturber la réplication des boîtes aux lettres sur les serveurs Exchange . DESCRIPTION : Microsoft Exchange Server est la solution de messager",
+    "titre": "Dysfonctionnement des serveurs Microsoft Exchange après installation des mises à jour de sécurité Windows Server d’octobre 2026",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "messagerie"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "cle_document": "https://csirt.bj/dysfonctionnement-des-serveurs-microsoft-exchange-apres-installation-des-mises-a-jour-de-securite-windows-server-doctobre-2026/",
+    "empreinte_contenu": "25f50fc19ac045355e492ad81c8a14ce508d6dae30debf5ab5d2ed8a4aa7c663",
+    "date_publication": "2026-10-21",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "BJ",
+    "empreinte_sha256": "2dc8f5a399435507936725977b60ff8c60b2da386dcc3140c4866ca380f6c184"
+  },
+  {
+    "id": "INT-HIST-20261230-055",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-faille-critique-dans-vmware-contournement-dauthentification/",
+    "capture": "captures/collecte/INT-HIST-20261230-055.json",
+    "date_collecte": "2026-12-30T00:58:06+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Faille critique dans VMware : contournement d’authentification. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans VMware et Cisco. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif ",
+    "titre": "[CRITIQUE] Faille critique dans VMware : contournement d’authentification",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-faille-critique-dans-vmware-contournement-dauthentification/",
+    "empreinte_contenu": "75aaf4799308f3979be9c9007529041a79c6a00d47bccd7dd80b5d7b3d3c4530",
+    "date_publication": "2026-12-02",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2025-42884",
+      "CVE-2026-123890",
+      "CVE-2026-138082",
+      "CVE-2026-138090",
+      "CVE-2026-76466"
+    ],
+    "empreinte_sha256": "597afed15320219139b3486bd13ba4ce01c73a0f9f17b77e8044f7b642341be4"
+  },
+  {
+    "id": "INT-HIST-20261230-056",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DJ-CERT — Alertes de sécurité",
+    "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/UnAGWK7",
+    "capture": "captures/collecte/INT-HIST-20261230-056.json",
+    "date_collecte": "2026-12-30T00:58:28+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilité Critique dans Palo Alto Networks GlobalProtect VPN. Autorité Nationale de Cybersécurité 01-06-2026 BULLETIN D'ALERTES Object Vulnérabilité Critique dans Palo Alto Networks GlobalProtect VPN Réference 1481 Date de Publication 2026-06-01 Sévérité Critique IMPACT : Contournement d’authentification Accès non autorisé au réseau interne Exécution de code à distance possible Risque élevé de compromission complète du périmètre SYSTÉME AFFECTÉ : Palo Alto Networks PAN-OS versions 9.1, 10.1,",
+    "titre": "Vulnérabilité Critique dans Palo Alto Networks GlobalProtect VPN",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cert.gouv.dj/Alertes/getAlertesDetails/UnAGWK7",
+    "empreinte_contenu": "92bb055324cf490cfe3aae011610b4092af48579c0c50397216215e9467f6c31",
+    "date_publication": "2026-06-01",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "DJ",
+    "vulnerabilites": [
+      "CVE-2026-0257"
+    ],
+    "empreinte_sha256": "37e3c9e04b02cf2cc88e241cd9279a352095a3e5ab0ad13538068de0ef7fad95"
+  },
+  {
+    "id": "INT-HIST-20261230-057",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DJ-CERT — Alertes de sécurité",
+    "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/ovah3QC",
+    "capture": "captures/collecte/INT-HIST-20261230-057.json",
+    "date_collecte": "2026-12-30T00:58:30+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Multiples vulnérabilités dans les plugins WordPress. Autorité Nationale de Cybersécurité 23-05-2026 BULLETIN D'ALERTES Object Multiples vulnérabilités dans les plugins WordPress Réference 1477 Date de Publication 2026-05-22 Sévérité Critique IMPACT : Exécution du code arbitraire à distance ; Injection de code malveillant ; Elévation de privilèges ; Accès aux informations confidentielles ; Compromission de site web ; SYSTÉME AFFECTÉ : Plugin « easy-elements » versions antérieures ou égale 1.4.5 ;",
+    "titre": "Multiples vulnérabilités dans les plugins WordPress",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "ERP",
+      "erp",
+      "site web"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "ERP",
+          "erp"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "cle_document": "https://cert.gouv.dj/Alertes/getAlertesDetails/ovah3QC",
+    "empreinte_contenu": "2108185b83bcfaa2173087e4f0272294ec0966b31df2c6097dc0b23b791b9cde",
+    "date_publication": "2026-05-22",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "DJ",
+    "vulnerabilites": [
+      "CVE-2026-39531",
+      "CVE-2026-4834",
+      "CVE-2026-5118",
+      "CVE-2026-6960",
+      "CVE-2026-9018"
+    ],
+    "empreinte_sha256": "4169b527bc71ae05aa4ab112959c00548572b3f6c4d21289bb758df6ed395614"
+  },
+  {
+    "id": "INT-HIST-20261230-058",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "TZ-CERT - Security Advisories",
+    "source_url": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-25-0113-multiple-rce-vulnerabilities-in-hp-products-cve-2022-1471-cve-2025-24813-cve-2024-3596",
+    "capture": "captures/collecte/INT-HIST-20261230-058.json",
+    "date_collecte": "2026-12-30T00:58:36+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Multiple RCE Vulnerabilities in HP products (CVE-2022-1471, CVE-2025-24813, CVE-2024-3596). Multiple RCE Vulnerabilities in HP products (CVE-2022-1471, CVE-2025-24813, CVE-2024-3596) Published On: Sep 29, 2025 15:03 Advisory No: TZCERT-SA-25-0113 Source: HP Software Affected: HPE Telco Intelligent Assurance, HPE Aruba Networking Overview HPE Telco Intelligent Assurance and HPE Aruba Networking are affected by critical vulnerabilities. Exploitation of these vulnerabilities may allow an attacker t",
+    "titre": "Multiple RCE Vulnerabilities in HP products (CVE-2022-1471, CVE-2025-24813, CVE-2024-3596)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "telco"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telco"
+        ]
+      }
+    ],
+    "cle_document": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-25-0113-multiple-rce-vulnerabilities-in-hp-products-cve-2022-1471-cve-2025-24813-cve-2024-3596",
+    "empreinte_contenu": "3cd9a19e4ba46eea84eedbfb30068a2433b6baf9949d95a7ca69b302088552ae",
+    "date_publication": "2025-09-29",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "TZ",
+    "vulnerabilites": [
+      "CVE-2022-1471",
+      "CVE-2024-3596",
+      "CVE-2025-24813"
+    ],
+    "empreinte_sha256": "bd6582ef88870147ed66287da5e33a9c8b511d20f78457e94b2d71e4c1323d6c"
+  },
+  {
+    "id": "INT-HIST-20261230-059",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "TZ-CERT - Alerts and Warnings",
+    "source_url": "https://www.tzcert.go.tz/index.php/publication/TZCERT-SU-26-4266-ubuntu-security-update",
+    "capture": "captures/collecte/INT-HIST-20261230-059.json",
+    "date_collecte": "2026-12-30T00:58:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "TZCERT-SU-26-4266 (Ubuntu Security Update). TZCERT-SU-26-4266 (Ubuntu Security Update) Published On: Dec 18, 2026 13:15 Reference No: TZCERT-SU-26-4266 Ubuntu has released security updates to address vulnerabilities in its multiple products. Exploitation of these vulnerabilities may allow an attacker to take control of an affected system. Users and Administrators are encouraged to review Ubuntu Security Notices dated 11th to 18th December 2026 and apply necessary updates.",
+    "titre": "TZCERT-SU-26-4266 (Ubuntu Security Update)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "Ubuntu",
+      "ubuntu"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "cle_document": "https://www.tzcert.go.tz/index.php/publication/TZCERT-SU-26-4266-ubuntu-security-update",
+    "empreinte_contenu": "072dd539db449415a534bc8f00517ec42deeae6ab632d2f75e99bdd4c0c58ee0",
+    "date_publication": "2026-12-18",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "TZ",
+    "empreinte_sha256": "00f6d6426a6f6c93ee83599f1785df49fd706c474bb834a92e56d495ef5eaf96"
+  },
+  {
+    "id": "INT-HIST-20261230-060",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "Uganda National CERT - Advisories",
+    "source_url": "https://www.cert.ug/two-critical-sharepoint-server-flaws-allow-unauthenticated-remote-code-execution-cve-2026-130196",
+    "capture": "captures/collecte/INT-HIST-20261230-060.json",
+    "date_collecte": "2026-12-30T00:58:57+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Two Critical SharePoint Server Flaws Allow Unauthenticated Remote Code Execution (CVE-2026-130196 / CVE-2026-136562). Scope: Microsoft SharePoint Server. Check Microsoft's advisories for the affected editions. Severity: Amber Both flaws are rated 9.8 and need no login. CVE-2026-130196 comes from deserialization of untrusted data, and CVE-2026-136562 is a heap based buffer overflow. Both are reachable over the network, and Microsoft rates exploitation as more likely. No exploitation has been repo",
+    "titre": "Two Critical SharePoint Server Flaws Allow Unauthenticated Remote Code Execution (CVE-2026-130196 / CVE-2026-136562)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "remote access"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access"
+        ]
+      }
+    ],
+    "cle_document": "https://www.cert.ug/two-critical-sharepoint-server-flaws-allow-unauthenticated-remote-code-execution-cve-2026-130196",
+    "empreinte_contenu": "72c451dcf8679b916e43470f66b181d6272079c6042ccd0e2031a4671c1a00ff",
+    "date_publication": "2026-12-09",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "UG",
+    "vulnerabilites": [
+      "CVE-2026-130196",
+      "CVE-2026-136562",
+      "CVE-2026-142748"
+    ],
+    "empreinte_sha256": "c9f6c69ad15b08dfa9e36b794c5a002b98eaa87b8f57d5aa3b45cc1c6db35a26"
+  },
+  {
+    "id": "INT-HIST-20261230-061",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CERT-GH / CSA - Alerts",
+    "source_url": "https://www.csa.gov.gh/cert-gh-alert1.php",
+    "capture": "captures/collecte/INT-HIST-20261230-061.json",
+    "date_collecte": "2026-12-30T00:59:05+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Android malware harvesting banking credential. Background A new Android banking trojan (Xenomorph) with over 50,000 installations has been observed distributed via the official Google Play Store to harvest sensitive information, especially financial information of its users. The malware masquerades itself as a legitimate productivity application such as “Fast Cleaner”, a generic performance-boosting app ostensibly meant to clear junk, increase device speed and optimize battery life to trick unaw",
+    "titre": "Android malware harvesting banking credential",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "sms"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "sms"
+        ]
+      }
+    ],
+    "cle_document": "https://www.csa.gov.gh/cert-gh-alert1.php",
+    "empreinte_contenu": "ee72266bc2bec9eb75b3ef7cde49db9fd10458940d41a948886ca9e177d7c93e",
+    "date_publication": "2022-02-23",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "GH",
+    "empreinte_sha256": "246a38aa57dec74f02b6272125f68cafe3d52ee75f8f21b3c500ddab54623662"
+  },
+  {
+    "id": "INT-HIST-20261230-062",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+    "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-activement-exploitee-affectant-cisco-secure-firewall-adaptive-0",
+    "capture": "captures/collecte/INT-HIST-20261230-062.json",
+    "date_collecte": "2026-12-30T00:59:28+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilité critique activement exploitée affectant Cisco Secure Firewall Adaptive Security Appliance et Secure Firewall Threat Defense Software. Titre Vulnérabilité critique activement exploitée affectant Cisco Secure Firewall Adaptive Security Appliance et Secure Firewall Threat Defense Software Numéro de Référence Numéro de Référence 72911712/26 Date de publication Date de publication 17 décembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèm",
+    "titre": "Vulnérabilité critique activement exploitée affectant Cisco Secure Firewall Adaptive Security Appliance et Secure Firewall Threat Defense Software",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "remote access",
+      "ssl vpn",
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access",
+          "ssl vpn",
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-activement-exploitee-affectant-cisco-secure-firewall-adaptive-0",
+    "empreinte_contenu": "8c8eddf84c07db427822ccd6d97f578e487996442c42cf5f6a09c2d6648a1fbf",
+    "date_publication": "2026-12-17",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "MA",
+    "vulnerabilites": [
+      "CVE-2026-131524"
+    ],
+    "empreinte_sha256": "f9d1a2a4ee22c42b87d81cf55143c0911814765f1833405b45fd995e0e09dd83"
+  },
+  {
+    "id": "INT-HIST-20261230-063",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+    "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-activement-exploitee-affectant-des-produits-vmware",
+    "capture": "captures/collecte/INT-HIST-20261230-063.json",
+    "date_collecte": "2026-12-30T00:59:40+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilité critique activement exploitée affectant des produits VMware. Titre Vulnérabilité critique activement exploitée affectant des produits VMware Numéro de Référence Numéro de Référence 72851612/26 Date de publication Date de publication 16 décembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés VMware Cloud Foundation / VMware vSphere Foundation vCenter 9.1.x.x versions antérieures à 9.1.2 VMware Cloud Found",
+    "titre": "Vulnérabilité critique activement exploitée affectant des produits VMware",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "telco"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telco"
+        ]
+      }
+    ],
+    "cle_document": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-activement-exploitee-affectant-des-produits-vmware",
+    "empreinte_contenu": "ea9bf8df7537ddd43c30c85d8820a520fb45189a391c4b69240a52c2a653e5d6",
+    "date_publication": "2026-12-16",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "MA",
+    "vulnerabilites": [
+      "CVE-2026-123903"
+    ],
+    "empreinte_sha256": "1c13579ef838b056a03d320201096c8ca42bc269fb4f7cdd8143c4654173c8db"
+  },
+  {
+    "id": "INT-HIST-20261230-064",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+    "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-openvpn-0",
+    "capture": "captures/collecte/INT-HIST-20261230-064.json",
+    "date_collecte": "2026-12-30T00:59:42+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilités dans OpenVPN. Titre Vulnérabilités dans OpenVPN Numéro de Référence Numéro de Référence 72831612/26 Date de publication Date de publication 16 décembre 2026 Niveau de Risque Niveau de Risque Important Niveau d'Impact Niveau d'Impact Important Systèmes affectés: Systèmes affectés OpenVPN de la version 2.4.0 à la version 2.7.9 OpenVPN de la version 2.7_alpha1 à la version 2.7.9 Identificateurs externes: Identificateurs externes CVE-2026-142094; CVE-2026-135412; CVE-2026-142125 Bilan",
+    "titre": "Vulnérabilités dans OpenVPN",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-openvpn-0",
+    "empreinte_contenu": "f1bc30235fa745bbacf66ea6dbe321322a0980c89981c648d0c1c24184563b40",
+    "date_publication": "2026-12-16",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "MA",
+    "vulnerabilites": [
+      "CVE-2026-135412",
+      "CVE-2026-142094",
+      "CVE-2026-142125"
+    ],
+    "empreinte_sha256": "9b9acbd37175de7d45f4265aed4d2df30e66b777675797845989dcff731c85b7"
+  },
+  {
+    "id": "INT-HIST-20261230-065",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "bjCSIRT — Alertes et avis",
+    "source_url": "https://csirt.bj/multiples-vulnerabilites-affectant-roundcube-webmail-2/",
+    "capture": "captures/collecte/INT-HIST-20261230-065.json",
+    "date_collecte": "2026-12-30T00:59:50+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Multiples vulnérabilités affectant Roundcube Webmail. Origine : bjCSIRT Numéro : 2026/ALERTE/126 APERÇU : De multiples vulnérabilité s affectant Roundcube Webmail permettrai en t à un acteur malveillant d’ exécuter du code arbitraire à distance , de provoquer une falsification de requêtes côté s erveur et de compromettre la confidentialité et l’intégrité des données sur les systèmes affectés . DESCRIPTION : Roundcube Webmail est un client de messagerie web open source qui permet aux utilisateurs",
+    "titre": "Multiples vulnérabilités affectant Roundcube Webmail",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "messagerie"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "cle_document": "https://csirt.bj/multiples-vulnerabilites-affectant-roundcube-webmail-2/",
+    "empreinte_contenu": "9bf33736d53fb6144bf181189a6dd41c44d0ba9099d7c24a525369a9a33ad89b",
+    "date_publication": "2026-10-20",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "BJ",
+    "empreinte_sha256": "0e5224f6b47fb2b1dc056a0fcb63320f18b569e1842b46939253f18c25e4fe35"
+  },
+  {
+    "id": "INT-HIST-20261230-066",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-campagnes-actives-contre-drupal-et-synology/",
+    "capture": "captures/collecte/INT-HIST-20261230-066.json",
+    "date_collecte": "2026-12-30T00:59:55+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Campagnes actives contre Drupal et Synology. Alerte de sécurité — 4 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans Drupal et Synology. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif à appliquer. 4 d",
+    "titre": "[CRITIQUE] Campagnes actives contre Drupal et Synology",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "site web"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-campagnes-actives-contre-drupal-et-synology/",
+    "empreinte_contenu": "e9b1d8554cecda2e221c2e83eb76c18e9152cd52ba13e5e2a57a0525f072554f",
+    "date_publication": "2026-11-25",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2024-10441",
+      "CVE-2026-131914",
+      "CVE-2026-132165",
+      "CVE-2026-132224"
+    ],
+    "empreinte_sha256": "7108789414be1ebc7732f42e3a3287f173a44292601d4cf332253cf5a5877834"
+  },
+  {
+    "id": "INT-HIST-20261230-067",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-misp-contournement-dauthentification-deni-de-service-non-authentifie-et-37-failles-corrigees/",
+    "capture": "captures/collecte/INT-HIST-20261230-067.json",
+    "date_collecte": "2026-12-30T00:59:57+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] MISP : contournement d’authentification, deni de service non authentifie et 37 failles corrigees. Le Centre de Reponse aux Incidents de Securite Informatique (CIRT.cm) alerte les organisations camerounaises sur une vague de corrections de securite majeure dans MISP, la plateforme de partage d’information sur les menaces massivement deployee au sein des CSIRT, des CERT sectoriels et des equipes de defense africaines. Les failles ont ete publiees sous la reference 2.5.52, puis completee",
+    "titre": "[CRITIQUE] MISP : contournement d’authentification, deni de service non authentifie et 37 failles corrigees",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "Ubuntu",
+      "ubuntu"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-misp-contournement-dauthentification-deni-de-service-non-authentifie-et-37-failles-corrigees/",
+    "empreinte_contenu": "a51e65bc08fe16de892c0b4c0b92c68c98759e75c8baaf7f896a253558296b6e",
+    "date_publication": "2026-11-24",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-127016",
+      "CVE-2026-127046",
+      "CVE-2026-135239",
+      "CVE-2026-135245",
+      "CVE-2026-135249",
+      "CVE-2026-135250",
+      "CVE-2026-135252",
+      "CVE-2026-135256",
+      "CVE-2026-135258",
+      "CVE-2026-135260",
+      "CVE-2026-135261"
+    ],
+    "empreinte_sha256": "d72b5dcaa0df3590c043b944641e5e238512b4f315b7d718784e9fccad3650d6"
+  },
+  {
+    "id": "INT-HIST-20261230-068",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-campagnes-actives-contre-apache-et-cisco/",
+    "capture": "captures/collecte/INT-HIST-20261230-068.json",
+    "date_collecte": "2026-12-30T01:00:01+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Campagnes actives contre Apache et Cisco. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans Apache et VMware. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif à appliquer. 3 d’entr",
+    "titre": "[CRITIQUE] Campagnes actives contre Apache et Cisco",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-campagnes-actives-contre-apache-et-cisco/",
+    "empreinte_contenu": "e11832f9565e14c4eb97743e217c497c6ff07af9a08c1620bbdad46a817263d6",
+    "date_publication": "2026-11-21",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-123890",
+      "CVE-2026-129448",
+      "CVE-2026-130786",
+      "CVE-2026-133680",
+      "CVE-2026-76466"
+    ],
+    "empreinte_sha256": "7d51445a0a1a762ef0fcc5b5909ab88327d42b1f67f49193e6cb55889e435e9e"
+  },
+  {
+    "id": "INT-HIST-20261230-069",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-cisco-execution-de-code-a-distance-3-failles-deja-exploitees/",
+    "capture": "captures/collecte/INT-HIST-20261230-069.json",
+    "date_collecte": "2026-12-30T01:00:02+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Cisco : exécution de code à distance, 3 failles déjà exploitées. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans Cisco et D-Link. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif",
+    "titre": "[CRITIQUE] Cisco : exécution de code à distance, 3 failles déjà exploitées",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-cisco-execution-de-code-a-distance-3-failles-deja-exploitees/",
+    "empreinte_contenu": "dd5ab226c184c550fc0a23a17fb06a72e40e4ca25dce2b84953719eedd68df84",
+    "date_publication": "2026-11-20",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-102895",
+      "CVE-2026-111793",
+      "CVE-2026-130778",
+      "CVE-2026-133493",
+      "CVE-2026-20320"
+    ],
+    "empreinte_sha256": "f9c487c460f3570530916642d3d50acceac22edd6cf7f15ea1f3ae4182a88d95"
+  },
+  {
+    "id": "INT-HIST-20261230-070",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/nginx-ten-year-old-critical-vulnerability-in-http-2/",
+    "capture": "captures/collecte/INT-HIST-20261230-070.json",
+    "date_collecte": "2026-12-30T01:00:02+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "NGINX: ten year old critical vulnerability in HTTP/2. Five critical vulnerabilities have been fixed in NGINX, the most widely used web server and reverse proxy. The most severe, tracked as CVE-2026-123007 and nicknamed “nginx2root” (CVSS 9.2), has existed for nearly ten years in the HTTP/2 module. It allows an unauthenticated attacker to execute code remotely on any NGINX server with HTTP/2 enabled, which is the case for most HTTPS sites. A proof of concept is already public. Affected versions: ",
+    "titre": "NGINX: ten year old critical vulnerability in HTTP/2",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "Ubuntu",
+      "ubuntu"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/nginx-ten-year-old-critical-vulnerability-in-http-2/",
+    "empreinte_contenu": "90156019630334b08e8ce164beb29d1f64c7eb0a40f2b1c93e018e276f010093",
+    "date_publication": "2026-11-19",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-123007"
+    ],
+    "empreinte_sha256": "a530730140558bedf87ee91a0095bc48419b786038da4e1f1b065793b199a131"
+  },
+  {
+    "id": "INT-HIST-20261230-071",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/nginx-vulnerabilite-critique-vieille-de-dix-ans-dans-http-2/",
+    "capture": "captures/collecte/INT-HIST-20261230-071.json",
+    "date_collecte": "2026-12-30T01:00:03+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "NGINX : vulnérabilité critique vieille de dix ans dans HTTP/2. Cinq vulnérabilités critiques ont été corrigées dans NGINX, le serveur web et proxy inverse le plus répandu. La plus grave, référencée CVE-2026-123007 et surnommée « nginx2root » (score CVSS 9.2), existe depuis près de dix ans dans le module HTTP/2. Elle permet à un attaquant non authentifié d’exécuter du code à distance sur tout serveur NGINX dont HTTP/2 est activé, ce qui est le cas de la plupart des sites HTTPS. Une preuve de conc",
+    "titre": "NGINX : vulnérabilité critique vieille de dix ans dans HTTP/2",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "Ubuntu",
+      "ubuntu"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/nginx-vulnerabilite-critique-vieille-de-dix-ans-dans-http-2/",
+    "empreinte_contenu": "ad33a15423286bb60016da33fd340d1b7ec92e1ef8d11a4e8035469bc9ce2ae5",
+    "date_publication": "2026-11-19",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-123007"
+    ],
+    "empreinte_sha256": "3c8d73cc92c755d029c5f87ce1a662865336537aad209b108b7c7eee96646661"
+  },
+  {
+    "id": "INT-HIST-20261230-072",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DJ-CERT — Alertes de sécurité",
+    "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/KoFdxnw",
+    "capture": "captures/collecte/INT-HIST-20261230-072.json",
+    "date_collecte": "2026-12-30T01:00:15+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnerabilites Critique sur les Systemes Linux. Autorité Nationale de Cybersécurité 09-05-2026 BULLETIN D'ALERTES Object Vulnerabilites Critique sur les Systemes Linux Réference 1467 Date de Publication 2026-05-09 Sévérité Critique IMPACT : Élévation de privilèges SYSTÉME AFFECTÉ : La vulnérabilité touche les noyaux Linux publiés depuis 2017. Toutes les distributions actuelles sont considérées comme vulnérables (Ubuntu, Debian, RHEL, AlmaLinux, Rocky Linux, Fedora, etc.). DÉSCRIPTION : Le 8 mai ",
+    "titre": "Vulnerabilites Critique sur les Systemes Linux",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "Ubuntu",
+      "ubuntu"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "cle_document": "https://cert.gouv.dj/Alertes/getAlertesDetails/KoFdxnw",
+    "empreinte_contenu": "bbd95d9b7fd666d7d6eb7e2cde6946db956b25a21fd32ac062bfeb878272a125",
+    "date_publication": "2026-05-09",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "DJ",
+    "vulnerabilites": [
+      "CVE-2026-43284",
+      "CVE-2026-43500"
+    ],
+    "empreinte_sha256": "181a9fc65fceda1b52cf530468eb994dbbef09b257b13914bf727607dc145393"
+  },
+  {
+    "id": "INT-HIST-20261230-073",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DJ-CERT — Alertes de sécurité",
+    "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/DoqkpKA",
+    "capture": "captures/collecte/INT-HIST-20261230-073.json",
+    "date_collecte": "2026-12-30T01:00:17+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilité critique dans cPanel & WHM. Autorité Nationale de Cybersécurité 03-05-2026 BULLETIN D'ALERTES Object Vulnérabilité critique dans cPanel & WHM Réference 1464 Date de Publication 2026-05-03 Sévérité Critique IMPACT : • Exécution de code arbitraire (à distance) • Élévation de privilèges • Contournement de la politique de sécurité • Atteinte à la confidentialité des données • Atteinte à l'intégrité des données SYSTÉME AFFECTÉ : • cPanel & WHM toutes versions supérieures à 11.40 jusqu'à",
+    "titre": "Vulnérabilité critique dans cPanel & WHM",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "messagerie"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "cle_document": "https://cert.gouv.dj/Alertes/getAlertesDetails/DoqkpKA",
+    "empreinte_contenu": "0514eaac7aabbaca6e1e1383aacbef477535b7f7eb86c8e4e1e258e1846addc4",
+    "date_publication": "2026-05-03",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "DJ",
+    "vulnerabilites": [
+      "CVE-2026-41940"
+    ],
+    "empreinte_sha256": "7bdd8d63e6b03c7c5d4ad059b852b753d38450cf560b76eb10edce4408bedd82"
+  },
+  {
+    "id": "INT-HIST-20261230-074",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DJ-CERT — Alertes de sécurité",
+    "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/LdSgGl9",
+    "capture": "captures/collecte/INT-HIST-20261230-074.json",
+    "date_collecte": "2026-12-30T01:00:18+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilité Critique dans les distributions Linux. Autorité Nationale de Cybersécurité 03-05-2026 BULLETIN D'ALERTES Object Vulnérabilité Critique dans les distributions Linux Réference 1465 Date de Publication 2026-05-03 Sévérité Critique IMPACT : Elévation de privilèges ; Injection du code arbitraire ; SYSTÉME AFFECTÉ : Linux kernel versions 4.14 et ultérieures, versions antérieures à 6.18.22, 6.19.12 et 7.0 (y compris les branches en fin de vie intégrant le commit 72548b093ee3). DÉSCRIPTION",
+    "titre": "Vulnérabilité Critique dans les distributions Linux",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "Ubuntu",
+      "ubuntu"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "cle_document": "https://cert.gouv.dj/Alertes/getAlertesDetails/LdSgGl9",
+    "empreinte_contenu": "735a2fc6097da62cc87d6d77039dd7eced8747543b04788d30413e8fcc953a84",
+    "date_publication": "2026-05-03",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "DJ",
+    "vulnerabilites": [
+      "CVE-2026-31431"
+    ],
+    "empreinte_sha256": "4038aec790e6298205a48d71eab39d0b39c2515aa9045a70aff45a9945df8b2f"
+  },
+  {
+    "id": "INT-HIST-20261230-075",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "TZ-CERT - Security Advisories",
+    "source_url": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-25-0102-multiple-critical-vulnerabilities-in-wordpress-cve-2025-5486-cve-2025-5701-cve-2025-4797-cve-2025-4607-cve-2025-4631-cve-2025-48330-cve-2025-32291-cve-2025-48267",
+    "capture": "captures/collecte/INT-HIST-20261230-075.json",
+    "date_collecte": "2026-12-30T01:00:31+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Multiple Critical Vulnerabilities in WordPress (CVE-2025-5486, CVE-2025-5701, CVE-2025-4797, CVE-2025-4607, CVE-2025-4631, CVE-2025-48330, CVE-2025-32291, CVE-2025-48267). Multiple Critical Vulnerabilities in WordPress (CVE-2025-5486, CVE-2025-5701, CVE-2025-4797, CVE-2025-4607, CVE-2025-4631, CVE-2025-48330, CVE-2025-32291, CVE-2025-48267) Published On: Jun 16, 2025 08:57 Advisory No: TZCERT-SA-25-0102 Source: Wordfence Software Affected: wp-email-debug, hypercomments, golo, psw-login-and-regis",
+    "titre": "Multiple Critical Vulnerabilities in WordPress (CVE-2025-5486, CVE-2025-5701, CVE-2025-4797, CVE-2025-4607, CVE-2025-4631, CVE-2025-48330, CVE-2025-32291, CVE-2025-48267)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "subscriber"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "subscriber"
+        ]
+      }
+    ],
+    "cle_document": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-25-0102-multiple-critical-vulnerabilities-in-wordpress-cve-2025-5486-cve-2025-5701-cve-2025-4797-cve-2025-4607-cve-2025-4631-cve-2025-48330-cve-2025-32291-cve-2025-48267",
+    "empreinte_contenu": "67ecec1541378461a91073b45923bec2044a33e2ae17b85d9c1dafbaca5bc0fe",
+    "date_publication": "2025-06-16",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "TZ",
+    "vulnerabilites": [
+      "CVE-2025-32291",
+      "CVE-2025-4607",
+      "CVE-2025-4631",
+      "CVE-2025-4797",
+      "CVE-2025-48267",
+      "CVE-2025-48330",
+      "CVE-2025-5486",
+      "CVE-2025-5701"
+    ],
+    "empreinte_sha256": "7bfb6ca6191ac41be018596c20cc9e97fae9be83ca4fac30f99487b91bfcc688"
+  },
+  {
+    "id": "INT-HIST-20261230-076",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "TZ-CERT - Security Advisories",
+    "source_url": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-25-0099-multiple-rce-vulnerabilities-in-hp-products-cve-2025-31651-cve-2024-38476-cve-2025-37099-cve-2025-37093-cve-2024-5171",
+    "capture": "captures/collecte/INT-HIST-20261230-076.json",
+    "date_collecte": "2026-12-30T01:00:34+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Multiple RCE Vulnerabilities in HP products (CVE-2025-31651, CVE-2024-38476, CVE-2025-37099, CVE-2025-37093, CVE-2024-5171). Multiple RCE Vulnerabilities in HP products (CVE-2025-31651, CVE-2024-38476, CVE-2025-37099, CVE-2025-37093, CVE-2024-5171) Published On: Jun 16, 2025 08:57 Advisory No: TZCERT-SA-25-0099 Source: HP Software Affected: HPE Telco Service Orchestrator, HPE OneView, HPE Insight Remote Support (IRS), HPE StoreOnce Software, HP ThinPro Overview Five HPE products are affected by ",
+    "titre": "Multiple RCE Vulnerabilities in HP products (CVE-2025-31651, CVE-2024-38476, CVE-2025-37099, CVE-2025-37093, CVE-2024-5171)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "telco"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telco"
+        ]
+      }
+    ],
+    "cle_document": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-25-0099-multiple-rce-vulnerabilities-in-hp-products-cve-2025-31651-cve-2024-38476-cve-2025-37099-cve-2025-37093-cve-2024-5171",
+    "empreinte_contenu": "6d74c23ac436ce11721661ee850a346984afb321d0f79548af88bd5996310506",
+    "date_publication": "2025-06-16",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "TZ",
+    "vulnerabilites": [
+      "CVE-2024-38476",
+      "CVE-2024-5171",
+      "CVE-2025-31651",
+      "CVE-2025-37093",
+      "CVE-2025-37099"
+    ],
+    "empreinte_sha256": "57e67d01a4fabd229ac9774e111d50c17d22193cb4dfaa5314530fec9d1413a9"
+  }
+]

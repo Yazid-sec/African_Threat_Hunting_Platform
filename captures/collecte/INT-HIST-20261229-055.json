@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-055",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/supply-chain-attaque-cible-deux-actions-populaires-de-github",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "a548633e639d16499024da8c54641094cf606a87a82e00588db6c5ff5a47c5b0",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : Supply chain attaque cible deux Actions populaires de GitHub. 27/03/2025 Supply chain attaque cible deux Actions populaires de GitHub",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2025-03-27",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

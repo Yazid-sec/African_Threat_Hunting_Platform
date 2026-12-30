@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-036",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/exploitation-active-de-la-vulnerabilite-de-contournement-2fa-de-fortios-ssl-vpn",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "f5089834c57e96970301e787347a0a7d3424d8af27bf07c1c60146cf2e2293d2",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : Exploitation active de la vulnÃ©rabilitÃ© de contournement 2FA de FortiOS SSL VPN. 26/12/2025 Exploitation active de la vulnÃ©rabilitÃ© de contournement 2FA de FortiOS SSL VPN",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2025-12-26",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

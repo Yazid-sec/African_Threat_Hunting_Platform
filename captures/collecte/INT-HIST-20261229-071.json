@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-071",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-dans-les-produits-zyxel-firewall-et-vpn",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "c1c50c25383402046813c4692ffd9783f76a973292540ffd86f5901cf5ffd069",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : VULNÃRABILITÃS CRITIQUES DANS LES PRODUITS ZYXEL FIREWALL ET VPN. 26/05/2023 VULNÃRABILITÃS CRITIQUES DANS LES PRODUITS ZYXEL FIREWALL ET VPN",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2023-05-26",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

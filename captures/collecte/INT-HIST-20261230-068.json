@@ -1,0 +1,50 @@
+{
+  "id": "INT-HIST-20261230-068",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-campagnes-actives-contre-apache-et-cisco/",
+  "date_collecte": "2026-12-30T01:00:01+01:00",
+  "empreinte_sha256": "7d51445a0a1a762ef0fcc5b5909ab88327d42b1f67f49193e6cb55889e435e9e",
+  "empreinte_contenu": "e11832f9565e14c4eb97743e217c497c6ff07af9a08c1620bbdad46a817263d6",
+  "resume_sanitise": "[CRITIQUE] Campagnes actives contre Apache et Cisco. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans Apache et VMware. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif à appliquer. 3 d’entr",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/4/",
+    "date_publication_source": "November 21, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-123890": {
+        "date_ajout": "2026-11-20",
+        "fournisseur": "Broadcom",
+        "produit": "VMware vCenter",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-129448": {
+        "date_ajout": "2026-11-20",
+        "fournisseur": "Apache",
+        "produit": "Roller",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-76466": {
+        "date_ajout": "2026-11-20",
+        "fournisseur": "Cisco",
+        "produit": "Expressway Series",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

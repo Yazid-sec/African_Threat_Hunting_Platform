@@ -1,0 +1,35 @@
+{
+  "id": "INT-HIST-20261230-059",
+  "source_nom": "TZ-CERT - Alerts and Warnings",
+  "source_url": "https://www.tzcert.go.tz/index.php/publication/TZCERT-SU-26-4266-ubuntu-security-update",
+  "date_collecte": "2026-12-30T00:58:53+01:00",
+  "empreinte_sha256": "00f6d6426a6f6c93ee83599f1785df49fd706c474bb834a92e56d495ef5eaf96",
+  "empreinte_contenu": "072dd539db449415a534bc8f00517ec42deeae6ab632d2f75e99bdd4c0c58ee0",
+  "resume_sanitise": "TZCERT-SU-26-4266 (Ubuntu Security Update). TZCERT-SU-26-4266 (Ubuntu Security Update) Published On: Dec 18, 2026 13:15 Reference No: TZCERT-SU-26-4266 Ubuntu has released security updates to address vulnerabilities in its multiple products. Exploitation of these vulnerabilities may allow an attacker to take control of an affected system. Users and Administrators are encouraged to review Ubuntu Security Notices dated 11th to 18th December 2026 and apply necessary updates.",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.tzcert.go.tz/index.php/security-releases/alerts-warnings?page=4",
+    "date_publication_source": "Published On: Dec 18, 2026 13:15",
+    "classification_geographique": "avis_national",
+    "pays_source": "TZ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

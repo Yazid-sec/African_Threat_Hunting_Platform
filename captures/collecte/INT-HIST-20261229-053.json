@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-053",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-dans-sonicwall-sma100-ssl-vpn-0",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "5b144efe099265dd1cff1aaec2e06f9d3609d15fd675c3d5480744ec616b9c89",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : VulnÃ©rabilitÃ©s critiques dans SonicWall SMA100 SSL-VPN. 08/05/2025 VulnÃ©rabilitÃ©s critiques dans SonicWall SMA100 SSL-VPN",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2025-05-08",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

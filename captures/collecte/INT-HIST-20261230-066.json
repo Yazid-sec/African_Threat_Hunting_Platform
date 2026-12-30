@@ -1,0 +1,57 @@
+{
+  "id": "INT-HIST-20261230-066",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-campagnes-actives-contre-drupal-et-synology/",
+  "date_collecte": "2026-12-30T00:59:55+01:00",
+  "empreinte_sha256": "7108789414be1ebc7732f42e3a3287f173a44292601d4cf332253cf5a5877834",
+  "empreinte_contenu": "e9b1d8554cecda2e221c2e83eb76c18e9152cd52ba13e5e2a57a0525f072554f",
+  "resume_sanitise": "[CRITIQUE] Campagnes actives contre Drupal et Synology. Alerte de sécurité — 4 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans Drupal et Synology. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif à appliquer. 4 d",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/4/",
+    "date_publication_source": "November 25, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2024-10441": {
+        "date_ajout": "2026-11-18",
+        "fournisseur": "Synology",
+        "produit": "DiskStation Manager (DSM)",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-131914": {
+        "date_ajout": "2026-11-24",
+        "fournisseur": "Idunno",
+        "produit": "AntiCsrf",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-132165": {
+        "date_ajout": "2026-11-24",
+        "fournisseur": "Drupal",
+        "produit": "Core",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-132224": {
+        "date_ajout": "2026-11-24",
+        "fournisseur": "Optimizely",
+        "produit": "Web Experimentation",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

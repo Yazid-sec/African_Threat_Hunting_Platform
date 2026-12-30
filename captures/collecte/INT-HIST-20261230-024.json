@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-024",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/televersement-arbitraire-de-fichiers-affectant-le-plugin-contact-form-7-de-wordpress/",
+  "date_collecte": "2026-12-30T00:54:11+01:00",
+  "empreinte_sha256": "b82bc64ed813150d5a490f91a4efba8b41bcba8d06084343c776121dbb0bce83",
+  "empreinte_contenu": "c9c1312b6f0dc2f60174a04ca6d2e329854779efe415a93ac5e47d999bcb0d45",
+  "resume_sanitise": "Téléversement arbitraire de fichiers affectant le plugin Contact Form 7 de WordPress. Origine : bjCSIRT Numéro : 2026/ALERTE/141 APERÇU : Une vulnérabilité affectant le plugin Contact Form 7 de WordPress permettrait à un acteur malveillant non authentifié de téléverser des fichiers arbitraires sur les serveurs hébergeant les sites affectés. DESCRIPTION : Contact Form 7 est une extension (plugin) WordPress largement répandue qui permet de créer et de gérer des formulaires de contact sur les sites",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/5/",
+    "date_publication_source": "Publication publiée : 30 octobre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-007",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/supply-chain-attack-compromission-de-six-extensions-wordpres",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "a83791a9dfc0dd86093b669e38e15ecab411910088b87284162c6433374954ab",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : Â« Supply Chain Attack Â» compromission de six extensions WordPres. 25/11/2026 Â« Supply Chain Attack Â» compromission de six extensions WordPres",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2026-11-25",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

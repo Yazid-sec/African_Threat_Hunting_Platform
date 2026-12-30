@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-052",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/supply-chain-attaque-compromission-du-package-npm",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "73cb3baa7239ef91802b55c6d2093c4442edd1493ee10ab606d5e955743e1474",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : Â« Supply chain attaque Â» Compromission du package npm. 12/05/2025 Â« Supply chain attaque Â» Compromission du package npm",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2025-05-12",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

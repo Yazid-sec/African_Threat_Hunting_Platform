@@ -1,322 +1,923 @@
 {
-  "pause_secondes": 1,
   "plafonds": {
-    "openphish": 50,
-    "kev": 50,
-    "rss_par_flux": 15,
-    "rss_mondial_par_flux": 10,
-    "telegram_par_canal": 0
+    "rss_par_flux": 200,
+    "telegram_par_canal": 20,
+    "flux_cti": 200
   },
-  "jours_kev": 120,
   "flux_cti": {
-    "nom": "OpenPhish Community Feed",
-    "url": "https://www.openphish.com/feed.txt",
-    "cotation": "C2"
+    "actif": true,
+    "nom": "Phishing.Database - Domaines actifs",
+    "famille": "flux_cti",
+    "cotation": "C3",
+    "url": "https://phish.co.za/latest/phishing-domains-ACTIVE.txt",
+    "hotes_autorises": [
+      "phish.co.za"
+    ],
+    "max_octets": 26214400,
+    "domaines_max_par_execution": 3000,
+    "licence": {
+      "nom": "MIT",
+      "url": "https://github.com/Phishing-Database/Phishing.Database/blob/master/LICENSE",
+      "notice": "MIT License\n\nCopyright (c) 2018-2026 Mitchell Krog - github.com/mitchellkrogza\nCopyright (c) 2018-2026 Nissar Chababy - github.com/funilrys\nCopyright (c) 2018-2026 Phishing.Database Contributors - github.com/Phishing-Database\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    },
+    "note": "Lecture du flux uniquement. L’extension géographique du domaine ne localise pas les victimes. Aucune visite ni résolution DNS des domaines signalés. Aucun profil fictif attribué automatiquement."
   },
   "kev": {
     "nom": "CISA Known Exploited Vulnerabilities",
     "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
     "page": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "cotation": "B2"
+    "cotation": "B2",
+    "hotes_autorises": [
+      "www.cisa.gov",
+      "cisa.gov"
+    ]
   },
   "flux_rss": [
     {
       "nom": "CISA Cybersecurity Advisories",
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "famille": "institutionnel",
-      "cotation": "B2"
+      "cotation": "B2",
+      "hotes_autorises": [
+        "www.cisa.gov"
+      ]
     },
     {
       "nom": "Help Net Security",
       "url": "https://www.helpnetsecurity.com/feed/",
       "famille": "osint",
-      "cotation": "C3"
+      "cotation": "C3",
+      "hotes_autorises": [
+        "www.helpnetsecurity.com"
+      ]
     },
     {
       "nom": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "famille": "osint",
-      "cotation": "C3"
+      "cotation": "C3",
+      "hotes_autorises": [
+        "www.bleepingcomputer.com"
+      ]
     },
     {
       "nom": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "famille": "osint",
-      "cotation": "C3"
+      "cotation": "C3",
+      "hotes_autorises": [
+        "feeds.feedburner.com"
+      ]
     },
     {
       "nom": "Dark Reading",
       "url": "https://www.darkreading.com/rss.xml",
       "famille": "osint",
-      "cotation": "C3"
+      "cotation": "C3",
+      "hotes_autorises": [
+        "www.darkreading.com"
+      ]
     },
     {
       "nom": "SecurityWeek",
       "url": "https://www.securityweek.com/feed/",
       "famille": "osint",
-      "cotation": "C3"
+      "cotation": "C3",
+      "hotes_autorises": [
+        "www.securityweek.com"
+      ]
     },
     {
       "nom": "Krebs on Security",
       "url": "https://krebsonsecurity.com/feed/",
       "famille": "osint",
-      "cotation": "C3"
+      "cotation": "C3",
+      "hotes_autorises": [
+        "krebsonsecurity.com"
+      ]
     },
     {
       "nom": "Cisco Talos",
       "url": "https://blog.talosintelligence.com/rss/",
       "famille": "osint",
-      "cotation": "C2"
+      "cotation": "C2",
+      "hotes_autorises": [
+        "blog.talosintelligence.com"
+      ]
     },
     {
       "nom": "Unit 42 Palo Alto",
       "url": "https://unit42.paloaltonetworks.com/feed/",
       "famille": "osint",
-      "cotation": "C2"
+      "cotation": "C2",
+      "hotes_autorises": [
+        "unit42.paloaltonetworks.com"
+      ]
     },
     {
       "nom": "Google Threat Intelligence",
       "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
       "famille": "osint",
-      "cotation": "C2"
+      "cotation": "C2",
+      "hotes_autorises": [
+        "cloudblog.withgoogle.com"
+      ]
     },
     {
       "nom": "Microsoft Security Blog",
       "url": "https://www.microsoft.com/en-us/security/blog/feed/",
       "famille": "osint",
-      "cotation": "C2"
+      "cotation": "C2",
+      "hotes_autorises": [
+        "www.microsoft.com"
+      ]
     },
     {
       "nom": "Securelist",
       "url": "https://securelist.com/feed/",
       "famille": "osint",
-      "cotation": "C2"
+      "cotation": "C2",
+      "hotes_autorises": [
+        "securelist.com"
+      ]
     },
     {
       "nom": "WeLiveSecurity ESET",
       "url": "https://www.welivesecurity.com/en/rss/feed/",
       "famille": "osint",
-      "cotation": "C2"
+      "cotation": "C2",
+      "hotes_autorises": [
+        "www.welivesecurity.com"
+      ]
     },
     {
       "nom": "Check Point Research",
       "url": "https://research.checkpoint.com/feed/",
       "famille": "osint",
-      "cotation": "C2"
+      "cotation": "C2",
+      "hotes_autorises": [
+        "research.checkpoint.com"
+      ]
     },
     {
       "nom": "Sophos Threat Research",
       "url": "https://www.sophos.com/en-us/category/threat-research/feed",
       "famille": "osint",
-      "cotation": "C2"
+      "cotation": "C2",
+      "hotes_autorises": [
+        "www.sophos.com"
+      ]
     },
     {
       "nom": "SentinelLabs",
       "url": "https://www.sentinelone.com/labs/feed/",
       "famille": "osint",
-      "cotation": "C2"
+      "cotation": "C2",
+      "hotes_autorises": [
+        "www.sentinelone.com"
+      ]
     },
     {
       "nom": "Project Zero Google",
       "url": "https://projectzero.google/feed.xml",
       "famille": "osint",
-      "cotation": "C2"
+      "cotation": "C2",
+      "hotes_autorises": [
+        "projectzero.google"
+      ]
     },
     {
       "nom": "SANS Internet Storm Center",
       "url": "https://isc.sans.edu/rssfeed.xml",
       "famille": "institutionnel",
-      "cotation": "B2"
+      "cotation": "B2",
+      "hotes_autorises": [
+        "isc.sans.edu"
+      ]
     },
     {
       "nom": "Malwarebytes Labs",
       "url": "https://www.malwarebytes.com/blog/feed/index.xml",
       "famille": "osint",
-      "cotation": "C2"
+      "cotation": "C2",
+      "hotes_autorises": [
+        "www.malwarebytes.com"
+      ]
     },
     {
       "nom": "AWS Security Blog",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "famille": "osint",
-      "cotation": "C2"
+      "cotation": "C2",
+      "hotes_autorises": [
+        "aws.amazon.com"
+      ]
     },
     {
       "nom": "The Record",
       "url": "https://therecord.media/feed",
       "famille": "osint",
-      "cotation": "C3"
+      "cotation": "C3",
+      "hotes_autorises": [
+        "therecord.media"
+      ]
     },
     {
       "nom": "CyberScoop",
       "url": "https://cyberscoop.com/feed/",
       "famille": "osint",
-      "cotation": "C3"
+      "cotation": "C3",
+      "hotes_autorises": [
+        "cyberscoop.com"
+      ]
     },
     {
       "nom": "Ars Technica Security",
       "url": "https://arstechnica.com/security/feed/",
       "famille": "osint",
-      "cotation": "C3"
+      "cotation": "C3",
+      "hotes_autorises": [
+        "arstechnica.com"
+      ]
     },
     {
       "nom": "The Register Security",
       "url": "https://www.theregister.com/security/headlines.atom",
       "famille": "osint",
-      "cotation": "C3"
+      "cotation": "C3",
+      "hotes_autorises": [
+        "www.theregister.com"
+      ]
     },
     {
       "nom": "Security Affairs",
       "url": "https://securityaffairs.com/feed",
       "famille": "osint",
-      "cotation": "C3"
+      "cotation": "C3",
+      "hotes_autorises": [
+        "securityaffairs.com"
+      ]
     },
     {
       "nom": "Infosecurity Magazine",
       "url": "https://www.infosecurity-magazine.com/rss/news/",
       "famille": "osint",
-      "cotation": "C3"
+      "cotation": "C3",
+      "hotes_autorises": [
+        "www.infosecurity-magazine.com"
+      ]
     }
   ],
   "telegram": {
-    "jours": 90,
-    "pages_max": 1,
+    "actif": true,
+    "jours": 365,
+    "pages_max": 2,
+    "requetes_par_execution": 4,
     "requetes": [
       "africa",
-      "sim swap",
-      "telecom africa",
-      "vpn access africa",
-      "ransomware africa",
-      "scada"
+      "afrique"
     ],
     "canaux": [
       {
-        "nom": "Dark Web Informer",
-        "canal": "SliceForLifeee",
-        "cotation": "C3"
+        "nom": "The Hacker News",
+        "canal": "thehackernews",
+        "cotation": "C3",
+        "actif": true,
+        "source_verification": "https://t.me/s/thehackernews",
+        "note": "Aperçu public consultable sans compte. L'accès HTTP peut être refusé selon le réseau ; le bilan doit signaler l'erreur sans compter de nouvelles fiches."
       }
-    ],
-    "actif": false
+    ]
   },
   "tld_afrique": [
-    "ma",
+    "ao",
     "bf",
+    "bi",
     "bj",
+    "bw",
     "cd",
-    "ng",
-    "sn",
+    "cf",
+    "cg",
     "ci",
-    "eg",
-    "za",
-    "ke",
-    "gh",
+    "cm",
+    "cv",
+    "dj",
     "dz",
+    "eg",
+    "er",
+    "et",
+    "ga",
+    "gh",
+    "gm",
+    "gn",
+    "gq",
+    "gw",
+    "ke",
+    "km",
+    "lr",
+    "ls",
+    "ly",
+    "ma",
+    "mg",
+    "ml",
+    "mr",
+    "mu",
+    "mw",
+    "mz",
+    "na",
+    "ne",
+    "ng",
+    "rw",
+    "sc",
+    "sd",
+    "sl",
+    "sn",
+    "so",
+    "ss",
+    "st",
+    "sz",
+    "td",
+    "tg",
     "tn",
     "tz",
     "ug",
-    "et",
-    "cm"
+    "za",
+    "zm",
+    "zw",
+    "re",
+    "yt",
+    "sh",
+    "africa"
   ],
   "termes_afrique": [
-    "africa",
-    "african",
-    "afrique",
+    "Afrique",
+    "Africa",
     "africain",
     "africaine",
-    "maghreb",
-    "west africa",
-    "east africa",
-    "central africa",
-    "southern africa",
-    "sub-saharan",
-    "nigeria",
-    "kenya",
-    "south africa",
-    "egypt",
-    "ghana",
-    "senegal",
-    "ivory coast",
-    "cote d'ivoire",
-    "côte d'ivoire",
-    "tanzania",
-    "uganda",
-    "ethiopia",
-    "algeria",
-    "tunisia",
-    "cameroon",
-    "🇲🇦",
-    "🇧🇫",
-    "🇧🇯",
-    "🇨🇩",
-    "🇸🇳",
-    "🇨🇮",
-    "🇳🇬",
-    "🇪🇬",
-    "🇿🇦",
-    "🇰🇪",
-    "🇬🇭",
-    "🇩🇿",
-    "🇹🇳",
-    "🇹🇿",
-    "🇺🇬",
-    "🇪🇹",
-    "🇨🇲",
-    "🇲🇱",
-    "🇳🇪",
-    "🇹🇬",
-    "🇬🇳",
-    "🇸🇩",
-    "🇦🇴",
-    "🇲🇿",
-    "🇿🇲",
-    "🇿🇼",
-    "🇷🇼",
-    "🇲🇷",
-    "🇬🇦",
-    "🇨🇬",
-    "moroccan",
-    "nigerian",
-    "kenyan",
-    "senegalese",
-    "egyptian",
-    "ghanaian",
-    "burkinabe"
+    "africains",
+    "africaines",
+    "African",
+    "Africans",
+    "Afrique du Nord",
+    "North Africa",
+    "Northern Africa",
+    "North African",
+    "Maghreb",
+    "maghrébin",
+    "maghrébine",
+    "Afrique de l'Ouest",
+    "Afrique de l’Ouest",
+    "Afrique occidentale",
+    "West Africa",
+    "Western Africa",
+    "West African",
+    "Afrique de l'Est",
+    "Afrique de l’Est",
+    "Afrique orientale",
+    "East Africa",
+    "Eastern Africa",
+    "East African",
+    "Afrique centrale",
+    "Central Africa",
+    "Central African",
+    "Afrique australe",
+    "Southern Africa",
+    "Southern African",
+    "Afrique subsaharienne",
+    "Sub-Saharan Africa",
+    "Sub Saharan Africa",
+    "Sahel",
+    "sahélien",
+    "sahélienne",
+    "Corne de l'Afrique",
+    "Corne de l’Afrique",
+    "Horn of Africa",
+    "panafricain",
+    "panafricaine",
+    "pan-African"
   ],
   "pays": {
-    "MA": [
-      "morocco",
-      "maroc",
-      "moroccan"
+    "DZ": [
+      "Algérie",
+      "Algeria",
+      "algérien",
+      "algérienne",
+      "algériens",
+      "algériennes",
+      "Algerian",
+      "Algerians"
     ],
-    "BF": [
-      "burkina faso",
-      "burkina"
+    "AO": [
+      "Angola",
+      "angolais",
+      "angolaise",
+      "angolaises",
+      "Angolan",
+      "Angolans"
     ],
     "BJ": [
-      "benin",
-      "bénin"
+      "Bénin",
+      "Benin",
+      "béninois",
+      "béninoise",
+      "béninoises",
+      "Beninese"
+    ],
+    "BW": [
+      "Botswana",
+      "botswanais",
+      "botswanaise",
+      "botswanaises",
+      "Botswanan",
+      "Botswanans"
+    ],
+    "BF": [
+      "Burkina Faso",
+      "Burkina",
+      "burkinabè",
+      "burkinabés",
+      "Burkinabe"
+    ],
+    "BI": [
+      "Burundi",
+      "burundais",
+      "burundaise",
+      "burundaises",
+      "Burundian",
+      "Burundians"
+    ],
+    "CV": [
+      "Cabo Verde",
+      "Cap-Vert",
+      "Cap Vert",
+      "Cape Verde",
+      "cap-verdien",
+      "cap-verdienne",
+      "cap-verdiens",
+      "cap-verdiennes",
+      "Cape Verdean",
+      "Cape Verdeans",
+      "Cabo Verdean"
+    ],
+    "CM": [
+      "Cameroun",
+      "Cameroon",
+      "camerounais",
+      "camerounaise",
+      "camerounaises",
+      "Cameroonian",
+      "Cameroonians"
+    ],
+    "CF": [
+      "République centrafricaine",
+      "Central African Republic",
+      "Centrafrique",
+      "centrafricain",
+      "centrafricaine",
+      "centrafricains",
+      "centrafricaines"
+    ],
+    "TD": [
+      "Tchad",
+      "Chad",
+      "tchadien",
+      "tchadienne",
+      "tchadiens",
+      "tchadiennes",
+      "Chadian",
+      "Chadians"
+    ],
+    "KM": [
+      "Comores",
+      "Union des Comores",
+      "Comoros",
+      "comorien",
+      "comorienne",
+      "comoriens",
+      "comoriennes",
+      "Comorian",
+      "Comorians"
+    ],
+    "CG": [
+      "République du Congo",
+      "Republic of the Congo",
+      "Republic of Congo",
+      "Congo-Brazzaville",
+      "Congo Brazzaville"
     ],
     "CD": [
-      "drc",
-      "dr congo",
-      "democratic republic of the congo",
-      "congo-kinshasa"
-    ],
-    "SN": [
-      "senegal",
-      "sénégal"
+      "République démocratique du Congo",
+      "Democratic Republic of the Congo",
+      "Democratic Republic of Congo",
+      "RD Congo",
+      "DR Congo",
+      "Congo-Kinshasa",
+      "Congo Kinshasa"
     ],
     "CI": [
-      "ivory coast",
-      "cote d'ivoire",
-      "côte d'ivoire"
+      "Côte d'Ivoire",
+      "Côte d’Ivoire",
+      "Cote dIvoire",
+      "Ivory Coast",
+      "ivoirien",
+      "ivoirienne",
+      "ivoiriens",
+      "ivoiriennes",
+      "Ivorian",
+      "Ivorians"
     ],
-    "NG": [
-      "nigeria"
+    "DJ": [
+      "Djibouti",
+      "djiboutien",
+      "djiboutienne",
+      "djiboutiens",
+      "djiboutiennes",
+      "Djiboutian",
+      "Djiboutians"
     ],
     "EG": [
-      "egypt",
-      "egypte",
-      "égypte"
+      "Égypte",
+      "Egypt",
+      "égyptien",
+      "égyptienne",
+      "égyptiens",
+      "égyptiennes",
+      "Egyptian",
+      "Egyptians"
+    ],
+    "GQ": [
+      "Guinée équatoriale",
+      "Equatorial Guinea",
+      "équato-guinéen",
+      "équato-guinéenne",
+      "équato-guinéens",
+      "équato-guinéennes",
+      "Equatoguinean",
+      "Equatorial Guinean"
+    ],
+    "ER": [
+      "Érythrée",
+      "Eritrea",
+      "érythréen",
+      "érythréenne",
+      "érythréens",
+      "érythréennes",
+      "Eritrean",
+      "Eritreans"
+    ],
+    "SZ": [
+      "Eswatini",
+      "eSwatini",
+      "Swaziland",
+      "eswatinien",
+      "eswatinienne",
+      "eswatiniens",
+      "eswatiniennes",
+      "swazi",
+      "swazie",
+      "swazis",
+      "swazies",
+      "Swati"
+    ],
+    "ET": [
+      "Éthiopie",
+      "Ethiopia",
+      "éthiopien",
+      "éthiopienne",
+      "éthiopiens",
+      "éthiopiennes",
+      "Ethiopian",
+      "Ethiopians"
+    ],
+    "GA": [
+      "Gabon",
+      "gabonais",
+      "gabonaise",
+      "gabonaises",
+      "Gabonese"
+    ],
+    "GM": [
+      "Gambie",
+      "Gambia",
+      "The Gambia",
+      "gambien",
+      "gambienne",
+      "gambiens",
+      "gambiennes",
+      "Gambian",
+      "Gambians"
+    ],
+    "GH": [
+      "Ghana",
+      "ghanéen",
+      "ghanéenne",
+      "ghanéens",
+      "ghanéennes",
+      "Ghanaian",
+      "Ghanaians"
+    ],
+    "GN": [
+      "Guinée",
+      "Guinea",
+      "Guinée-Conakry",
+      "Guinea-Conakry",
+      "Republic of Guinea",
+      "République de Guinée",
+      "guinéen",
+      "guinéenne",
+      "guinéens",
+      "guinéennes",
+      "Guinean",
+      "Guineans"
+    ],
+    "GW": [
+      "Guinée-Bissau",
+      "Guinée Bissau",
+      "Guinea-Bissau",
+      "Guinea Bissau",
+      "bissau-guinéen",
+      "bissau-guinéenne",
+      "bissau-guinéens",
+      "bissau-guinéennes",
+      "Bissau-Guinean",
+      "Bissau-Guineans"
+    ],
+    "KE": [
+      "Kenya",
+      "kényan",
+      "kényane",
+      "kényans",
+      "kényanes",
+      "Kenyan",
+      "Kenyans"
+    ],
+    "LS": [
+      "Lesotho",
+      "lésothien",
+      "lésothienne",
+      "lésothiens",
+      "lésothiennes",
+      "Basotho"
+    ],
+    "LR": [
+      "Liberia",
+      "Libéria",
+      "libérien",
+      "libérienne",
+      "libériens",
+      "libériennes",
+      "Liberian",
+      "Liberians"
+    ],
+    "LY": [
+      "Libye",
+      "Libya",
+      "libyen",
+      "libyenne",
+      "libyens",
+      "libyennes",
+      "Libyan",
+      "Libyans"
+    ],
+    "MG": [
+      "Madagascar",
+      "malgache",
+      "malgaches",
+      "Malagasy",
+      "Madagascan",
+      "Madagascans"
+    ],
+    "MW": [
+      "Malawi",
+      "malawite",
+      "malawites",
+      "Malawian",
+      "Malawians"
+    ],
+    "ML": [
+      "Mali",
+      "malien",
+      "malienne",
+      "maliens",
+      "maliennes",
+      "Malian",
+      "Malians"
+    ],
+    "MR": [
+      "Mauritanie",
+      "Mauritania",
+      "mauritanien",
+      "mauritanienne",
+      "mauritaniens",
+      "mauritaniennes",
+      "Mauritanian",
+      "Mauritanians"
+    ],
+    "MU": [
+      "Maurice",
+      "Mauritius",
+      "Île Maurice",
+      "mauricien",
+      "mauricienne",
+      "mauriciens",
+      "mauriciennes",
+      "Mauritian",
+      "Mauritians"
+    ],
+    "MA": [
+      "Maroc",
+      "Morocco",
+      "marocain",
+      "marocaine",
+      "marocains",
+      "marocaines",
+      "Moroccan",
+      "Moroccans"
+    ],
+    "MZ": [
+      "Mozambique",
+      "mozambicain",
+      "mozambicaine",
+      "mozambicains",
+      "mozambicaines",
+      "Mozambican",
+      "Mozambicans"
+    ],
+    "NA": [
+      "Namibie",
+      "Namibia",
+      "namibien",
+      "namibienne",
+      "namibiens",
+      "namibiennes",
+      "Namibian",
+      "Namibians"
+    ],
+    "NE": [
+      "Niger",
+      "nigérien",
+      "nigérienne",
+      "nigériens",
+      "nigériennes",
+      "Nigerien",
+      "Nigeriens"
+    ],
+    "NG": [
+      "Nigeria",
+      "Nigéria",
+      "nigérian",
+      "nigériane",
+      "nigérians",
+      "nigérianes",
+      "Nigerian",
+      "Nigerians"
+    ],
+    "RW": [
+      "Rwanda",
+      "rwandais",
+      "rwandaise",
+      "rwandaises",
+      "Rwandan",
+      "Rwandans"
+    ],
+    "ST": [
+      "Sao Tomé-et-Principe",
+      "São Tomé-et-Principe",
+      "São Tomé and Príncipe",
+      "Sao Tome and Principe",
+      "Sao Tome e Principe",
+      "São Tomé e Príncipe",
+      "santoméen",
+      "santoméenne",
+      "santoméens",
+      "santoméennes",
+      "Sao Tomean",
+      "Sao Tomeans"
+    ],
+    "SN": [
+      "Sénégal",
+      "Senegal",
+      "sénégalais",
+      "sénégalaise",
+      "sénégalaises",
+      "Senegalese"
+    ],
+    "SC": [
+      "Seychelles",
+      "seychellois",
+      "seychelloise",
+      "seychelloises",
+      "Seychellois"
+    ],
+    "SL": [
+      "Sierra Leone",
+      "sierra-léonais",
+      "sierra-léonaise",
+      "sierra-léonaises",
+      "Sierra Leonean",
+      "Sierra Leoneans"
+    ],
+    "SO": [
+      "Somalie",
+      "Somalia",
+      "somalien",
+      "somalienne",
+      "somaliens",
+      "somaliennes",
+      "Somali",
+      "Somalis"
+    ],
+    "ZA": [
+      "Afrique du Sud",
+      "South Africa",
+      "sud-africain",
+      "sud-africaine",
+      "sud-africains",
+      "sud-africaines",
+      "South African",
+      "South Africans"
+    ],
+    "SS": [
+      "Soudan du Sud",
+      "South Sudan",
+      "sud-soudanais",
+      "sud-soudanaise",
+      "sud-soudanaises",
+      "South Sudanese"
+    ],
+    "SD": [
+      "Soudan",
+      "Sudan",
+      "soudanais",
+      "soudanaise",
+      "soudanaises",
+      "Sudanese"
+    ],
+    "TZ": [
+      "Tanzanie",
+      "Tanzania",
+      "United Republic of Tanzania",
+      "République-Unie de Tanzanie",
+      "tanzanien",
+      "tanzanienne",
+      "tanzaniens",
+      "tanzaniennes",
+      "Tanzanian",
+      "Tanzanians"
+    ],
+    "TG": [
+      "Togo",
+      "togolais",
+      "togolaise",
+      "togolaises",
+      "Togolese"
+    ],
+    "TN": [
+      "Tunisie",
+      "Tunisia",
+      "tunisien",
+      "tunisienne",
+      "tunisiens",
+      "tunisiennes",
+      "Tunisian",
+      "Tunisians"
+    ],
+    "UG": [
+      "Ouganda",
+      "Uganda",
+      "ougandais",
+      "ougandaise",
+      "ougandaises",
+      "Ugandan",
+      "Ugandans"
+    ],
+    "ZM": [
+      "Zambie",
+      "Zambia",
+      "zambien",
+      "zambienne",
+      "zambiens",
+      "zambiennes",
+      "Zambian",
+      "Zambians"
+    ],
+    "ZW": [
+      "Zimbabwe",
+      "zimbabwéen",
+      "zimbabwéenne",
+      "zimbabwéens",
+      "zimbabwéennes",
+      "Zimbabwean",
+      "Zimbabweans"
+    ],
+    "EH": [
+      "Sahara occidental",
+      "Western Sahara",
+      "Sahrawi",
+      "Sahrawis",
+      "sahraoui",
+      "sahraouie",
+      "sahraouis",
+      "sahraouies"
     ]
   },
   "socle_commun": [
@@ -395,44 +996,470 @@
     ]
   },
   "drapeaux": {
-    "MA": "🇲🇦",
-    "BF": "🇧🇫",
-    "BJ": "🇧🇯",
-    "CD": "🇨🇩",
-    "SN": "🇸🇳",
-    "CI": "🇨🇮",
-    "NG": "🇳🇬",
-    "EG": "🇪🇬",
-    "ZA": "🇿🇦",
-    "KE": "🇰🇪",
-    "GH": "🇬🇭",
     "DZ": "🇩🇿",
-    "TN": "🇹🇳",
-    "TZ": "🇹🇿",
-    "UG": "🇺🇬",
-    "ET": "🇪🇹",
-    "CM": "🇨🇲",
-    "ML": "🇲🇱",
-    "NE": "🇳🇪",
-    "TG": "🇹🇬",
-    "GN": "🇬🇳",
-    "SD": "🇸🇩",
     "AO": "🇦🇴",
+    "BJ": "🇧🇯",
+    "BW": "🇧🇼",
+    "BF": "🇧🇫",
+    "BI": "🇧🇮",
+    "CV": "🇨🇻",
+    "CM": "🇨🇲",
+    "CF": "🇨🇫",
+    "TD": "🇹🇩",
+    "KM": "🇰🇲",
+    "CG": "🇨🇬",
+    "CD": "🇨🇩",
+    "CI": "🇨🇮",
+    "DJ": "🇩🇯",
+    "EG": "🇪🇬",
+    "GQ": "🇬🇶",
+    "ER": "🇪🇷",
+    "SZ": "🇸🇿",
+    "ET": "🇪🇹",
+    "GA": "🇬🇦",
+    "GM": "🇬🇲",
+    "GH": "🇬🇭",
+    "GN": "🇬🇳",
+    "GW": "🇬🇼",
+    "KE": "🇰🇪",
+    "LS": "🇱🇸",
+    "LR": "🇱🇷",
+    "LY": "🇱🇾",
+    "MG": "🇲🇬",
+    "MW": "🇲🇼",
+    "ML": "🇲🇱",
+    "MR": "🇲🇷",
+    "MU": "🇲🇺",
+    "MA": "🇲🇦",
     "MZ": "🇲🇿",
+    "NA": "🇳🇦",
+    "NE": "🇳🇪",
+    "NG": "🇳🇬",
+    "RW": "🇷🇼",
+    "ST": "🇸🇹",
+    "SN": "🇸🇳",
+    "SC": "🇸🇨",
+    "SL": "🇸🇱",
+    "SO": "🇸🇴",
+    "ZA": "🇿🇦",
+    "SS": "🇸🇸",
+    "SD": "🇸🇩",
+    "TZ": "🇹🇿",
+    "TG": "🇹🇬",
+    "TN": "🇹🇳",
+    "UG": "🇺🇬",
     "ZM": "🇿🇲",
     "ZW": "🇿🇼",
-    "RW": "🇷🇼",
-    "MR": "🇲🇷",
-    "GA": "🇬🇦",
-    "CG": "🇨🇬"
+    "EH": "🇪🇭"
   },
   "internetdb": {
     "nom": "Shodan InternetDB",
     "url": "https://internetdb.shodan.io/",
     "plafond": 15,
     "tentatives_max": 100,
-    "cotation": "B3"
+    "cotation": "B3",
+    "actif": false,
+    "note": "Enrichissement seulement ; non compté comme famille indépendante. Désactivé pour les domaines réels non attribués aux profils fictifs."
   },
-  "flux_rss_timeout_secondes": 25,
-  "tentatives_http": 3
+  "territoires_africains": {
+    "RE": [
+      "La Réunion",
+      "Réunion Island",
+      "Reunion Island",
+      "réunionnais",
+      "réunionnaise"
+    ],
+    "YT": [
+      "Mayotte",
+      "mahorais",
+      "mahoraise"
+    ],
+    "SH": [
+      "Sainte-Hélène",
+      "Saint Helena",
+      "Saint Helena, Ascension and Tristan da Cunha"
+    ]
+  },
+  "tld_territoires_africains": [
+    "re",
+    "yt",
+    "sh"
+  ],
+  "aliases_technologies": {
+    "linux ubuntu": [
+      "ubuntu",
+      "ubuntu linux"
+    ],
+    "vpn ssl": [
+      "ssl vpn",
+      "sslvpn"
+    ],
+    "openplc": [
+      "open plc"
+    ],
+    "scada": [
+      "supervisory control and data acquisition"
+    ],
+    "erp": [
+      "enterprise resource planning",
+      "progiciel de gestion intégré"
+    ]
+  },
+  "collecte": {
+    "duree_max_secondes": 1800,
+    "requetes_max": 600,
+    "timeout_secondes": 25,
+    "tentatives_http": 3,
+    "pause_secondes": 1,
+    "reponse_max_octets": 10485760,
+    "parts_veille": {
+      "flux_cti": 20,
+      "telegram": 25,
+      "telemetrie_reseau": 25,
+      "rss": 30
+    }
+  },
+  "historique": {
+    "actif": true,
+    "elements_par_lot": 20,
+    "lots_max_par_source": 5,
+    "recents_par_source": 5,
+    "erreurs_a_reprendre": 5,
+    "revision_complete_jours": 30,
+    "sources": [
+      {
+        "id": "MA",
+        "nom": "DGSSI / maCERT — Bulletins de sécurité",
+        "pays": "MA",
+        "url": "https://www.dgssi.gov.ma/fr/bulletins/",
+        "actif": true,
+        "hotes": [
+          "www.dgssi.gov.ma"
+        ],
+        "cotation": "B2",
+        "liste": ".view-bulletin-ticker.view-display-id-block_2 .ticker__item",
+        "lien": "a[href]",
+        "titre": "a[href]",
+        "resume": null,
+        "date": ".num-loi",
+        "corps": ".solution-details-area",
+        "date_detail": ".field--name-field-date .field__item",
+        "chemin_article": "^/fr/bulletins(?:-securite)?/[^/?#]+/?$",
+        "verification": "2026-12-29",
+        "source_statut_national": "https://www.dgssi.gov.ma/fr/macert/",
+        "note": "Catalogue complet présent dans la fenêtre modale de la page HTML. La liste de cartes supérieure n'est qu'un extrait. Aucune pagination réseau observée. Chaque titre doit être enrichi par sa page détail pour ne pas rater les technologies présentes seulement dans les systèmes affectés. Ne pas utiliser un offset calculé sur les seuls résultats filtrés. 51 liens anciens utilisent /fr/bulletins-securite/ : conserver ces URL aussi.",
+        "pagination": {
+          "mode": "inline"
+        }
+      },
+      {
+        "id": "BJ",
+        "nom": "bjCSIRT — Alertes et avis",
+        "pays": "BJ",
+        "url": "https://csirt.bj/category/alertes-et-avis/",
+        "actif": true,
+        "hotes": [
+          "csirt.bj"
+        ],
+        "cotation": "B2",
+        "liste": "article.blog-entry",
+        "lien": ".entry-title a[href]",
+        "titre": ".entry-title a[href]",
+        "resume": ".blog-entry-summary",
+        "date": ".meta-date",
+        "corps": "#content article .entry-content",
+        "date_detail": "#content article .meta-date",
+        "chemin_article": "^/(?!category/|author/|page/)[^/?#]+/?$",
+        "verification": "2026-12-29",
+        "source_statut_national": "https://csirt.bj/nos-constituents/",
+        "note": "La date de publication est dans li.meta-date (pas time). Le résumé est .blog-entry-summary (pas .entry-summary). Prochaine page: lien Articles plus anciens dans .older-posts. Le premier article détail inclut des articles associés ayant d'autres dates: ne pas les mélanger.",
+        "pagination": {
+          "mode": "suivant",
+          "suivant": ".older-posts a[href]",
+          "conteneur": ".page-jump"
+        }
+      },
+      {
+        "id": "CM",
+        "nom": "CIRT Cameroun — Alertes de sécurité",
+        "pays": "CM",
+        "url": "https://cirt.cm/category/alerts/",
+        "actif": true,
+        "hotes": [
+          "cirt.cm"
+        ],
+        "cotation": "B2",
+        "liste": "article.mg-posts-sec-post",
+        "lien": ".entry-title a[href]",
+        "titre": ".entry-title a[href]",
+        "resume": ".mg-content",
+        "date": ".mg-blog-date a",
+        "corps": "article.page-content-single",
+        "date_detail": null,
+        "chemin_article": "^/(?!category/|author/|page/)[^/?#]+/?$",
+        "verification": "2026-12-29",
+        "source_statut_national": "https://cirt.cm/notre-mission/",
+        "note": "Lien suivant ne contient qu'une icône; le texte seul ne permet pas de le détecter. Les dates sont en anglais. Date détail peut être reprise de la liste. Autre catégorie possible, bulletins-de-securite, contient des PDF à télécharger et ne doit pas être assimilée à une analyse complète HTML.",
+        "pagination": {
+          "mode": "suivant",
+          "suivant": "a.next.page-numbers[href]",
+          "conteneur": ".navigation.pagination"
+        }
+      },
+      {
+        "id": "DJ",
+        "nom": "DJ-CERT — Alertes de sécurité",
+        "pays": "DJ",
+        "url": "https://cert.gouv.dj/Alertes/",
+        "actif": true,
+        "hotes": [
+          "cert.gouv.dj"
+        ],
+        "cotation": "B2",
+        "liste": "#example tbody tr",
+        "lien": "a[href*='/Alertes/getAlertesDetails/']",
+        "titre": "a[href*='/Alertes/getAlertesDetails/']",
+        "resume": null,
+        "date": "td:nth-of-type(1)",
+        "corps": "#printableArea",
+        "date_detail": null,
+        "chemin_article": "^/Alertes/getAlertesDetails/[A-Za-z0-9]+/?$",
+        "verification": "2026-12-29",
+        "source_statut_national": "https://cert.gouv.dj/",
+        "note": "DataTable client: toutes les lignes figurent dans le HTML; aucune requête de pagination requise. La première et dernière ligne de table peuvent être des en-têtes. Le titre détail est générique; conserver celui de la liste. Éviter le lien PdfAlertes si extraction HTML suffit. Une source vérifiée reste susceptible d'erreurs rédactionnelles: ne pas corriger des CVE ou produits par déduction.",
+        "pagination": {
+          "mode": "inline"
+        }
+      },
+      {
+        "id": "TG",
+        "nom": "CERT.tg — Archives des alertes de sécurité",
+        "pays": "TG",
+        "url": "https://cert.tg/fr/security-alerts-2/",
+        "actif": true,
+        "hotes": [
+          "cert.tg"
+        ],
+        "cotation": "B2",
+        "liste": "article",
+        "lien": ".entry-title a[href]",
+        "titre": ".entry-title a[href]",
+        "resume": ".entry-content",
+        "date": "time.published",
+        "corps": "article .entry-content",
+        "date_detail": "article time.published",
+        "chemin_article": "^/fr/(?!author/|tag/|category/|security-alerts-2/)[^?#]+",
+        "verification": "2026-12-29",
+        "source_statut_national": "https://cert.tg/en/",
+        "note": "Cette catégorie fournit les publications propres au CERT, 60 pages affichées à la vérification. /en/security-alerts/ montre surtout un flux CERT-FR syndiqué et ne constitue pas l'archive recherchée. Certains articles sont des avis ou images: ne pas prétendre que le contenu intégral est exploitable si le HTML contient seulement une pièce jointe.",
+        "pagination": {
+          "mode": "suivant",
+          "suivant": "a.next.page-numbers[href]",
+          "conteneur": ".navigation.pagination"
+        },
+        "relais_externes_possibles": true
+      },
+      {
+        "id": "TZ_AVIS",
+        "nom": "TZ-CERT - Security Advisories",
+        "pays": "TZ",
+        "url": "https://www.tzcert.go.tz/index.php/security-releases/advisories",
+        "actif": true,
+        "hotes": [
+          "www.tzcert.go.tz"
+        ],
+        "cotation": "B2",
+        "liste": "a.publication-card",
+        "lien": ":self",
+        "titre": "div.text-lg",
+        "resume": "div.mb-4.text-sm",
+        "date": "div.mb-2.flex",
+        "corps": "section.container > div.lg\\:col-span-3",
+        "date_detail": "p.flex",
+        "chemin_article": "^/(?:index\\.php/)?(?:en/)?advisory/",
+        "notice_seulement": false,
+        "verification": "2026-12-29",
+        "note": "Colon in Tailwind selector needs single CSS escape (\\:). 9 records per page; page2 distinct; observed last page26 contains3 records and pager but no next. Oldest listed 2018-02-22; not a configured date limit. Date formats both abbreviated English Month dd, yyyy and old source first-release dates differ from index publication date.",
+        "pagination": {
+          "mode": "suivant",
+          "suivant": "a[rel=\"next\"]",
+          "conteneur": "nav[aria-label=\"Pagination Navigation\"]"
+        }
+      },
+      {
+        "id": "TZ_ALERTES",
+        "nom": "TZ-CERT - Alerts and Warnings",
+        "pays": "TZ",
+        "url": "https://www.tzcert.go.tz/index.php/security-releases/alerts-warnings",
+        "actif": true,
+        "hotes": [
+          "www.tzcert.go.tz"
+        ],
+        "cotation": "B2",
+        "liste": "a.publication-card",
+        "lien": ":self",
+        "titre": "div.text-lg",
+        "resume": "div.mb-4.text-sm",
+        "date": "div.mb-2.flex",
+        "corps": "section.container > div.lg\\:col-span-3",
+        "date_detail": "p.flex",
+        "chemin_article": "^/(?:index\\.php/)?(?:en/)?publication/",
+        "notice_seulement": false,
+        "verification": "2026-12-29",
+        "note": "Same observed parser as advisories. Full article short plain official security notice. Many archive pages; follow actual rel=next only.",
+        "pagination": {
+          "mode": "suivant",
+          "suivant": "a[rel=\"next\"]",
+          "conteneur": "nav[aria-label=\"Pagination Navigation\"]"
+        }
+      },
+      {
+        "id": "UG_AVIS",
+        "nom": "Uganda National CERT - Advisories",
+        "pays": "UG",
+        "url": "https://www.cert.ug/Advisory",
+        "actif": true,
+        "hotes": [
+          "www.cert.ug"
+        ],
+        "cotation": "B2",
+        "liste": ".categories-view-content div.node--view-mode-teaser",
+        "lien": ".post-title a[href]",
+        "titre": ".post-title",
+        "resume": ".post-body",
+        "date": ".post-created",
+        "corps": "article.node--view-mode-full > .article-detail > .post-content > .node__content > .field--name-body",
+        "date_detail": "article.node--view-mode-full .post-created",
+        "chemin_article": null,
+        "notice_seulement": false,
+        "verification": "2026-12-29",
+        "note": "Do not select all .post-title on page: recent posts in header/sidebar repeat. 7 main cards; Drupal page=0 initial, next?page=1. Observed last page50 6 cards and no next, oldest May15 2017.",
+        "pagination": {
+          "mode": "suivant",
+          "suivant": "nav.pager a[rel=\"next\"]",
+          "conteneur": "nav.pager"
+        }
+      },
+      {
+        "id": "GH_ALERTES",
+        "nom": "CERT-GH / CSA - Alerts",
+        "pays": "GH",
+        "url": "https://www.csa.gov.gh/cert-gh-alerts",
+        "actif": true,
+        "hotes": [
+          "www.csa.gov.gh"
+        ],
+        "cotation": "B2",
+        "liste": ".cards",
+        "lien": ".controls a[href]",
+        "titre": ".newcontrolheight .card-title",
+        "resume": ".card-body > p.card-title",
+        "date": ".newcontroldate",
+        "corps": "article.post-creative > .row > .col-lg-8",
+        "date_detail": null,
+        "chemin_article": "/cert-gh-alert\\d+\\.php$",
+        "notice_seulement": false,
+        "verification": "2026-12-29",
+        "note": "41 cards first page,6 second. Use Read More link, some title links wrong (investment title href44 but Read More correct45). Pagination 3,4 href=# are placeholders, not valid pages. Full date at bottom of article, listing date is explicit. Two observed pages to2021; do not invent more. Default heading identifies Alerts generic; article h3 is proper title.",
+        "pagination": {
+          "mode": "pages",
+          "pages": [
+            "https://www.csa.gov.gh/cert-gh-alerts",
+            "https://www.csa.gov.gh/cert-gh-alertspage2"
+          ],
+          "conteneur": ".pagination"
+        }
+      },
+      {
+        "id": "MU_ALERTES",
+        "nom": "CERT-MU - Security Alerts",
+        "pays": "MU",
+        "url": "https://cert-mu.govmu.org/cert-mu/?page_id=1439",
+        "actif": true,
+        "hotes": [
+          "cert-mu.govmu.org"
+        ],
+        "cotation": "B2",
+        "liste": ".elementor-top-column",
+        "lien": ".elementor-icon-list-item a[href]",
+        "titre": "h6",
+        "resume": "h6",
+        "date": ".elementor-widget-text-editor",
+        "corps": null,
+        "date_detail": null,
+        "chemin_article": null,
+        "notice_seulement": true,
+        "verification": "2026-12-29",
+        "note": "23 valid columns require h6 and link. Mixed 19PDF,1DOCX,3HTML references; no PDF fetched or text extracted in audit. Export as publication_ref with titre/date/url extracted from official list. No full bulletin text claimed. Scope national explicit Ministry footer.",
+        "pagination": {
+          "mode": "inline"
+        }
+      },
+      {
+        "id": "ZM_VULNS",
+        "nom": "Zambia CIRT - Vulnerability Archives",
+        "pays": "ZM",
+        "url": "https://www.cirt.zm/vulns.php",
+        "actif": false,
+        "note": "Désactivée : des liens de la liste renvoyaient vers un avis différent (titre et date incohérents). Lecture fiable à valider avant activation."
+      },
+      {
+        "id": "NG_AVIS",
+        "nom": "ngCERT - Alerts and Advisories",
+        "pays": "NG",
+        "url": "https://cert.gov.ng/advisories/",
+        "actif": false,
+        "note": "Archive identifiée ; accès HTTP 403 lors de la vérification. Aucun contournement ni parseur supposé."
+      },
+      {
+        "id": "RW_CERT",
+        "nom": "Rwanda CERT",
+        "pays": "RW",
+        "url": "https://cert.gov.rw/",
+        "actif": false,
+        "note": "Site officiel identifié ; contenu dépendant de JavaScript. Flux et lecture d’archive non validés."
+      },
+      {
+        "id": "BF",
+        "nom": "CIRT.BF",
+        "pays": "BF",
+        "url": "https://www.cirt.bf/",
+        "actif": false,
+        "note": "Source identifiée ; accès HTTP 503 lors de la vérification. Lecture d’archive non validée."
+      }
+    ]
+  },
+  "perimetre": "afrique_entiere",
+  "note_perimetre": "Les YAML déterminent les secteurs et technologies ; les pays des YAML ne limitent pas les archives.",
+  "telemetrie_reseau": {
+    "actif": true,
+    "id": "IODA",
+    "nom": "IODA / Georgia Tech - Connectivite Internet",
+    "famille": "telemetrie_reseau",
+    "cotation": "B3",
+    "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/outages/events",
+    "hotes_autorises": [
+      "api.ioda.inetintel.cc.gatech.edu"
+    ],
+    "jours": 2,
+    "pays_par_lot": 8,
+    "elements_par_page": 100,
+    "pages_max_par_execution": 12,
+    "remplacement_dark_web": "propose_a_valider_par_encadrant",
+    "documentation": "https://api.ioda.inetintel.cc.gatech.edu/v2/docs"
+  },
+  "diversification": {
+    "familles_preparees": [
+      "institutionnel",
+      "osint",
+      "flux_cti",
+      "telegram",
+      "telemetrie_reseau"
+    ],
+    "dark_web": {
+      "actif": false,
+      "motif": "Choix utilisateur : fonctionnement Windows sans Whonix ni Tor."
+    },
+    "substitution_BF06": "La télémétrie réseau est une famille supplémentaire proposée ; elle ne valide pas BF-06 sans accord de l’encadrant."
+  }
 }

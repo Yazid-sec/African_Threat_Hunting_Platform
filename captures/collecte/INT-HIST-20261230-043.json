@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-043",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/ecriture-arbitraire-de-fichiers-affectant-cisco-secure-email-gateway/",
+  "date_collecte": "2026-12-30T00:56:11+01:00",
+  "empreinte_sha256": "523589cccef907805af642d0f6d8d5569a043f086d27c75f663875fcb7fbf9e7",
+  "empreinte_contenu": "f49fe802255bde6061cbd1762c5138f0fae33a8f63e055167c1b05242855e6aa",
+  "resume_sanitise": "Écriture arbitraire de fichiers affectant Cisco Secure Email Gateway. Origine : bjCSIRT Numéro : 2026/ALERTE/135 APERÇU : Une vulnérabilité critique affectant Cisco Secure Email Gateway permettrait à un acteur malveillant non authentifié d’écrire des fichiers arbitraires et d’exécuter des commandes avec les privilèges root sur les systèmes vulnérables. DESCRIPTION : Cisco Secure Email Gateway est une solution de sécurité destinée à protéger les infrastructures de messagerie électronique contre l",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/6/",
+    "date_publication_source": "Publication publiée : 24 octobre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-76519": {
+        "date_ajout": "2026-10-14",
+        "fournisseur": "Cisco",
+        "produit": "Secure Email Gateway",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

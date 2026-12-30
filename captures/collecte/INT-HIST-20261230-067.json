@@ -1,0 +1,35 @@
+{
+  "id": "INT-HIST-20261230-067",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-misp-contournement-dauthentification-deni-de-service-non-authentifie-et-37-failles-corrigees/",
+  "date_collecte": "2026-12-30T00:59:57+01:00",
+  "empreinte_sha256": "d72b5dcaa0df3590c043b944641e5e238512b4f315b7d718784e9fccad3650d6",
+  "empreinte_contenu": "a51e65bc08fe16de892c0b4c0b92c68c98759e75c8baaf7f896a253558296b6e",
+  "resume_sanitise": "[CRITIQUE] MISP : contournement d’authentification, deni de service non authentifie et 37 failles corrigees. Le Centre de Reponse aux Incidents de Securite Informatique (CIRT.cm) alerte les organisations camerounaises sur une vague de corrections de securite majeure dans MISP, la plateforme de partage d’information sur les menaces massivement deployee au sein des CSIRT, des CERT sectoriels et des equipes de defense africaines. Les failles ont ete publiees sous la reference 2.5.52, puis completee",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/4/",
+    "date_publication_source": "November 24, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

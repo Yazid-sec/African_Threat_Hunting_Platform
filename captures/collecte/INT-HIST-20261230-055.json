@@ -1,0 +1,50 @@
+{
+  "id": "INT-HIST-20261230-055",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-faille-critique-dans-vmware-contournement-dauthentification/",
+  "date_collecte": "2026-12-30T00:58:06+01:00",
+  "empreinte_sha256": "597afed15320219139b3486bd13ba4ce01c73a0f9f17b77e8044f7b642341be4",
+  "empreinte_contenu": "75aaf4799308f3979be9c9007529041a79c6a00d47bccd7dd80b5d7b3d3c4530",
+  "resume_sanitise": "[CRITIQUE] Faille critique dans VMware : contournement d’authentification. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans VMware et Cisco. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/3/",
+    "date_publication_source": "December 2, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2025-42884": {
+        "date_ajout": "2026-11-20",
+        "fournisseur": "SAP",
+        "produit": "NetWeaver",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-123890": {
+        "date_ajout": "2026-11-20",
+        "fournisseur": "Broadcom",
+        "produit": "VMware vCenter",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-76466": {
+        "date_ajout": "2026-11-20",
+        "fournisseur": "Cisco",
+        "produit": "Expressway Series",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

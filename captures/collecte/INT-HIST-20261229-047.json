@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-047",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-affectant-le-client-de-messagerie-mozilla-thunderbird-2",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "c3804b063ad9d4c50ce1aa6535964c46e0721ac4ff2e1ee1abe125dfb0f980d7",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : VulnÃ©rabilitÃ© affectant le client de messagerie Mozilla Thunderbird. 07/07/2025 VulnÃ©rabilitÃ© affectant le client de messagerie Mozilla Thunderbird",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2025-07-07",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}

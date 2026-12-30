@@ -1,0 +1,16 @@
+{
+  "id": "INT-HIST-20261229-054",
+  "source_nom": "DGSSI - Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-dans-les-produits-de-reseau-industriel-de-planet-technology",
+  "date_collecte": "2026-12-29T21:02:27+01:00",
+  "empreinte_sha256": "aecfb9f4f295b07dc7be1e8cc3680b9d4fefd800ccdb0e73a22d29c5f10126b5",
+  "resume_sanitise": "Avis national publié par DGSSI - Bulletins de sécurité : VulnÃ©rabilitÃ©s critiques dans les produits de rÃ©seau industriel de Planet Technology. 29/04/2025 VulnÃ©rabilitÃ©s critiques dans les produits de rÃ©seau industriel de Planet Technology",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "2025-04-29",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "cisa_kev": {}
+  }
+}
