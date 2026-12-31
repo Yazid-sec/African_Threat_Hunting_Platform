@@ -268,8 +268,55 @@
       ]
     }
   ],
+  "telegram_revue": {
+    "note": "Canaux publics à consulter manuellement, sans abonnement, compte, collecte automatique ni republication de contenu sans autorisation.",
+    "conditions": "https://telegram.org/tos/content-licensing",
+    "canaux": [
+      {
+        "nom": "Digital Business Africa",
+        "canal": "digitalbusinessafrica",
+        "zone": "Afrique francophone",
+        "verification": "https://www.digitalbusiness.africa/"
+      },
+      {
+        "nom": "Techbuild Africa",
+        "canal": "techbuildafrica",
+        "zone": "Afrique anglophone",
+        "verification": "https://techbuild.africa/5-ways-to-receive-techbuild-africa-updates/"
+      },
+      {
+        "nom": "INSA (Éthiopie)",
+        "canal": "insagovet",
+        "zone": "Afrique de l'Est",
+        "verification": "https://t.me/s/insagovet"
+      },
+      {
+        "nom": "Africa Newsroom",
+        "canal": "africa_newsroom",
+        "zone": "Pan-africain, communiqués",
+        "verification": "https://t.me/s/africa_newsroom"
+      },
+      {
+        "nom": "The Hacker News",
+        "canal": "thehackernews",
+        "zone": "Mondial, filtrer Afrique",
+        "verification": "https://t.me/s/thehackernews"
+      }
+    ],
+    "themes": [
+      "cybersécurité",
+      "cybersecurity",
+      "ransomware",
+      "phishing",
+      "SIM swap",
+      "télécommunications",
+      "industrial security",
+      "SCADA",
+      "VPN"
+    ]
+  },
   "telegram": {
-    "actif": true,
+    "actif": false,
     "jours": 365,
     "pages_max": 2,
     "requetes_par_execution": 4,

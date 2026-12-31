@@ -1102,6 +1102,132 @@ def collecter_indicateurs(profils, registre, exporteur, budget, references, suiv
     return resultat
 
 
+def plan_telegram():
+    reglages = CONFIG['telegram_revue']
+    print("Veille Telegram manuelle — aucune requête réseau.")
+    for canal in reglages['canaux']:
+        print(f"{canal['nom']} ({canal['zone']}) : https://t.me/s/{canal['canal']}")
+    themes = list(dict.fromkeys(reglages['themes'] + [mot for c in criteres_des_profils(lire_profils()) for mot in c['mots']]))
+    print("Thèmes : " + ", ".join(themes))
+    print("Pays : " + ", ".join(f"{code} ({noms[0]})" for code, noms in sorted(CONFIG['pays'].items())))
+    print("Conditions : " + reglages['conditions'])
+
+
+def url_note_telegram(url, canaux):
+    if not isinstance(url, str):
+        raise ValueError("Lien Telegram absent.")
+    p = urlparse(url)
+    m = re.fullmatch(r'/(?:s/)?([A-Za-z][A-Za-z0-9_]{4,31})/([1-9][0-9]*)/?', p.path)
+    if (p.scheme != 'https' or p.netloc.lower() != 't.me' or not m
+            or p.query or p.fragment):
+        raise ValueError("Lien exact vers une publication publique attendu (sans paramètres).")
+    canal = m[1].lower()
+    if canal not in canaux:
+        raise ValueError("Canal hors du registre de veille manuelle.")
+    return f'https://t.me/{canal}/{m[2]}', canaux[canal]
+
+
+def importer_notes_telegram(fichier, sortie, racine=RACINE):
+    """Prépare les notes originales de l'analyste en réception privée, sans réseau."""
+    fichier, sortie, racine = Path(fichier).resolve(), Path(sortie).resolve(), Path(racine).resolve()
+    if sortie == racine or racine in sortie.parents:
+        raise ValueError("La réception Telegram doit rester hors du dépôt et de la publication automatique.")
+    if sortie == fichier or sortie.exists():
+        raise ValueError("Choisir un nouveau fichier de sortie, sans écraser un fichier existant.")
+    if not sortie.parent.is_dir():
+        raise ValueError("Le dossier privé de réception doit déjà exister.")
+    if fichier.stat().st_size > 10_000_000:
+        raise ValueError("Lot de notes trop volumineux (10 Mo maximum).")
+    notes = json.loads(fichier.read_text(encoding='utf-8-sig'))
+    if not isinstance(notes, list):
+        raise ValueError("Le lot doit être une liste de notes rédigées manuellement.")
+    canaux = {c['canal'].lower(): c for c in CONFIG['telegram_revue']['canaux']}
+    criteres = criteres_des_profils(lire_profils(racine))
+    deja_vus = set()
+    for ancien in (racine / 'exports').glob('*.json'):
+        for entree in charger_entrees_json(ancien):
+            if isinstance(entree, dict) and entree.get('famille_source') == 'telegram':
+                try:
+                    deja_vus.add(url_note_telegram(entree.get('source_url'), canaux)[0])
+                except ValueError:
+                    pass
+    # Ne pas lire des publications Telegram ni de captures : uniquement les notes fournies.
+    fiches, refuses, doublons = [], [], 0
+    for numero, note in enumerate(notes, 1):
+        try:
+            if not isinstance(note, dict):
+                raise ValueError("Note invalide.")
+            if not all(note.get(cle) is True for cle in ('redigee_manuellement', 'sans_donnees_personnelles')):
+                raise ValueError("Confirmer la rédaction personnelle et l'absence de données personnelles.")
+            url, canal = url_note_telegram(note.get('source_url'), canaux)
+            if url in deja_vus:
+                doublons += 1
+                continue
+            resume = note.get('resume')
+            if (not isinstance(resume, str) or not 15 <= len(resume.strip()) <= 500
+                    or re.search(r'https?://|\.onion\b|\bwww\.|[\w.+-]+@[\w.-]+\.[\w.-]+', resume, re.I)
+                    or nettoyer(resume) != re.sub(r'\s+', ' ', resume).strip()):
+                raise ValueError("Résumé original de 15 à 500 caractères, sans liens, identifiants ou données personnelles.")
+            correspondances = correspondances_profils(resume, criteres)
+            if not correspondances:
+                raise ValueError("La note ne contient pas de lien sectoriel ou technologique avec les profils.")
+            pays = note.get('pays')
+            if (not isinstance(pays, list) or not pays or any(not isinstance(code, str) or code not in CONFIG['pays'] for code in pays)):
+                raise ValueError("Au moins un code de pays africain du référentiel est nécessaire.")
+            jour_publication = note.get('date_publication')
+            jour_collecte = note.get('date_collecte')
+            for jour in (jour_publication, jour_collecte):
+                if not isinstance(jour, str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', jour):
+                    raise ValueError("Dates exactes au format AAAA-MM-JJ requises.")
+                datetime.strptime(jour, '%Y-%m-%d')
+            if not jour_publication <= jour_collecte <= datetime.now().astimezone().date().isoformat():
+                raise ValueError("Dates incohérentes.")
+            cotation = note.get('cotation_amiraute')
+            if not isinstance(cotation, str) or not re.fullmatch(r'[A-F][1-6]', cotation):
+                raise ValueError("Cotation Amirauté proposée attendue (A1 à F6).")
+            tlp = note.get('tlp')
+            if tlp not in ('TLP:CLEAR', 'TLP:GREEN', 'TLP:AMBER', 'TLP:AMBER+STRICT', 'TLP:RED'):
+                raise ValueError("Marquage TLP explicite nécessaire.")
+            # Pas de preuve fabriquée : référence locale et empreinte d'un fichier autorisé existant.
+            preuve = note.get('capture')
+            if not isinstance(preuve, str) or not preuve or Path(preuve).is_absolute():
+                raise ValueError("Capture locale expurgée, avec chemin relatif au lot, requise.")
+            dossier = fichier.parent
+            chemin = (dossier / preuve).resolve()
+            if dossier not in chemin.parents or not chemin.is_file():
+                raise ValueError("Fichier de preuve introuvable ou hors du dossier privé.")
+            if note.get('preuve_revue_et_autorisee') is not True:
+                raise ValueError("Confirmer que la capture est autorisée, expurgée et vérifiée.")
+            if chemin.stat().st_size > 10_000_000:
+                raise ValueError("Fichier de preuve trop volumineux.")
+            empreinte_preuve = hashlib.sha256(chemin.read_bytes()).hexdigest()
+            fiches.append({
+                'famille_source': 'telegram', 'statut': 'RÉEL', 'niveau': 'secteur',
+                'source_nom': canal['nom'], 'source_url': url, 'date_publication': jour_publication,
+                'date_collecte': jour_collecte, 'collecte_par': 'Yazid KABRE',
+                'pays_mentionnes': sorted(set(pays)), 'resume': resume.strip(),
+                'profils_correspondants': correspondances,
+                'capture': preuve, 'empreinte_capture_sha256': empreinte_preuve,
+                'cotation_amiraute': cotation, 'cotation_statut': 'proposée, à valider par un analyste',
+                'tlp': tlp, 'preuve_incident_local': False, 'client_concerne': None,
+                'utilisation_ia_autorisee': False, 'publication_automatique_autorisee': False,
+                'etat': 'a_valider_avant_integration',
+            })
+            deja_vus.add(url)
+        except (OSError, ValueError, TypeError) as erreur:
+            # Ne pas réimprimer les notes ni les chemins potentiellement sensibles.
+            refuses.append({'ligne': numero, 'motif': str(erreur) if isinstance(erreur, ValueError) else 'Fichier ou note invalide.'})
+    resultat = {
+        'mode': 'reception_privee_notes_manuelles', 'date_preparation': datetime.now().astimezone().isoformat(),
+        'a_valider_avant_integration': fiches, 'doublons': doublons, 'refuses': refuses,
+        'note': "Notes de l'analyste, sans collecte automatique ni copie des messages. Ne pas publier ni transmettre à l'IA sans autorisation séparée. Les captures restent dans le dossier du lot.",
+    }
+    with sortie.open('x', encoding='utf-8') as fichier_sortie:
+        json.dump(resultat, fichier_sortie, ensure_ascii=False, indent=2)
+    print(f"Réception privée : {len(fiches)} note(s), {doublons} doublon(s), {len(refuses)} refus. Aucun push ni accès réseau.")
+    return resultat
+
+
 def lire_page_telegram(contenu, canal):
     if not re.fullmatch(r'[A-Za-z][A-Za-z0-9_]{4,31}', canal):
         raise ValueError('Nom de canal Telegram invalide.')
@@ -1689,6 +1815,8 @@ def afficher_familles():
         print(f"{famille} : {ligne['sources_configurees']} source(s) configurée(s) ; {suite}")
     print('Dark web : désactivé. La télémétrie réseau ne valide pas BF-06 sans accord de l’encadrant.')
     print('InternetDB : enrichissement, pas une famille indépendante.')
+    if not CONFIG['telegram'].get('actif'):
+        print('Telegram : revue manuelle, sans accès automatique. --plan-telegram liste les canaux.')
 
 
 def _executer_collecte(mode, secondes, requetes):
@@ -1848,6 +1976,40 @@ def self_test():
         change = dict(doc, texte=doc['texte'] + ' correction')
         assert repris.nouvelle_entree(source, change, [], {})['mise_a_jour_de'] == entree['id']
         assert len(list((racine/'exports').glob('*.json'))) == 1
+    with tempfile.TemporaryDirectory(prefix='pic_telegram_test_') as repertoire:
+        dossier = Path(repertoire)
+        depot = dossier / 'depot'
+        depot.mkdir()
+        (depot / 'profiles').mkdir()
+        (depot / 'profiles' / 'test.yaml').write_text('secteur: telecom\n', encoding='utf-8')
+        preuve = dossier / 'preuve_test.txt'
+        preuve.write_text('preuve synthétique, pas de publication réelle', encoding='utf-8')
+        notes = dossier / 'notes.json'
+        jour = datetime.now().astimezone().date().isoformat()
+        note = {'source_url': 'https://t.me/s/digitalbusinessafrica/999999999',
+                'date_publication': jour, 'date_collecte': jour,
+                'pays': ['BF'], 'resume': 'Note de test sur la sécurité du secteur télécom.',
+                'capture': preuve.name, 'cotation_amiraute': 'C3', 'tlp': 'TLP:CLEAR',
+                'redigee_manuellement': True, 'sans_donnees_personnelles': True,
+                'preuve_revue_et_autorisee': True}
+        notes.write_text(json.dumps([note, dict(note, source_url='https://t.me/digitalbusinessafrica/999999999'),
+                                     dict(note, source_url='https://t.me/inconnu/123'),
+                                     dict(note, source_url='https://t.me/digitalbusinessafrica/999999998',
+                                          resume='Contact de test : test@example.com'),
+                                     dict(note, source_url='https://t.me/digitalbusinessafrica/999999997',
+                                          capture='../preuve_test.txt')]), encoding='utf-8')
+        resultat = importer_notes_telegram(notes, dossier / 'reception.json', depot)
+        assert len(resultat['a_valider_avant_integration']) == 1
+        assert resultat['doublons'] == 1
+        assert len(resultat['refuses']) == 3
+        assert resultat['a_valider_avant_integration'][0]['utilisation_ia_autorisee'] is False
+        assert resultat['a_valider_avant_integration'][0]['publication_automatique_autorisee'] is False
+        try:
+            importer_notes_telegram(notes, depot / 'reception.json', depot)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError('La réception privée ne doit pas être créée dans le dépôt.')
     try:
         Budget(10, 0).verifier()
     except FinBudget:
@@ -1857,7 +2019,7 @@ def self_test():
     print('TEST LOCAL RÉUSSI — sans réseau ; reprise, déduplication, indicateurs et bilan des familles.')
     print(f'{len(profils)} profils | {len(sources_actives())} archives actives | Afrique entière')
     print('Sans option : veille récente + historique ; --historique : archives seulement.')
-    print('Cinq familles préparées ; --familles affiche leurs résultats réels. Dark web désactivé.')
+    print('Telegram : revue manuelle ; --plan-telegram liste les sources. Dark web désactivé.')
 
 
 def main(mode, secondes, requetes):
@@ -1889,19 +2051,33 @@ def point_entree():
     actions.add_argument('--sans-historique', action='store_true', help='Veille récente seulement.')
     actions.add_argument('--etat', action='store_true', help='Afficher la progression, sans réseau.')
     actions.add_argument('--familles', action='store_true', help='Afficher les familles préparées et le dernier bilan, sans réseau.')
+    actions.add_argument('--plan-telegram', action='store_true', help='Sources publiques à consulter manuellement, sans réseau.')
+    actions.add_argument('--importer-notes-telegram', type=Path, help='Valider un lot de notes originales, hors dépôt, sans réseau.')
     actions.add_argument('--audit', action='store_true', help='Contrôler les exports existants, sans les modifier.')
     actions.add_argument('--installer-tache', action='store_true')
     actions.add_argument('--supprimer-tache', action='store_true')
+    analyseur.add_argument('--sortie-telegram', type=Path, help='Nouveau fichier JSON privé hors dépôt pour les notes Telegram.')
     analyseur.add_argument('--heure', default='07:00')
     analyseur.add_argument('--minutes', type=int, help='Durée maximale de cette exécution.')
     analyseur.add_argument('--requetes', type=int, help='Nombre maximal de requêtes HTTP, reprises incluses.')
     args = analyseur.parse_args()
+    if args.sortie_telegram and not args.importer_notes_telegram:
+        analyseur.error('--sortie-telegram est réservé à --importer-notes-telegram.')
     if args.self_test:
         self_test()
     elif args.etat:
         afficher_etat()
     elif args.familles:
         afficher_familles()
+    elif args.plan_telegram:
+        plan_telegram()
+    elif args.importer_notes_telegram:
+        if not args.sortie_telegram:
+            analyseur.error('--sortie-telegram est obligatoire pour la réception privée.')
+        try:
+            importer_notes_telegram(args.importer_notes_telegram, args.sortie_telegram)
+        except (ValueError, OSError) as erreur:
+            analyseur.error(str(erreur))
     elif args.audit:
         registre = Registre()
         print(f'{len(registre.ids)} identifiants réservés ; {len(registre.doublons_existants)} doublon(s) exact(s) repéré(s).')
