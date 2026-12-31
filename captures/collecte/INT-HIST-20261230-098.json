@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-098",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-campagnes-dexploitation-actives-contre-prestashop-chrome-et-dautres-produits/",
+  "date_collecte": "2026-12-30T07:07:56+01:00",
+  "empreinte_sha256": "55f20a532b64f1b1c69db6665b58178b215b4167c80052a8915a7abdd332ae67",
+  "empreinte_contenu": "9d5a96454024446020341b707bb4208b9511bb11fd7d7631107f6e8cdad5e07e",
+  "resume_sanitise": "[CRITIQUE] Campagnes d’exploitation actives contre PrestaShop, Chrome et d’autres produits. Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. L’une d’entre elles est déjà exploitée ac",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/8/",
+    "date_publication_source": "October 12, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-86950": {
+        "date_ajout": "2026-09-29",
+        "fournisseur": "Apple",
+        "produit": "Multiple Products",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

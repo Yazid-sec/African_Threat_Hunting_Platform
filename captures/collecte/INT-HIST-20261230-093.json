@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-093",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/multiples-vulnerabilites-affectant-cisco-asa-cisco-ftd-et-cisco-fmc/",
+  "date_collecte": "2026-12-30T07:07:41+01:00",
+  "empreinte_sha256": "5ff6f4035d7a7133b19f25736aa180b6f3bbf24c99de9acd257ec3ce53a7d055",
+  "empreinte_contenu": "33a2d4acccbf2b822e6a93d4dc55035624b11b23383f8da2a4da2f6f1d01cce8",
+  "resume_sanitise": "Multiples vulnérabilités affectant Cisco ASA, Cisco FTD et Cisco FMC. Origine : bjCSIRT Numéro : 2026/ALERTE/110 APERÇU : De multiples vulnérabilités ont été découvertes dans des produits Cisco et permettrai ent à un acteur malveillant de contourner des mécanismes de sécurité et d’exécuter des commandes arbitraires avec des privilèges élevés . DESCRIPTION : Cisco Secure Firewall ASA , Cisco Secure Firewall Threat Defense (FTD) et Cisco Secure Firewall Management Center (FMC) sont des solutions d",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/11/",
+    "date_publication_source": "Publication publiée : 18 septembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

@@ -1,0 +1,2034 @@
+[
+  {
+    "id": "INT-HIST-20261230-077",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-une-faille-deja-exploitee-wordpress-en-premiere-ligne/",
+    "capture": "captures/collecte/INT-HIST-20261230-077.json",
+    "date_collecte": "2026-12-30T07:02:22+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Une faille déjà exploitée : WordPress en première ligne. Alerte de sécurité — 1 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans WordPress. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif à appliquer. ",
+    "titre": "[CRITIQUE] Une faille déjà exploitée : WordPress en première ligne",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "site web"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-une-faille-deja-exploitee-wordpress-en-premiere-ligne/",
+    "empreinte_contenu": "f71e4e91d443ebea0358317bc0362e18dd23cb88ea88c1040497d50ef9318de7",
+    "date_publication": "2026-11-16",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-119977"
+    ],
+    "empreinte_sha256": "a96b9b816a669b30a37a0e6b73d6832bad0d60556985586dc4241bb4fb5cab14"
+  },
+  {
+    "id": "INT-HIST-20261230-078",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-microsoft-et-cisco-les-acces-distants-des-entreprises-exposes/",
+    "capture": "captures/collecte/INT-HIST-20261230-078.json",
+    "date_collecte": "2026-12-30T07:02:26+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Microsoft et Cisco : les accès distants des entreprises exposés. Alerte de sécurité — 4 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans Microsoft et Cisco. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correc",
+    "titre": "[CRITIQUE] Microsoft et Cisco : les accès distants des entreprises exposés",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-microsoft-et-cisco-les-acces-distants-des-entreprises-exposes/",
+    "empreinte_contenu": "bb5db86587610548e4d34c1ed88d65615d6f9a4e4890d1d0028516c9542309e6",
+    "date_publication": "2026-11-12",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2024-27834",
+      "CVE-2026-111793",
+      "CVE-2026-124194",
+      "CVE-2026-20320"
+    ],
+    "empreinte_sha256": "52409c9522d0b785eef5cf381cdc1801cb959ed4ef212e45b141444a9d2b18cf"
+  },
+  {
+    "id": "INT-HIST-20261230-079",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/fortinet2shell-vulnerabilite-critique-dans-forticlient/",
+    "capture": "captures/collecte/INT-HIST-20261230-079.json",
+    "date_collecte": "2026-12-30T07:02:27+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Fortinet2Shell : vulnérabilité critique dans FortiClient. Une vulnérabilité critique a été découverte dans FortiClient, le client VPN et de sécurité de Fortinet. Référencée CVE-2026-121529 (score CVSS 9.1), elle permet à un attaquant distant d’exécuter du code sur un poste dès que l’utilisateur visite une page web malveillante, sans aucune authentification. Versions concernées : FortiClient Windows et Mac 7.4.0 à 7.4.7, FortiClient Windows 7.2.0 à 7.2.14 (y compris les versions PAM). Recommandat",
+    "titre": "Fortinet2Shell : vulnérabilité critique dans FortiClient",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "messagerie",
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/fortinet2shell-vulnerabilite-critique-dans-forticlient/",
+    "empreinte_contenu": "18c510b85053eb60bb5b446ef8f4f2679cc648f1bd12bcc68b91fde91fc8f08c",
+    "date_publication": "2026-11-11",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-121529"
+    ],
+    "empreinte_sha256": "0725addf2420c3185011d14c92776a83ff3a820001fdc6aad4fb2c1384906c6e"
+  },
+  {
+    "id": "INT-HIST-20261230-080",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "TZ-CERT - Security Advisories",
+    "source_url": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-25-0090-remote-code-execution-vulnerabilities-in-hpe-telco-unified-oss-console-hpe-telco-service-orchestrator-cve-2025-24813-cve-2025-29774-cve-2025-29775",
+    "capture": "captures/collecte/INT-HIST-20261230-080.json",
+    "date_collecte": "2026-12-30T07:02:54+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Remote Code Execution Vulnerabilities in HPE Telco Unified OSS Console, HPE Telco Service Orchestrator (CVE-2025-24813, CVE-2025-29774, CVE-2025-29775). Remote Code Execution Vulnerabilities in HPE Telco Unified OSS Console, HPE Telco Service Orchestrator (CVE-2025-24813, CVE-2025-29774, CVE-2025-29775) Published On: Apr 26, 2025 23:28 Advisory No: TZCERT-SA-25-0090 Source: HP Software Affected: HPE Telco Unified OSS Console, HPE Telco Service Orchestrator Overview Three critical vulnerabilities",
+    "titre": "Remote Code Execution Vulnerabilities in HPE Telco Unified OSS Console, HPE Telco Service Orchestrator (CVE-2025-24813, CVE-2025-29774, CVE-2025-29775)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "telco"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telco"
+        ]
+      }
+    ],
+    "cle_document": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-25-0090-remote-code-execution-vulnerabilities-in-hpe-telco-unified-oss-console-hpe-telco-service-orchestrator-cve-2025-24813-cve-2025-29774-cve-2025-29775",
+    "empreinte_contenu": "0cb44e7a0a0aacaf93a1c7dd5bdd383651f57d4dac88fb88eefc4dc053399005",
+    "date_publication": "2025-04-26",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "TZ",
+    "vulnerabilites": [
+      "CVE-2025-24813",
+      "CVE-2025-29774",
+      "CVE-2025-29775"
+    ],
+    "empreinte_sha256": "43d061a5a43a2054ceb9accd96795af933fdffd26d4685ad3de274ea1aea2aa1"
+  },
+  {
+    "id": "INT-HIST-20261230-081",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "Uganda National CERT - Advisories",
+    "source_url": "https://www.cert.ug/nginx2root-10-year-old-nginx-http2-flaw-public-exploit-code-cve-2026-123007",
+    "capture": "captures/collecte/INT-HIST-20261230-081.json",
+    "date_collecte": "2026-12-30T07:03:21+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "\"nginx2root\": 10 Year Old NGINX HTTP/2 Flaw With Public Exploit Code (CVE-2026-123007). Scope: NGINX Open Source 1.9.5 through 1.31.8, and NGINX Plus 37.x before the fixed builds and R34 to R36 Severity: Amber F5 fixed five NGINX flaws, each rated 9.2 on CVSS 4.0, including CVE-2026-123007, an HTTP/2 flaw that has existed since NGINX 1.9.5 in September 2015. An unauthenticated attacker can run code as an NGINX worker process on servers with HTTP/2 enabled, where ASLR is off or can be bypassed. W",
+    "titre": "\"nginx2root\": 10 Year Old NGINX HTTP/2 Flaw With Public Exploit Code (CVE-2026-123007)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "Ubuntu",
+      "ubuntu"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "cle_document": "https://www.cert.ug/nginx2root-10-year-old-nginx-http2-flaw-public-exploit-code-cve-2026-123007",
+    "empreinte_contenu": "f4a83dcf5cf98641fcb8d7679ffd1c2b533f148588db4fa0f66a327d65584b57",
+    "date_publication": "2026-11-30",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "UG",
+    "vulnerabilites": [
+      "CVE-2026-123007"
+    ],
+    "empreinte_sha256": "185c71384d4f8844666eb07f62eca22309ed2ddc1269da49513036bc61b2c78f"
+  },
+  {
+    "id": "INT-HIST-20261230-082",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+    "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-dans-plusieurs-produits-microsoft-patch-decembre-2026",
+    "capture": "captures/collecte/INT-HIST-20261230-082.json",
+    "date_collecte": "2026-12-30T07:04:14+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilités critiques dans plusieurs produits Microsoft (Patch Décembre 2026). Titre Vulnérabilités critiques dans plusieurs produits Microsoft (Patch Décembre 2026) Numéro de Référence Numéro de Référence 72520912/26 Date de publication Date de publication 09 décembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés Microsoft Dataverse versions antérieures à 9.1.50.28 M365 Copilot for Desktop versions antérieures à ",
+    "titre": "Vulnérabilités critiques dans plusieurs produits Microsoft (Patch Décembre 2026)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-dans-plusieurs-produits-microsoft-patch-decembre-2026",
+    "empreinte_contenu": "9d04bd3a6815d6dd283ae10d7bb52640143d40497e4fd7ed6bb2ac8966e25073",
+    "date_publication": "2026-12-09",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "MA",
+    "vulnerabilites": [
+      "CVE-2026-118743",
+      "CVE-2026-122185",
+      "CVE-2026-122187",
+      "CVE-2026-122195",
+      "CVE-2026-128145",
+      "CVE-2026-130243",
+      "CVE-2026-133286",
+      "CVE-2026-133287",
+      "CVE-2026-133292",
+      "CVE-2026-133295",
+      "CVE-2026-134143",
+      "CVE-2026-134144",
+      "CVE-2026-136568",
+      "CVE-2026-136570",
+      "CVE-2026-145337",
+      "CVE-2026-145700"
+    ],
+    "empreinte_sha256": "7a3098aec0308beae10f97d79e729dc46152f263c7d9ea5a2ce9704fe10e3d3e"
+  },
+  {
+    "id": "INT-HIST-20261230-083",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "bjCSIRT — Alertes et avis",
+    "source_url": "https://csirt.bj/multiples-vulnerabilites-affectant-pfsense/",
+    "capture": "captures/collecte/INT-HIST-20261230-083.json",
+    "date_collecte": "2026-12-30T07:04:43+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Multiples vulnérabilités affectant pfSense. Origine : bjCSIRT Numéro : 2026/ALERTE/120 APERÇU : De multiples vulnérabilités affectant pfSense permettraient à un acteur malveillant authentifié d’exécuter des commandes à distance sur les systèmes affectés. DESCRIPTION : pfSense est une distribution logicielle de pare-feu et de routeur basée sur FreeBSD, déployée dans les environnements d’entreprise pour la gestion du trafic réseau, la terminaison de tunnels VPN et la segmentation réseau. Les vulné",
+    "titre": "Multiples vulnérabilités affectant pfSense",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://csirt.bj/multiples-vulnerabilites-affectant-pfsense/",
+    "empreinte_contenu": "4a86c4f350dd990af1343e2901b12d817871a22c59db6859a691363cc196edbe",
+    "date_publication": "2026-10-14",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "BJ",
+    "empreinte_sha256": "28c302a061cad41b099a30873e66afba06eb93f317d3742bcdd22bb30e2f3f51"
+  },
+  {
+    "id": "INT-HIST-20261230-084",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-une-faille-deja-exploitee-wordpress-et-d-link-en-premiere-ligne/",
+    "capture": "captures/collecte/INT-HIST-20261230-084.json",
+    "date_collecte": "2026-12-30T07:04:52+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Une faille déjà exploitée : WordPress et D-Link en première ligne. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans WordPress et D-Link. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et cor",
+    "titre": "[CRITIQUE] Une faille déjà exploitée : WordPress et D-Link en première ligne",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "site web"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-une-faille-deja-exploitee-wordpress-et-d-link-en-premiere-ligne/",
+    "empreinte_contenu": "e04635417639868b86cc12a38b00ec59d6c895b7968d8a78e62198e28562e8f6",
+    "date_publication": "2026-11-05",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-119597",
+      "CVE-2026-119660",
+      "CVE-2026-119977",
+      "CVE-2026-120189",
+      "CVE-2026-120195"
+    ],
+    "empreinte_sha256": "19b3b9a4e17fe67df9f40ba3a9e645ca3fd10e775fa68a29d3a6e08b4748a479"
+  },
+  {
+    "id": "INT-HIST-20261230-085",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-campagnes-actives-contre-gitlab-et-cisco/",
+    "capture": "captures/collecte/INT-HIST-20261230-085.json",
+    "date_collecte": "2026-12-30T07:04:57+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Campagnes actives contre GitLab et Cisco. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans GitLab et Cisco. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif à appliquer. 2 d’entre",
+    "titre": "[CRITIQUE] Campagnes actives contre GitLab et Cisco",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-campagnes-actives-contre-gitlab-et-cisco/",
+    "empreinte_contenu": "ef6503a55a60d346fdc996d616586a8ea9884b4eb58d96feccf6c6afaaf3d303",
+    "date_publication": "2026-10-30",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-116231",
+      "CVE-2026-116506",
+      "CVE-2026-116508",
+      "CVE-2026-76418",
+      "CVE-2026-97229"
+    ],
+    "empreinte_sha256": "c34aa6627455b938f67f9454429448ec009867046abca11acdbaccab47e5726b"
+  },
+  {
+    "id": "INT-HIST-20261230-086",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "Uganda National CERT - Advisories",
+    "source_url": "https://www.cert.ug/attackers-hijack-msp-technicians-mid-session-through-connectwise-screenconnect-cve-2026-84869",
+    "capture": "captures/collecte/INT-HIST-20261230-086.json",
+    "date_collecte": "2026-12-30T07:05:25+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Attackers Hijack MSP Technicians Mid-Session Through ConnectWise ScreenConnect (CVE-2026-84869). Scope: ConnectWise ScreenConnect, self-hosted servers particularly affected** Severity: Red Threat actors are exploiting CVE-2026-84869, a critical flaw rated 9.9 on CVSS in ConnectWise ScreenConnect, the remote support tool widely used by managed service providers. The flaw allows a malicious guest in a remote support session to transfer a file to the connecting technician's own machine and get the ",
+    "titre": "Attackers Hijack MSP Technicians Mid-Session Through ConnectWise ScreenConnect (CVE-2026-84869)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "remote access"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access"
+        ]
+      }
+    ],
+    "cle_document": "https://www.cert.ug/attackers-hijack-msp-technicians-mid-session-through-connectwise-screenconnect-cve-2026-84869",
+    "empreinte_contenu": "ca52d1eae143ad027539d065d5f39c11890efb29b463b012d6fae8c100f27e73",
+    "date_publication": "2026-11-24",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "UG",
+    "vulnerabilites": [
+      "CVE-2026-84869"
+    ],
+    "empreinte_sha256": "81b6d46f6f9fd12a1ab104b6d576c138328df0cc73c410a19238710abef7a87d"
+  },
+  {
+    "id": "INT-HIST-20261230-087",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "Uganda National CERT - Advisories",
+    "source_url": "https://www.cert.ug/glinet-cloud-management-flaw-exploited-install-backdoors-routers-and-kvm-devices",
+    "capture": "captures/collecte/INT-HIST-20261230-087.json",
+    "date_collecte": "2026-12-30T07:05:26+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "GL.iNet Cloud Management Flaw Exploited to Install Backdoors on Routers and KVM Devices. Scope: GL.iNet routers and KVM devices managed through the company's cloud remote management service** Severity: Red GL.iNet confirmed that attackers exploited a vulnerability in its cloud-based remote management service to install custom malware on customer routers and KVM devices. Affected users have reported finding backdoors and reverse shells on their devices, giving attackers ongoing remote access well",
+    "titre": "GL.iNet Cloud Management Flaw Exploited to Install Backdoors on Routers and KVM Devices",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "remote access"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access"
+        ]
+      }
+    ],
+    "cle_document": "https://www.cert.ug/glinet-cloud-management-flaw-exploited-install-backdoors-routers-and-kvm-devices",
+    "empreinte_contenu": "2854f236983d479705187ce871a8d84521d8d79166df1460c182455af06e04fc",
+    "date_publication": "2026-11-23",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "UG",
+    "empreinte_sha256": "3b79eda15aa7aac0c97189364b891149d508bccf1a44e1612bf17684aa7c73cf"
+  },
+  {
+    "id": "INT-HIST-20261230-088",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+    "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-les-produits-sap",
+    "capture": "captures/collecte/INT-HIST-20261230-088.json",
+    "date_collecte": "2026-12-30T07:05:34+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilités affectant les produits SAP. Titre Vulnérabilités affectant les produits SAP Numéro de Référence Numéro de Référence 72370812/26 Date de publication Date de publication 08 décembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés SAP Commerce Cloud (yForms) versions - COM_CLOUD 2211-JDK21 SAP BTP Kyma Runtime (API Gateway) versions antérieures ou égale 3.12.1 S4CRM versions - S4CRM 204, 205, 206, S4CEXT 10",
+    "titre": "Vulnérabilités affectant les produits SAP",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "manufacturing"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "manufacturing"
+        ]
+      }
+    ],
+    "cle_document": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-les-produits-sap",
+    "empreinte_contenu": "a5873e4b9a611be2e5deeacb90890f74bcc554f4d7ff80585268815d34387da4",
+    "date_publication": "2026-12-08",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "MA",
+    "vulnerabilites": [
+      "CVE-2025-53057",
+      "CVE-2025-53066",
+      "CVE-2026-0505",
+      "CVE-2026-105482",
+      "CVE-2026-106069",
+      "CVE-2026-109792",
+      "CVE-2026-109795",
+      "CVE-2026-109806",
+      "CVE-2026-109807",
+      "CVE-2026-111497",
+      "CVE-2026-120008",
+      "CVE-2026-120011",
+      "CVE-2026-120161",
+      "CVE-2026-120162",
+      "CVE-2026-120163",
+      "CVE-2026-120164",
+      "CVE-2026-120165",
+      "CVE-2026-120166",
+      "CVE-2026-120168",
+      "CVE-2026-120169",
+      "CVE-2026-120170",
+      "CVE-2026-120171",
+      "CVE-2026-120172",
+      "CVE-2026-120173",
+      "CVE-2026-120174",
+      "CVE-2026-120175",
+      "CVE-2026-120176",
+      "CVE-2026-120177",
+      "CVE-2026-120179",
+      "CVE-2026-135829",
+      "CVE-2026-135830",
+      "CVE-2026-135831",
+      "CVE-2026-135832",
+      "CVE-2026-135833",
+      "CVE-2026-135834",
+      "CVE-2026-135835",
+      "CVE-2026-135836",
+      "CVE-2026-144753",
+      "CVE-2026-144754",
+      "CVE-2026-144755",
+      "CVE-2026-144756",
+      "CVE-2026-144757",
+      "CVE-2026-22007",
+      "CVE-2026-22013",
+      "CVE-2026-22016",
+      "CVE-2026-22018",
+      "CVE-2026-22021",
+      "CVE-2026-24323",
+      "CVE-2026-34268",
+      "CVE-2026-40477",
+      "CVE-2026-40478",
+      "CVE-2026-41901",
+      "CVE-2026-54874",
+      "CVE-2026-63072",
+      "CVE-2026-63074",
+      "CVE-2026-63076",
+      "CVE-2026-66769",
+      "CVE-2026-89109",
+      "CVE-2026-89123",
+      "CVE-2026-89132",
+      "CVE-2026-91403"
+    ],
+    "empreinte_sha256": "d1fe6e26f0040ea68c7467f55e1c2c49a6cd1572a96cbb9428a5f174a0003728"
+  },
+  {
+    "id": "INT-HIST-20261230-089",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "bjCSIRT — Alertes et avis",
+    "source_url": "https://csirt.bj/vulnerabilite-critique-affectant-zimbra/",
+    "capture": "captures/collecte/INT-HIST-20261230-089.json",
+    "date_collecte": "2026-12-30T07:06:10+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilité critique affectant Zimbra. Origine : bjCSIRT Numéro : 2026/ALERTE/114 APERÇU : Une vulnérabilité critique affectant Zimbra permettrait à un acteur malveillant non authentifié d’exécuter des commandes arbitraires à distance sur les systèmes affectés. DESCRIPTION : Zimbra est une solution de messagerie et une plateforme de collaboration qui permet de gérer les courriels, les calendriers et les contacts. Ce produit est affecté par une vulnérabilité libellée CVE-2026-93643 qui résulte ",
+    "titre": "Vulnérabilité critique affectant Zimbra",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "messagerie"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "cle_document": "https://csirt.bj/vulnerabilite-critique-affectant-zimbra/",
+    "empreinte_contenu": "896dba7eb104d2467a80ea2d4f787ac1888741518f50e4f31e59ef7793c7b4f0",
+    "date_publication": "2026-09-28",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "BJ",
+    "vulnerabilites": [
+      "CVE-2026-93643"
+    ],
+    "empreinte_sha256": "47b4865afe6e27f110c7f39964a967631e025e584c9592b1d2e7856232417b03"
+  },
+  {
+    "id": "INT-HIST-20261230-090",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-faille-critique-dans-cisco-traversee-de-repertoire/",
+    "capture": "captures/collecte/INT-HIST-20261230-090.json",
+    "date_collecte": "2026-12-30T07:06:25+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Faille critique dans Cisco : traversée de répertoire. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans Cisco et Palo Alto. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif à appli",
+    "titre": "[CRITIQUE] Faille critique dans Cisco : traversée de répertoire",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-faille-critique-dans-cisco-traversee-de-repertoire/",
+    "empreinte_contenu": "e966310fc4f151f611bfc6b02cee37e29704dd5d111e9d1587cafea07c86c55d",
+    "date_publication": "2026-10-25",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-0322",
+      "CVE-2026-101503",
+      "CVE-2026-105133",
+      "CVE-2026-28763",
+      "CVE-2026-76519"
+    ],
+    "empreinte_sha256": "63b95d0a827a19f365d80243a90a128f1188fabde0c904844f576aa9e6c452be"
+  },
+  {
+    "id": "INT-HIST-20261230-091",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-faille-critique-dans-wordpress-execution-de-code-a-distance/",
+    "capture": "captures/collecte/INT-HIST-20261230-091.json",
+    "date_collecte": "2026-12-30T07:06:30+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Faille critique dans WordPress : exécution de code à distance. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans WordPress et TeamCity. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et corre",
+    "titre": "[CRITIQUE] Faille critique dans WordPress : exécution de code à distance",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "site web"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-faille-critique-dans-wordpress-execution-de-code-a-distance/",
+    "empreinte_contenu": "97045c21b73bb9c04b79f662ef230f7fb40095c883d7079654d252cdd0ba1297",
+    "date_publication": "2026-10-20",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-101307",
+      "CVE-2026-111094",
+      "CVE-2026-111704",
+      "CVE-2026-111862",
+      "CVE-2026-89073"
+    ],
+    "empreinte_sha256": "b88f8cb729d402dc389715a01bc2cdf5289a43a18ca40017d2f530b34b3738e0"
+  },
+  {
+    "id": "INT-HIST-20261230-092",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "TZ-CERT - Security Advisories",
+    "source_url": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-25-0076-stilachirat-stealthy-malware-targeting-credentials-and-crypto-wallets",
+    "capture": "captures/collecte/INT-HIST-20261230-092.json",
+    "date_collecte": "2026-12-30T07:06:35+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "StilachiRAT - Stealthy Malware Targeting Credentials and Crypto Wallets. StilachiRAT - Stealthy Malware Targeting Credentials and Crypto Wallets Published On: Mar 27, 2025 05:38 Advisory No: TZCERT-SA-25-0076 Source: Microsoft Software Affected: Windows operating system, Web browsers (Google Chrome, Mozilla Firefox, Microsoft Edge) and Cryptocurrency wallet extensions (MetaMask, Coinbase wallet, Trust wallet etc) Overview Microsoft has issued a warning regarding a new remote access trojan (RAT) ",
+    "titre": "StilachiRAT - Stealthy Malware Targeting Credentials and Crypto Wallets",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "remote access"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access"
+        ]
+      }
+    ],
+    "cle_document": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-25-0076-stilachirat-stealthy-malware-targeting-credentials-and-crypto-wallets",
+    "empreinte_contenu": "c395f084b69cf484da58b2ae83d44d654bc5e70d6ada044a291167c1ccdf1e75",
+    "date_publication": "2025-03-27",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "TZ",
+    "empreinte_sha256": "174f66054d93bf248c51a8a79c0a9f5b5fd32f25786c9647bf824a04e119e67e"
+  },
+  {
+    "id": "INT-HIST-20261230-093",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "bjCSIRT — Alertes et avis",
+    "source_url": "https://csirt.bj/multiples-vulnerabilites-affectant-cisco-asa-cisco-ftd-et-cisco-fmc/",
+    "capture": "captures/collecte/INT-HIST-20261230-093.json",
+    "date_collecte": "2026-12-30T07:07:41+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Multiples vulnérabilités affectant Cisco ASA, Cisco FTD et Cisco FMC. Origine : bjCSIRT Numéro : 2026/ALERTE/110 APERÇU : De multiples vulnérabilités ont été découvertes dans des produits Cisco et permettrai ent à un acteur malveillant de contourner des mécanismes de sécurité et d’exécuter des commandes arbitraires avec des privilèges élevés . DESCRIPTION : Cisco Secure Firewall ASA , Cisco Secure Firewall Threat Defense (FTD) et Cisco Secure Firewall Management Center (FMC) sont des solutions d",
+    "titre": "Multiples vulnérabilités affectant Cisco ASA, Cisco FTD et Cisco FMC",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://csirt.bj/multiples-vulnerabilites-affectant-cisco-asa-cisco-ftd-et-cisco-fmc/",
+    "empreinte_contenu": "33a2d4acccbf2b822e6a93d4dc55035624b11b23383f8da2a4da2f6f1d01cce8",
+    "date_publication": "2026-09-18",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "BJ",
+    "vulnerabilites": [
+      "CVE-2026-20329",
+      "CVE-2026-20330",
+      "CVE-2026-20331",
+      "CVE-2026-20332",
+      "CVE-2026-20333",
+      "CVE-2026-20334",
+      "CVE-2026-20335",
+      "CVE-2026-20336"
+    ],
+    "empreinte_sha256": "5ff6f4035d7a7133b19f25736aa180b6f3bbf24c99de9acd257ec3ce53a7d055"
+  },
+  {
+    "id": "INT-HIST-20261230-094",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "bjCSIRT — Alertes et avis",
+    "source_url": "https://csirt.bj/multiples-vulnerabilites-affectant-plesk/",
+    "capture": "captures/collecte/INT-HIST-20261230-094.json",
+    "date_collecte": "2026-12-30T07:07:42+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Multiples vulnérabilités affectant Plesk. Origine : bjCSIRT Numéro : 2026/ALERTE/108 APERÇU : De multiples vulnérabilités ont été découvertes dans Plesk , permettant à un acteur malveillant d’écrire des fichiers arbitraires avec les privilèges root et d’élever ses privilèges au niveau root. DESCRIPTION : Plesk est un panneau de contrôle d’hébergement largement utilisé pour l’administration de serveurs web, de domaines, de bases de données et de messagerie. Cette solution est affectée par plusieu",
+    "titre": "Multiples vulnérabilités affectant Plesk",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "messagerie"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "cle_document": "https://csirt.bj/multiples-vulnerabilites-affectant-plesk/",
+    "empreinte_contenu": "5ff27183c2abe4162905ff009f4e65f7537bcb788e4c5519636924f55fe9cfea",
+    "date_publication": "2026-09-16",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "BJ",
+    "vulnerabilites": [
+      "CVE-2026-68487",
+      "CVE-2026-68488"
+    ],
+    "empreinte_sha256": "d1affa5feef1b0cf64f73b32f6f331c464db9e149063bc7be220b21fb785f500"
+  },
+  {
+    "id": "INT-HIST-20261230-095",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-3-failles-deja-exploitees-dans-la-nature-atlassian-et-citrix/",
+    "capture": "captures/collecte/INT-HIST-20261230-095.json",
+    "date_collecte": "2026-12-30T07:07:52+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] 3 failles déjà exploitées dans la nature : Atlassian et Citrix…. Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. Parmi elles, 3 sont déjà exploitées activement selon la C",
+    "titre": "[CRITIQUE] 3 failles déjà exploitées dans la nature : Atlassian et Citrix…",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-3-failles-deja-exploitees-dans-la-nature-atlassian-et-citrix/",
+    "empreinte_contenu": "d09b618515cf177c2ccf68c6ddb1ea80c7f6682d2b9dfbf8bd0b4e607182fc92",
+    "date_publication": "2026-10-16",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-105134",
+      "CVE-2026-108929",
+      "CVE-2026-109108",
+      "CVE-2026-21589",
+      "CVE-2026-88779"
+    ],
+    "empreinte_sha256": "eeb34256fe3b8ea23e47e01395ec40141317ab63b5e047709f17fa74b202be2a"
+  },
+  {
+    "id": "INT-HIST-20261230-096",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-nouvelles-campagnes-dexploitation-3-failles-deja-exploitees-dans-la-nature-2/",
+    "capture": "captures/collecte/INT-HIST-20261230-096.json",
+    "date_collecte": "2026-12-30T07:07:53+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Nouvelles campagnes d’exploitation : 3 failles déjà exploitées dans la nature. Alerte de sécurité — 4 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 4 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. Parmi elles, 3 sont déjà exploitées activem",
+    "titre": "[CRITIQUE] Nouvelles campagnes d’exploitation : 3 failles déjà exploitées dans la nature",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-nouvelles-campagnes-dexploitation-3-failles-deja-exploitees-dans-la-nature-2/",
+    "empreinte_contenu": "5d76c6ee756c38fea2b75f9418c6b030d7c52a5928bd4fdf580419be64b11004",
+    "date_publication": "2026-10-15",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-0322",
+      "CVE-2026-105133",
+      "CVE-2026-76519",
+      "CVE-2026-87684"
+    ],
+    "empreinte_sha256": "036f0c493fbc444c5aebca917324be75844808c10ed605fa12997213c6d97be3"
+  },
+  {
+    "id": "INT-HIST-20261230-097",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-2-failles-deja-exploitees-dans-la-nature-cisco-et-ibm/",
+    "capture": "captures/collecte/INT-HIST-20261230-097.json",
+    "date_collecte": "2026-12-30T07:07:55+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] 2 failles déjà exploitées dans la nature : Cisco et IBM…. Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. Parmi elles, 2 sont déjà exploitées activement selon la CISA. El",
+    "titre": "[CRITIQUE] 2 failles déjà exploitées dans la nature : Cisco et IBM…",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-2-failles-deja-exploitees-dans-la-nature-cisco-et-ibm/",
+    "empreinte_contenu": "037dedb88f149c273d3614cb2f3029bdeb06f6e33a6840537cf5921a816d9d5f",
+    "date_publication": "2026-10-13",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-104286",
+      "CVE-2026-108107",
+      "CVE-2026-108551",
+      "CVE-2026-76504",
+      "CVE-2026-93675"
+    ],
+    "empreinte_sha256": "ce08a4e9e7debf63570d9a37c22e88c8d9d9c3614e34aafa9323e5179cad9cec"
+  },
+  {
+    "id": "INT-HIST-20261230-098",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-campagnes-dexploitation-actives-contre-prestashop-chrome-et-dautres-produits/",
+    "capture": "captures/collecte/INT-HIST-20261230-098.json",
+    "date_collecte": "2026-12-30T07:07:56+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Campagnes d’exploitation actives contre PrestaShop, Chrome et d’autres produits. Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. L’une d’entre elles est déjà exploitée ac",
+    "titre": "[CRITIQUE] Campagnes d’exploitation actives contre PrestaShop, Chrome et d’autres produits",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-campagnes-dexploitation-actives-contre-prestashop-chrome-et-dautres-produits/",
+    "empreinte_contenu": "9d5a96454024446020341b707bb4208b9511bb11fd7d7631107f6e8cdad5e07e",
+    "date_publication": "2026-10-12",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-106195",
+      "CVE-2026-106218",
+      "CVE-2026-76454",
+      "CVE-2026-86405",
+      "CVE-2026-86950"
+    ],
+    "empreinte_sha256": "55f20a532b64f1b1c69db6665b58178b215b4167c80052a8915a7abdd332ae67"
+  },
+  {
+    "id": "INT-HIST-20261230-099",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-3-failles-deja-exploitees-dans-la-nature-citrix-a-corriger-durgence/",
+    "capture": "captures/collecte/INT-HIST-20261230-099.json",
+    "date_collecte": "2026-12-30T07:07:58+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] 3 failles déjà exploitées dans la nature : Citrix à corriger d’urgence. Alerte de sécurité — 4 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 4 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. Parmi elles, 3 sont déjà exploitées activement sel",
+    "titre": "[CRITIQUE] 3 failles déjà exploitées dans la nature : Citrix à corriger d’urgence",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-3-failles-deja-exploitees-dans-la-nature-citrix-a-corriger-durgence/",
+    "empreinte_contenu": "68c9287721ced6f1220aad95501fc9741bef312a6ebda3903a5573fec47714d9",
+    "date_publication": "2026-10-10",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2015-3306",
+      "CVE-2021-3199",
+      "CVE-2026-76459",
+      "CVE-2026-88772"
+    ],
+    "empreinte_sha256": "9e530c16bdbf28fa2a715211b59cdf8bda112a0cbe73b7153e2e137f49da174c"
+  },
+  {
+    "id": "INT-HIST-20261230-100",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "TZ-CERT - Security Advisories",
+    "source_url": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-25-0065-multiple-critical-vulnerabilities-in-wordpress-cve-2025-1315-cve-2024-12876-cve-2025-1475-cve-2024-12281-cve-2025-1515-cve-2024-13787-cve-2025-0912-cve-2025-1307",
+    "capture": "captures/collecte/INT-HIST-20261230-100.json",
+    "date_collecte": "2026-12-30T07:08:05+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Multiple Critical Vulnerabilities in WordPress (CVE-2025-1315, CVE-2024-12876, CVE-2025-1475, CVE-2024-12281, CVE-2025-1515, CVE-2024-13787, CVE-2025-0912, CVE-2025-1307). Multiple Critical Vulnerabilities in WordPress (CVE-2025-1315, CVE-2024-12876, CVE-2025-1475, CVE-2024-12281, CVE-2025-1515, CVE-2024-13787, CVE-2025-0912, CVE-2025-1307) Published On: Mar 07, 2025 16:27 Advisory No: TZCERT-SA-25-0065 Source: Wordfence Software Affected: iwjob, golo, wpcom-member, homey, wp-realestate-manager,",
+    "titre": "Multiple Critical Vulnerabilities in WordPress (CVE-2025-1315, CVE-2024-12876, CVE-2025-1475, CVE-2024-12281, CVE-2025-1515, CVE-2024-13787, CVE-2025-0912, CVE-2025-1307)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "subscriber"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "subscriber"
+        ]
+      }
+    ],
+    "cle_document": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-25-0065-multiple-critical-vulnerabilities-in-wordpress-cve-2025-1315-cve-2024-12876-cve-2025-1475-cve-2024-12281-cve-2025-1515-cve-2024-13787-cve-2025-0912-cve-2025-1307",
+    "empreinte_contenu": "9223467607eb25d3eaea07071a71587423aeff5411db748f09cb6d882a8ecbc8",
+    "date_publication": "2025-03-07",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "TZ",
+    "vulnerabilites": [
+      "CVE-2024-12281",
+      "CVE-2024-12876",
+      "CVE-2024-13787",
+      "CVE-2025-0912",
+      "CVE-2025-1307",
+      "CVE-2025-1315",
+      "CVE-2025-1475",
+      "CVE-2025-1515"
+    ],
+    "empreinte_sha256": "c188d9a0485aeabe235b421117ee70dcce0a5c2b76b542b7ceaf96a591a0665b"
+  },
+  {
+    "id": "INT-HIST-20261230-101",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "TZ-CERT - Alerts and Warnings",
+    "source_url": "https://www.tzcert.go.tz/index.php/publication/TZCERT-SU-26-4228-ubuntu-security-update",
+    "capture": "captures/collecte/INT-HIST-20261230-101.json",
+    "date_collecte": "2026-12-30T07:08:13+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "TZCERT-SU-26-4228 (Ubuntu Security Update). TZCERT-SU-26-4228 (Ubuntu Security Update) Published On: Dec 11, 2026 22:41 Reference No: TZCERT-SU-26-4228 Ubuntu has released security updates to address vulnerabilities in its multiple products. Exploitation of these vulnerabilities may allow an attacker to take control of an affected system. Users and Administrators are encouraged to review Ubuntu Security Notices dated 01st to 11th December 2026 and apply necessary updates.",
+    "titre": "TZCERT-SU-26-4228 (Ubuntu Security Update)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "Ubuntu",
+      "ubuntu"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "cle_document": "https://www.tzcert.go.tz/index.php/publication/TZCERT-SU-26-4228-ubuntu-security-update",
+    "empreinte_contenu": "8a88997e2b797af8dbfe4b15190c0a8551ebe2dfc28d922fc4e182d222ca82c7",
+    "date_publication": "2026-12-11",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "TZ",
+    "empreinte_sha256": "3299fc24918557280f3623f349d0218b367506835ac5798dcd1ba8ea8fa360a9"
+  },
+  {
+    "id": "INT-HIST-20261230-102",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+    "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-le-cms-joomla",
+    "capture": "captures/collecte/INT-HIST-20261230-102.json",
+    "date_collecte": "2026-12-30T07:08:29+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilités critiques affectant le CMS Joomla. Titre Vulnérabilités critiques affectant le CMS Joomla Numéro de Référence Numéro de Référence 71970112/26 Date de publication Date de publication 01 décembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés Joomla versions 1.5.0 à 5.4.11 Joomla versions 6.0.0 à 6.2.1 Identificateurs externes: Identificateurs externes CVE-2026-133347 Bilan de la vulnérabilité: Bilan de l",
+    "titre": "Vulnérabilités critiques affectant le CMS Joomla",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "site web"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "cle_document": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-le-cms-joomla",
+    "empreinte_contenu": "906e175d468dd96ea354dfe2ab2a40304404233559c4c346b833a7e52504b044",
+    "date_publication": "2026-12-01",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "MA",
+    "vulnerabilites": [
+      "CVE-2026-133347"
+    ],
+    "empreinte_sha256": "42a1bb9a23edeb4edfeb954e5d4c6d21db72cc892b7fce2fffa4c2b7a71937bb"
+  },
+  {
+    "id": "INT-HIST-20261230-103",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+    "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-rabbitmq-server",
+    "capture": "captures/collecte/INT-HIST-20261230-103.json",
+    "date_collecte": "2026-12-30T07:08:49+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilités critiques affectant RabbitMQ Server. Titre Vulnérabilités critiques affectant RabbitMQ Server Numéro de Référence Numéro de Référence 71873011/26 Date de publication Date de publication 30 novembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés RabbitMQ 4.4.0 version antérieure à 4.4.1 ; RabbitMQ 4.3.x version antérieure à 4.3.8 ; RabbitMQ 4.2.x version antérieure à 4.2.13 ; RabbitMQ 4.1.x version antér",
+    "titre": "Vulnérabilités critiques affectant RabbitMQ Server",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "messagerie"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "cle_document": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-rabbitmq-server",
+    "empreinte_contenu": "2c787c8a1930ef4c7df4412cd8724092f2ead95875c8d89c82e64718facd7342",
+    "date_publication": "2026-11-30",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "MA",
+    "empreinte_sha256": "076f36720a58635846656995fd947ed58c0ef82382e7e7ca192953ab87ecf0a0"
+  },
+  {
+    "id": "INT-HIST-20261230-104",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "bjCSIRT — Alertes et avis",
+    "source_url": "https://csirt.bj/vulnerabilite-critique-affectant-cpanel/",
+    "capture": "captures/collecte/INT-HIST-20261230-104.json",
+    "date_collecte": "2026-12-30T07:09:08+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilité critique affectant cPanel. Origine : bjCSIRT Numéro : 2026/ALERTE/104 APERÇU : Une vulnérabilité critique affectant cPanel permettrait à un acteur malveillant authentifié de procéder à une exécution de code arbitraire à distance sur les systèmes affectés. DESCRIPTION : cPanel est une suite logicielle de gestion de serveurs web et d’hébergement, largement utilisée pour simplifier l’administration de sites web et de comptes de messagerie. Cette solution est affectée par une vulnérabi",
+    "titre": "Vulnérabilité critique affectant cPanel",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "messagerie"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "cle_document": "https://csirt.bj/vulnerabilite-critique-affectant-cpanel/",
+    "empreinte_contenu": "49c76be95ed22e498dfc76e1a48825699d7fb8abca165f38d1836af5d17bddab",
+    "date_publication": "2026-09-11",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "BJ",
+    "vulnerabilites": [
+      "CVE-2026-67401"
+    ],
+    "empreinte_sha256": "98a77ce962db84524d2f1155abd4ffde7684192e34208dc03a8f3ee833293a05"
+  },
+  {
+    "id": "INT-HIST-20261230-105",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-nouvelles-failles-critiques-dans-cisco-wordpress-et-dautres-produits/",
+    "capture": "captures/collecte/INT-HIST-20261230-105.json",
+    "date_collecte": "2026-12-30T07:09:17+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Nouvelles failles critiques dans Cisco, WordPress et d’autres produits. Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. Aucune exploitation active n’est encore confirmée ",
+    "titre": "[CRITIQUE] Nouvelles failles critiques dans Cisco, WordPress et d’autres produits",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-nouvelles-failles-critiques-dans-cisco-wordpress-et-dautres-produits/",
+    "empreinte_contenu": "97c3b896c7fd98f7eff8e9d4f78073d00c4701b293b0b926da10e2b7142110f9",
+    "date_publication": "2026-10-08",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-106237",
+      "CVE-2026-107459",
+      "CVE-2026-76268",
+      "CVE-2026-76500",
+      "CVE-2026-85097"
+    ],
+    "empreinte_sha256": "fcf183bedb99a18e4459bb82f948e8db990855500509c75828a0dcfa4ff6285b"
+  },
+  {
+    "id": "INT-HIST-20261230-106",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-vulnerabilites-critiques-dans-les-equipements-reseau-et-solutions-dacces-distant-2/",
+    "capture": "captures/collecte/INT-HIST-20261230-106.json",
+    "date_collecte": "2026-12-30T07:09:18+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Vulnérabilités critiques dans les équipements réseau et solutions d’accès distant. Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. Parmi elles, 3 sont déjà exploitées act",
+    "titre": "[CRITIQUE] Vulnérabilités critiques dans les équipements réseau et solutions d’accès distant",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-vulnerabilites-critiques-dans-les-equipements-reseau-et-solutions-dacces-distant-2/",
+    "empreinte_contenu": "811774cb320e39e5037b6f0fac89cc45b81b2f6cb22eeebcbd58dd7fb19fdee2",
+    "date_publication": "2026-10-07",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-104070",
+      "CVE-2026-65660",
+      "CVE-2026-67279",
+      "CVE-2026-86131",
+      "CVE-2026-87902"
+    ],
+    "empreinte_sha256": "2db2683be5ca5da32fece1c756d7b0621e359bc480f49fc0d3045c43b4fe6be9"
+  },
+  {
+    "id": "INT-HIST-20261230-107",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-correctifs-urgents-pour-citrix-2/",
+    "capture": "captures/collecte/INT-HIST-20261230-107.json",
+    "date_collecte": "2026-12-30T07:09:20+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Correctifs urgents pour Citrix. Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. L’une d’entre elles est déjà exploitée activement selon la CISA. Elles requièrent une atte",
+    "titre": "[CRITIQUE] Correctifs urgents pour Citrix",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-correctifs-urgents-pour-citrix-2/",
+    "empreinte_contenu": "2440b21041c27d32e42c720cc18b8697285828b0b6d2e3e8e89fdbb45a3c0735",
+    "date_publication": "2026-10-05",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2023-54405",
+      "CVE-2026-105134",
+      "CVE-2026-82041",
+      "CVE-2026-82042",
+      "CVE-2026-88779"
+    ],
+    "empreinte_sha256": "65f220548807eaf17da5b380a0ca9fb6ffa9ad2d9d3625e9276bc3d462c99c5f"
+  },
+  {
+    "id": "INT-HIST-20261230-108",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-nouvelles-failles-critiques-dans-citrix/",
+    "capture": "captures/collecte/INT-HIST-20261230-108.json",
+    "date_collecte": "2026-12-30T07:09:21+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Nouvelles failles critiques dans Citrix. Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. Aucune exploitation active n’est encore confirmée publiquement à ce stade. Elles ",
+    "titre": "[CRITIQUE] Nouvelles failles critiques dans Citrix",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-nouvelles-failles-critiques-dans-citrix/",
+    "empreinte_contenu": "b9eb7ab9c44a66c7a42f4b6d4270c62bb09e7522abfaee00261817ce845a388a",
+    "date_publication": "2026-10-04",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-100277",
+      "CVE-2026-101081",
+      "CVE-2026-102489",
+      "CVE-2026-88777",
+      "CVE-2026-89134"
+    ],
+    "empreinte_sha256": "126a51e5a3d5442ffae5516131ca42985099eeea1355f33d521085d4cbc0849e"
+  },
+  {
+    "id": "INT-HIST-20261230-109",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-nouvelles-failles-critiques-dans-joomla-et-citrix-les-cms-et-plateformes-web/",
+    "capture": "captures/collecte/INT-HIST-20261230-109.json",
+    "date_collecte": "2026-12-30T07:09:24+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Nouvelles failles critiques dans Joomla et Citrix (les CMS et plateformes web). Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. L’une d’entre elles est déjà exploitée act",
+    "titre": "[CRITIQUE] Nouvelles failles critiques dans Joomla et Citrix (les CMS et plateformes web)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-nouvelles-failles-critiques-dans-joomla-et-citrix-les-cms-et-plateformes-web/",
+    "empreinte_contenu": "2c99e4da76863ac7e5e839a90b35376d2029f2e9c45205b95632514afe1a62e9",
+    "date_publication": "2026-10-03",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-101038",
+      "CVE-2026-102427",
+      "CVE-2026-102490",
+      "CVE-2026-88775",
+      "CVE-2026-88776"
+    ],
+    "empreinte_sha256": "21ab7cc3f29f3073fcbef2b37a6468cd184d4ef00697a26715aefc3d564c0ced"
+  },
+  {
+    "id": "INT-HIST-20261230-110",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-nouvelles-failles-critiques-dans-cisco/",
+    "capture": "captures/collecte/INT-HIST-20261230-110.json",
+    "date_collecte": "2026-12-30T07:09:25+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Nouvelles failles critiques dans Cisco. Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. Parmi elles, 2 sont déjà exploitées activement selon la CISA. Elles requièrent une",
+    "titre": "[CRITIQUE] Nouvelles failles critiques dans Cisco",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-nouvelles-failles-critiques-dans-cisco/",
+    "empreinte_contenu": "fe16ffeb974c2b4cc6cde97f0582433fd4d78152c99ad43155c4c46ac1ca2fad",
+    "date_publication": "2026-10-02",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-101072",
+      "CVE-2026-101077",
+      "CVE-2026-104286",
+      "CVE-2026-53988",
+      "CVE-2026-76504"
+    ],
+    "empreinte_sha256": "4184d497718283b9036ea891bb72c887ddf8f12fff7655cd0ab1d42ba028182d"
+  },
+  {
+    "id": "INT-HIST-20261230-111",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "CIRT Cameroun — Alertes de sécurité",
+    "source_url": "https://cirt.cm/critique-correctifs-urgents-pour-citrix-et-adobe-les-equipements-reseau-et-solutions-dacces-distant/",
+    "capture": "captures/collecte/INT-HIST-20261230-111.json",
+    "date_collecte": "2026-12-30T07:09:27+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "[CRITIQUE] Correctifs urgents pour Citrix et Adobe (les équipements réseau et solutions d’accès distant). Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. Aucune exploitation active ",
+    "titre": "[CRITIQUE] Correctifs urgents pour Citrix et Adobe (les équipements réseau et solutions d’accès distant)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "vpn"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "cle_document": "https://cirt.cm/critique-correctifs-urgents-pour-citrix-et-adobe-les-equipements-reseau-et-solutions-dacces-distant/",
+    "empreinte_contenu": "33baf285a1bd6092a99dddaa0afd7f38fd9fb76b144ef796d2c876c1ff2acd97",
+    "date_publication": "2026-09-29",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "CM",
+    "vulnerabilites": [
+      "CVE-2026-100717",
+      "CVE-2026-28324",
+      "CVE-2026-83660",
+      "CVE-2026-88773",
+      "CVE-2026-89276"
+    ],
+    "empreinte_sha256": "b5e411ecb0df7955358ef0db79cfc9418fe52b44d1aaffc3ca60b1495faada8d"
+  },
+  {
+    "id": "INT-HIST-20261230-112",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "Uganda National CERT - Advisories",
+    "source_url": "https://www.cert.ug/years-old-apple-pointer-authentication-bypass-back-active-use-espionage-linked-malware-delivery-cve",
+    "capture": "captures/collecte/INT-HIST-20261230-112.json",
+    "date_collecte": "2026-12-30T07:09:52+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Years-Old Apple Pointer Authentication Bypass Back in Active Use for Espionage-Linked Malware Delivery (CVE-2024-27834). Scope: Older Apple devices and browsers on builds predating the May 2024 security updates (iOS/iPadOS 16.7.8 and 17.5, macOS Sonoma 14.5, tvOS 17.5, watchOS 10.5, Safari 17.5) Severity: Amber CISA added CVE-2024-27834 to its Known Exploited Vulnerabilities catalog on November 4, 2026, following a report from security firm Sekoia that threat actors possibly linked to Russia hav",
+    "titre": "Years-Old Apple Pointer Authentication Bypass Back in Active Use for Espionage-Linked Malware Delivery (CVE-2024-27834)",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "supply chain"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "supply chain"
+        ]
+      }
+    ],
+    "cle_document": "https://www.cert.ug/years-old-apple-pointer-authentication-bypass-back-active-use-espionage-linked-malware-delivery-cve",
+    "empreinte_contenu": "746e6c136876d0a5f315548c0699e1e859ca00ff7d7abe8e1c97e13de4117935",
+    "date_publication": "2026-11-05",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "UG",
+    "vulnerabilites": [
+      "CVE-2024-27834"
+    ],
+    "empreinte_sha256": "1931042adb8e26a5387b8662158c847df28a7c677999f14d6b78f0307589dc63"
+  },
+  {
+    "id": "INT-HIST-20261230-113",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+    "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-des-produits-de-vmware",
+    "capture": "captures/collecte/INT-HIST-20261230-113.json",
+    "date_collecte": "2026-12-30T07:10:23+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Vulnérabilités critiques affectant des produits de VMware. Titre Vulnérabilités critiques affectant des produits de VMware Numéro de Référence Numéro de Référence 71592411/26 Date de publication Date de publication 24 novembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés VMware vCenter Server versions 7.0, 8.0, 9.0.x.x et 9.1.x.x ; VMware ESXi versions 7.0, 8.0, 9.0.x.x et 9.1.x.x ; VMware Cloud Foundation versions ",
+    "titre": "Vulnérabilités critiques affectant des produits de VMware",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "telco"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telco"
+        ]
+      }
+    ],
+    "cle_document": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-des-produits-de-vmware",
+    "empreinte_contenu": "b50d502436c47042c4f28f69dde2f669c6c98d1886868887f3a3d522ca670704",
+    "date_publication": "2026-11-24",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "MA",
+    "vulnerabilites": [
+      "CVE-2026-123903",
+      "CVE-2026-123904",
+      "CVE-2026-123905",
+      "CVE-2026-123906",
+      "CVE-2026-123907",
+      "CVE-2026-123908",
+      "CVE-2026-123909",
+      "CVE-2026-123910",
+      "CVE-2026-123911",
+      "CVE-2026-123912",
+      "CVE-2026-123913",
+      "CVE-2026-123914",
+      "CVE-2026-123915",
+      "CVE-2026-123916",
+      "CVE-2026-123918",
+      "CVE-2026-123919",
+      "CVE-2026-123920",
+      "CVE-2026-123921",
+      "CVE-2026-123922",
+      "CVE-2026-123923",
+      "CVE-2026-123924",
+      "CVE-2026-123925",
+      "CVE-2026-123926"
+    ],
+    "empreinte_sha256": "f7ac9ac1dfe51613a4a5a9db2176d1e50dec42fe94e5e1787a3aa4866b799f60"
+  },
+  {
+    "id": "INT-HIST-20261230-114",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "bjCSIRT — Alertes et avis",
+    "source_url": "https://csirt.bj/multiples-vulnerabilites-affectant-la-plateforme-plesk/",
+    "capture": "captures/collecte/INT-HIST-20261230-114.json",
+    "date_collecte": "2026-12-30T07:10:37+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Multiples vulnérabilités affectant la plateforme Plesk. Origine : bjCSIRT Numéro : 2026/ALERTE/098 APERÇU : De multiples vulnérabilités ont été découvertes dans Plesk permettant à un acteur malveillant authentifié d’accéder de manière non autorisée aux bases de données, de lire des fichiers arbitraires sur le serveur et d’élever ses privilèges jusqu’au niveau root . DESCRIPTION : Plesk est un panneau de contrôle d’hébergement largement utilisé pour l’administration de serveurs web, de domaines, ",
+    "titre": "Multiples vulnérabilités affectant la plateforme Plesk",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "messagerie"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "cle_document": "https://csirt.bj/multiples-vulnerabilites-affectant-la-plateforme-plesk/",
+    "empreinte_contenu": "a7e7d738a196b075dff6efbfad95ba60586b18e9006ce557d83d854c7f456155",
+    "date_publication": "2026-09-04",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "BJ",
+    "vulnerabilites": [
+      "CVE-2026-65642",
+      "CVE-2026-65646",
+      "CVE-2026-65647",
+      "CVE-2026-67394"
+    ],
+    "empreinte_sha256": "7b3c962f6595b0b29376ce1e4d34c2fedf67a2ac60b7373a561afd10629c35f5"
+  },
+  {
+    "id": "INT-HIST-20261230-115",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "bjCSIRT — Alertes et avis",
+    "source_url": "https://csirt.bj/execution-de-code-a-distance-affectant-zimbra-collaboration/",
+    "capture": "captures/collecte/INT-HIST-20261230-115.json",
+    "date_collecte": "2026-12-30T07:10:38+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Exécution de code à distance affectant Zimbra Collaboration. Origine : bjCSIRT Numéro : 2026/ALERTE/097 APERÇU : Une vulnérabilité affectant Zimbra Collaboration permettrait à un acteur malveillant non authentifié d’exécuter des commandes arbitraires à distance sur les systèmes affectés. DESCRIPTION : cPanel & WHM est une plateforme de gestion d’hébergement web fournissant des interfaces centralisées pour l’administration des serveurs et l’hébergement de sites. Zimbra Collaboration est une solut",
+    "titre": "Exécution de code à distance affectant Zimbra Collaboration",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "messagerie"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "cle_document": "https://csirt.bj/execution-de-code-a-distance-affectant-zimbra-collaboration/",
+    "empreinte_contenu": "a15126abbd4d8d920d8430177e25e6de1e02bc6fc10db8fd562e3b95c42d1a21",
+    "date_publication": "2026-09-03",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "BJ",
+    "vulnerabilites": [
+      "CVE-2026-7357",
+      "CVE-2026-73570"
+    ],
+    "empreinte_sha256": "b9bae110a61ddb4b0c5b0d394e910a30dbad038128fd7e870b8110a59a9911a6"
+  },
+  {
+    "id": "INT-HIST-20261230-116",
+    "statut": "RÉEL",
+    "niveau": "secteur",
+    "famille_source": "institutionnel",
+    "source_nom": "bjCSIRT — Alertes et avis",
+    "source_url": "https://csirt.bj/contournement-dauthentification-affectant-microsoft-exchange-server/",
+    "capture": "captures/collecte/INT-HIST-20261230-116.json",
+    "date_collecte": "2026-12-30T07:10:42+01:00",
+    "collecte_par": "Yazid KABRE",
+    "resume": "Contournement d’authentification affectant Microsoft Exchange Server. Origine : bjCSIRT Numéro : 2026/ALERTE/093 APERÇU : Une vulnérabilité affectant Microsoft Exchange Server permettrait à un acteur malveillant d’élever ses privilèges sur le s ystème affecté . DESCRIPTION : Microsoft Exchange Server est une solution de messagerie électronique et de collaboration développée par Microsoft, largement déployée dans les environnements d’entreprise pour la gestion des courriels, calendriers et contac",
+    "titre": "Contournement d’authentification affectant Microsoft Exchange Server",
+    "client_concerne": null,
+    "actif_concerne": null,
+    "iocs": [],
+    "cotation_amiraute": "B2",
+    "tlp": "TLP:CLEAR",
+    "score": null,
+    "hypothese_liee": null,
+    "cotation_statut": "proposée, à valider par un analyste",
+    "pertinence_regionale": "afrique",
+    "classification_geographique": "avis_national",
+    "mots_cles_declencheurs": [
+      "messagerie"
+    ],
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "cle_document": "https://csirt.bj/contournement-dauthentification-affectant-microsoft-exchange-server/",
+    "empreinte_contenu": "542296ee890547953f89c52d9eac395689b912240f74a5ffe4f979b98aeebe1a",
+    "date_publication": "2026-09-01",
+    "date_publication_statut": "source",
+    "contenu_disponible": "texte_html",
+    "preuve_incident_local": false,
+    "pays_source": "BJ",
+    "vulnerabilites": [
+      "CVE-2026-62911"
+    ],
+    "empreinte_sha256": "f749a54be2eafebf50e4080d876c9993464e430d09e632f92e644547a6411976"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-109",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-nouvelles-failles-critiques-dans-joomla-et-citrix-les-cms-et-plateformes-web/",
+  "date_collecte": "2026-12-30T07:09:24+01:00",
+  "empreinte_sha256": "21ab7cc3f29f3073fcbef2b37a6468cd184d4ef00697a26715aefc3d564c0ced",
+  "empreinte_contenu": "2c99e4da76863ac7e5e839a90b35376d2029f2e9c45205b95632514afe1a62e9",
+  "resume_sanitise": "[CRITIQUE] Nouvelles failles critiques dans Joomla et Citrix (les CMS et plateformes web). Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. L’une d’entre elles est déjà exploitée act",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/9/",
+    "date_publication_source": "October 3, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-102490": {
+        "date_ajout": "2026-10-02",
+        "fournisseur": "Zammad GmbH",
+        "produit": "Zammad",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

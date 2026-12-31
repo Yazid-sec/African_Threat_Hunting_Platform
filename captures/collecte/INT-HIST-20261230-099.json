@@ -1,0 +1,50 @@
+{
+  "id": "INT-HIST-20261230-099",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-3-failles-deja-exploitees-dans-la-nature-citrix-a-corriger-durgence/",
+  "date_collecte": "2026-12-30T07:07:58+01:00",
+  "empreinte_sha256": "9e530c16bdbf28fa2a715211b59cdf8bda112a0cbe73b7153e2e137f49da174c",
+  "empreinte_contenu": "68c9287721ced6f1220aad95501fc9741bef312a6ebda3903a5573fec47714d9",
+  "resume_sanitise": "[CRITIQUE] 3 failles déjà exploitées dans la nature : Citrix à corriger d’urgence. Alerte de sécurité — 4 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 4 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. Parmi elles, 3 sont déjà exploitées activement sel",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/8/",
+    "date_publication_source": "October 10, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2015-3306": {
+        "date_ajout": "2026-10-08",
+        "fournisseur": "ProFTPD",
+        "produit": "ProFTPD",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2021-3199": {
+        "date_ajout": "2026-10-08",
+        "fournisseur": "ONLYOFFICE",
+        "produit": "Docs",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-88772": {
+        "date_ajout": "2026-09-27",
+        "fournisseur": "Citrix",
+        "produit": "NetScaler",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

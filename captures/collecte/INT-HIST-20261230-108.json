@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-108",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-nouvelles-failles-critiques-dans-citrix/",
+  "date_collecte": "2026-12-30T07:09:21+01:00",
+  "empreinte_sha256": "126a51e5a3d5442ffae5516131ca42985099eeea1355f33d521085d4cbc0849e",
+  "empreinte_contenu": "b9eb7ab9c44a66c7a42f4b6d4270c62bb09e7522abfaee00261817ce845a388a",
+  "resume_sanitise": "[CRITIQUE] Nouvelles failles critiques dans Citrix. Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. Aucune exploitation active n’est encore confirmée publiquement à ce stade. Elles ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/9/",
+    "date_publication_source": "October 4, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-102489": {
+        "date_ajout": "2026-10-02",
+        "fournisseur": "Zammad GmbH",
+        "produit": "Zammad",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

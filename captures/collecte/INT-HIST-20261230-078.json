@@ -1,0 +1,57 @@
+{
+  "id": "INT-HIST-20261230-078",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-microsoft-et-cisco-les-acces-distants-des-entreprises-exposes/",
+  "date_collecte": "2026-12-30T07:02:26+01:00",
+  "empreinte_sha256": "52409c9522d0b785eef5cf381cdc1801cb959ed4ef212e45b141444a9d2b18cf",
+  "empreinte_contenu": "bb5db86587610548e4d34c1ed88d65615d6f9a4e4890d1d0028516c9542309e6",
+  "resume_sanitise": "[CRITIQUE] Microsoft et Cisco : les accès distants des entreprises exposés. Alerte de sécurité — 4 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans Microsoft et Cisco. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correc",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/5/",
+    "date_publication_source": "November 12, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2024-27834": {
+        "date_ajout": "2026-11-04",
+        "fournisseur": "Apple",
+        "produit": "Multiple Products",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-111793": {
+        "date_ajout": "2026-11-10",
+        "fournisseur": "Openwave Messaging Limited",
+        "produit": "Webtop Media Transcoder",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-124194": {
+        "date_ajout": "2026-11-10",
+        "fournisseur": "Microsoft",
+        "produit": "Office",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-20320": {
+        "date_ajout": "2026-11-10",
+        "fournisseur": "Cisco",
+        "produit": "BroadWorks",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

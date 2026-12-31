@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-088",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-les-produits-sap",
+  "date_collecte": "2026-12-30T07:05:34+01:00",
+  "empreinte_sha256": "d1fe6e26f0040ea68c7467f55e1c2c49a6cd1572a96cbb9428a5f174a0003728",
+  "empreinte_contenu": "a5873e4b9a611be2e5deeacb90890f74bcc554f4d7ff80585268815d34387da4",
+  "resume_sanitise": "Vulnérabilités affectant les produits SAP. Titre Vulnérabilités affectant les produits SAP Numéro de Référence Numéro de Référence 72370812/26 Date de publication Date de publication 08 décembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés SAP Commerce Cloud (yForms) versions - COM_CLOUD 2211-JDK21 SAP BTP Kyma Runtime (API Gateway) versions antérieures ou égale 3.12.1 S4CRM versions - S4CRM 204, 205, 206, S4CEXT 10",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "08 décembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "manufacturing"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-111497": {
+        "date_ajout": "2026-10-27",
+        "fournisseur": "Google",
+        "produit": "Brotli",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

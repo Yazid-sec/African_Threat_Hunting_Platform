@@ -1,0 +1,35 @@
+{
+  "id": "INT-HIST-20261230-081",
+  "source_nom": "Uganda National CERT - Advisories",
+  "source_url": "https://www.cert.ug/nginx2root-10-year-old-nginx-http2-flaw-public-exploit-code-cve-2026-123007",
+  "date_collecte": "2026-12-30T07:03:21+01:00",
+  "empreinte_sha256": "185c71384d4f8844666eb07f62eca22309ed2ddc1269da49513036bc61b2c78f",
+  "empreinte_contenu": "f4a83dcf5cf98641fcb8d7679ffd1c2b533f148588db4fa0f66a327d65584b57",
+  "resume_sanitise": "\"nginx2root\": 10 Year Old NGINX HTTP/2 Flaw With Public Exploit Code (CVE-2026-123007). Scope: NGINX Open Source 1.9.5 through 1.31.8, and NGINX Plus 37.x before the fixed builds and R34 to R36 Severity: Amber F5 fixed five NGINX flaws, each rated 9.2 on CVSS 4.0, including CVE-2026-123007, an HTTP/2 flaw that has existed since NGINX 1.9.5 in September 2015. An unauthenticated attacker can run code as an NGINX worker process on servers with HTTP/2 enabled, where ASLR is off or can be bypassed. W",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.cert.ug/Advisory?page=5",
+    "date_publication_source": "30 November 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "UG",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

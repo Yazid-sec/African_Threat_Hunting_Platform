@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-092",
+  "source_nom": "TZ-CERT - Security Advisories",
+  "source_url": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-25-0076-stilachirat-stealthy-malware-targeting-credentials-and-crypto-wallets",
+  "date_collecte": "2026-12-30T07:06:35+01:00",
+  "empreinte_sha256": "174f66054d93bf248c51a8a79c0a9f5b5fd32f25786c9647bf824a04e119e67e",
+  "empreinte_contenu": "c395f084b69cf484da58b2ae83d44d654bc5e70d6ada044a291167c1ccdf1e75",
+  "resume_sanitise": "StilachiRAT - Stealthy Malware Targeting Credentials and Crypto Wallets. StilachiRAT - Stealthy Malware Targeting Credentials and Crypto Wallets Published On: Mar 27, 2025 05:38 Advisory No: TZCERT-SA-25-0076 Source: Microsoft Software Affected: Windows operating system, Web browsers (Google Chrome, Mozilla Firefox, Microsoft Edge) and Cryptocurrency wallet extensions (MetaMask, Coinbase wallet, Trust wallet etc) Overview Microsoft has issued a warning regarding a new remote access trojan (RAT) ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.tzcert.go.tz/index.php/security-releases/advisories?page=8",
+    "date_publication_source": "Published On: Mar 27, 2025 05:38",
+    "classification_geographique": "avis_national",
+    "pays_source": "TZ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

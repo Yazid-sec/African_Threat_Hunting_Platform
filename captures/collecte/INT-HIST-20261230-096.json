@@ -1,0 +1,50 @@
+{
+  "id": "INT-HIST-20261230-096",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-nouvelles-campagnes-dexploitation-3-failles-deja-exploitees-dans-la-nature-2/",
+  "date_collecte": "2026-12-30T07:07:53+01:00",
+  "empreinte_sha256": "036f0c493fbc444c5aebca917324be75844808c10ed605fa12997213c6d97be3",
+  "empreinte_contenu": "5d76c6ee756c38fea2b75f9418c6b030d7c52a5928bd4fdf580419be64b11004",
+  "resume_sanitise": "[CRITIQUE] Nouvelles campagnes d’exploitation : 3 failles déjà exploitées dans la nature. Alerte de sécurité — 4 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 4 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. Parmi elles, 3 sont déjà exploitées activem",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/8/",
+    "date_publication_source": "October 15, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-0322": {
+        "date_ajout": "2026-10-14",
+        "fournisseur": "Palo Alto Networks",
+        "produit": "PAN-OS",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-105133": {
+        "date_ajout": "2026-10-14",
+        "fournisseur": "Ahsay",
+        "produit": "AhsayCBS",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-76519": {
+        "date_ajout": "2026-10-14",
+        "fournisseur": "Cisco",
+        "produit": "Secure Email Gateway",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

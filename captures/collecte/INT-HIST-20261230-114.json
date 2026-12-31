@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-114",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/multiples-vulnerabilites-affectant-la-plateforme-plesk/",
+  "date_collecte": "2026-12-30T07:10:37+01:00",
+  "empreinte_sha256": "7b3c962f6595b0b29376ce1e4d34c2fedf67a2ac60b7373a561afd10629c35f5",
+  "empreinte_contenu": "a7e7d738a196b075dff6efbfad95ba60586b18e9006ce557d83d854c7f456155",
+  "resume_sanitise": "Multiples vulnérabilités affectant la plateforme Plesk. Origine : bjCSIRT Numéro : 2026/ALERTE/098 APERÇU : De multiples vulnérabilités ont été découvertes dans Plesk permettant à un acteur malveillant authentifié d’accéder de manière non autorisée aux bases de données, de lire des fichiers arbitraires sur le serveur et d’élever ses privilèges jusqu’au niveau root . DESCRIPTION : Plesk est un panneau de contrôle d’hébergement largement utilisé pour l’administration de serveurs web, de domaines, ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/13/",
+    "date_publication_source": "Publication publiée : 4 septembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

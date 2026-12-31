@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-115",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/execution-de-code-a-distance-affectant-zimbra-collaboration/",
+  "date_collecte": "2026-12-30T07:10:38+01:00",
+  "empreinte_sha256": "b9bae110a61ddb4b0c5b0d394e910a30dbad038128fd7e870b8110a59a9911a6",
+  "empreinte_contenu": "a15126abbd4d8d920d8430177e25e6de1e02bc6fc10db8fd562e3b95c42d1a21",
+  "resume_sanitise": "Exécution de code à distance affectant Zimbra Collaboration. Origine : bjCSIRT Numéro : 2026/ALERTE/097 APERÇU : Une vulnérabilité affectant Zimbra Collaboration permettrait à un acteur malveillant non authentifié d’exécuter des commandes arbitraires à distance sur les systèmes affectés. DESCRIPTION : cPanel & WHM est une plateforme de gestion d’hébergement web fournissant des interfaces centralisées pour l’administration des serveurs et l’hébergement de sites. Zimbra Collaboration est une solut",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/13/",
+    "date_publication_source": "Publication publiée : 3 septembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-73570": {
+        "date_ajout": "2026-08-21",
+        "fournisseur": "Synacor",
+        "produit": "Zimbra Collaboration Suite (ZCS)",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

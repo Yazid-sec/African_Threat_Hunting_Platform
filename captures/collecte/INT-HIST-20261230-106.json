@@ -1,0 +1,50 @@
+{
+  "id": "INT-HIST-20261230-106",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-vulnerabilites-critiques-dans-les-equipements-reseau-et-solutions-dacces-distant-2/",
+  "date_collecte": "2026-12-30T07:09:18+01:00",
+  "empreinte_sha256": "2db2683be5ca5da32fece1c756d7b0621e359bc480f49fc0d3045c43b4fe6be9",
+  "empreinte_contenu": "811774cb320e39e5037b6f0fac89cc45b81b2f6cb22eeebcbd58dd7fb19fdee2",
+  "resume_sanitise": "[CRITIQUE] Vulnérabilités critiques dans les équipements réseau et solutions d’accès distant. Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. Parmi elles, 3 sont déjà exploitées act",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/9/",
+    "date_publication_source": "October 7, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-65660": {
+        "date_ajout": "2026-09-25",
+        "fournisseur": "Microsoft",
+        "produit": "SharePoint",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-67279": {
+        "date_ajout": "2026-09-25",
+        "fournisseur": "MikroTik",
+        "produit": "RouterOS",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-87902": {
+        "date_ajout": "2026-09-25",
+        "fournisseur": "WordPress",
+        "produit": "Core",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

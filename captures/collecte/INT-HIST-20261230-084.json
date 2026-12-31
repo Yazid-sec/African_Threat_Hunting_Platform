@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-084",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-une-faille-deja-exploitee-wordpress-et-d-link-en-premiere-ligne/",
+  "date_collecte": "2026-12-30T07:04:52+01:00",
+  "empreinte_sha256": "19b3b9a4e17fe67df9f40ba3a9e645ca3fd10e775fa68a29d3a6e08b4748a479",
+  "empreinte_contenu": "e04635417639868b86cc12a38b00ec59d6c895b7968d8a78e62198e28562e8f6",
+  "resume_sanitise": "[CRITIQUE] Une faille déjà exploitée : WordPress et D-Link en première ligne. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans WordPress et D-Link. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et cor",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/6/",
+    "date_publication_source": "November 5, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-119977": {
+        "date_ajout": "2026-11-03",
+        "fournisseur": "WordPress",
+        "produit": "WordPress Core",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

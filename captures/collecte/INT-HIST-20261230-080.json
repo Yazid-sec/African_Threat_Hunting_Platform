@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-080",
+  "source_nom": "TZ-CERT - Security Advisories",
+  "source_url": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-25-0090-remote-code-execution-vulnerabilities-in-hpe-telco-unified-oss-console-hpe-telco-service-orchestrator-cve-2025-24813-cve-2025-29774-cve-2025-29775",
+  "date_collecte": "2026-12-30T07:02:54+01:00",
+  "empreinte_sha256": "43d061a5a43a2054ceb9accd96795af933fdffd26d4685ad3de274ea1aea2aa1",
+  "empreinte_contenu": "0cb44e7a0a0aacaf93a1c7dd5bdd383651f57d4dac88fb88eefc4dc053399005",
+  "resume_sanitise": "Remote Code Execution Vulnerabilities in HPE Telco Unified OSS Console, HPE Telco Service Orchestrator (CVE-2025-24813, CVE-2025-29774, CVE-2025-29775). Remote Code Execution Vulnerabilities in HPE Telco Unified OSS Console, HPE Telco Service Orchestrator (CVE-2025-24813, CVE-2025-29774, CVE-2025-29775) Published On: Apr 26, 2025 23:28 Advisory No: TZCERT-SA-25-0090 Source: HP Software Affected: HPE Telco Unified OSS Console, HPE Telco Service Orchestrator Overview Three critical vulnerabilities",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.tzcert.go.tz/index.php/security-releases/advisories?page=6",
+    "date_publication_source": "Published On: Apr 26, 2025 23:28",
+    "classification_geographique": "avis_national",
+    "pays_source": "TZ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telco"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2025-24813": {
+        "date_ajout": "2025-04-01",
+        "fournisseur": "Apache",
+        "produit": "Tomcat",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

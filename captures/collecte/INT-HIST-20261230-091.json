@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-091",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-faille-critique-dans-wordpress-execution-de-code-a-distance/",
+  "date_collecte": "2026-12-30T07:06:30+01:00",
+  "empreinte_sha256": "b88f8cb729d402dc389715a01bc2cdf5289a43a18ca40017d2f530b34b3738e0",
+  "empreinte_contenu": "97045c21b73bb9c04b79f662ef230f7fb40095c883d7079654d252cdd0ba1297",
+  "resume_sanitise": "[CRITIQUE] Faille critique dans WordPress : exécution de code à distance. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans WordPress et TeamCity. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et corre",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/7/",
+    "date_publication_source": "October 20, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

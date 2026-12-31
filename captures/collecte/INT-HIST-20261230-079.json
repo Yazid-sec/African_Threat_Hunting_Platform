@@ -1,0 +1,35 @@
+{
+  "id": "INT-HIST-20261230-079",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/fortinet2shell-vulnerabilite-critique-dans-forticlient/",
+  "date_collecte": "2026-12-30T07:02:27+01:00",
+  "empreinte_sha256": "0725addf2420c3185011d14c92776a83ff3a820001fdc6aad4fb2c1384906c6e",
+  "empreinte_contenu": "18c510b85053eb60bb5b446ef8f4f2679cc648f1bd12bcc68b91fde91fc8f08c",
+  "resume_sanitise": "Fortinet2Shell : vulnérabilité critique dans FortiClient. Une vulnérabilité critique a été découverte dans FortiClient, le client VPN et de sécurité de Fortinet. Référencée CVE-2026-121529 (score CVSS 9.1), elle permet à un attaquant distant d’exécuter du code sur un poste dès que l’utilisateur visite une page web malveillante, sans aucune authentification. Versions concernées : FortiClient Windows et Mac 7.4.0 à 7.4.7, FortiClient Windows 7.2.0 à 7.2.14 (y compris les versions PAM). Recommandat",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/5/",
+    "date_publication_source": "November 11, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

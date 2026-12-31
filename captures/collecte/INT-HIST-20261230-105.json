@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-105",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-nouvelles-failles-critiques-dans-cisco-wordpress-et-dautres-produits/",
+  "date_collecte": "2026-12-30T07:09:17+01:00",
+  "empreinte_sha256": "fcf183bedb99a18e4459bb82f948e8db990855500509c75828a0dcfa4ff6285b",
+  "empreinte_contenu": "97c3b896c7fd98f7eff8e9d4f78073d00c4701b293b0b926da10e2b7142110f9",
+  "resume_sanitise": "[CRITIQUE] Nouvelles failles critiques dans Cisco, WordPress et d’autres produits. Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. Aucune exploitation active n’est encore confirmée ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/9/",
+    "date_publication_source": "October 8, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

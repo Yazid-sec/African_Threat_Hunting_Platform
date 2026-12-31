@@ -1,0 +1,43 @@
+{
+  "id": "INT-HIST-20261230-097",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-2-failles-deja-exploitees-dans-la-nature-cisco-et-ibm/",
+  "date_collecte": "2026-12-30T07:07:55+01:00",
+  "empreinte_sha256": "ce08a4e9e7debf63570d9a37c22e88c8d9d9c3614e34aafa9323e5179cad9cec",
+  "empreinte_contenu": "037dedb88f149c273d3614cb2f3029bdeb06f6e33a6840537cf5921a816d9d5f",
+  "resume_sanitise": "[CRITIQUE] 2 failles déjà exploitées dans la nature : Cisco et IBM…. Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. Parmi elles, 2 sont déjà exploitées activement selon la CISA. El",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/8/",
+    "date_publication_source": "October 13, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-104286": {
+        "date_ajout": "2026-10-01",
+        "fournisseur": "Fortinet",
+        "produit": "FortiMail",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-76504": {
+        "date_ajout": "2026-09-30",
+        "fournisseur": "Cisco",
+        "produit": "Catalyst SD-WAN Manager",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

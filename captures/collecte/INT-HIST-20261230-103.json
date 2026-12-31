@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-103",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-rabbitmq-server",
+  "date_collecte": "2026-12-30T07:08:49+01:00",
+  "empreinte_sha256": "076f36720a58635846656995fd947ed58c0ef82382e7e7ca192953ab87ecf0a0",
+  "empreinte_contenu": "2c787c8a1930ef4c7df4412cd8724092f2ead95875c8d89c82e64718facd7342",
+  "resume_sanitise": "Vulnérabilités critiques affectant RabbitMQ Server. Titre Vulnérabilités critiques affectant RabbitMQ Server Numéro de Référence Numéro de Référence 71873011/26 Date de publication Date de publication 30 novembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés RabbitMQ 4.4.0 version antérieure à 4.4.1 ; RabbitMQ 4.3.x version antérieure à 4.3.8 ; RabbitMQ 4.2.x version antérieure à 4.2.13 ; RabbitMQ 4.1.x version antér",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "30 novembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

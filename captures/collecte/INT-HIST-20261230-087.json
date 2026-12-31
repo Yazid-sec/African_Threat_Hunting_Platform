@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-087",
+  "source_nom": "Uganda National CERT - Advisories",
+  "source_url": "https://www.cert.ug/glinet-cloud-management-flaw-exploited-install-backdoors-routers-and-kvm-devices",
+  "date_collecte": "2026-12-30T07:05:26+01:00",
+  "empreinte_sha256": "3b79eda15aa7aac0c97189364b891149d508bccf1a44e1612bf17684aa7c73cf",
+  "empreinte_contenu": "2854f236983d479705187ce871a8d84521d8d79166df1460c182455af06e04fc",
+  "resume_sanitise": "GL.iNet Cloud Management Flaw Exploited to Install Backdoors on Routers and KVM Devices. Scope: GL.iNet routers and KVM devices managed through the company's cloud remote management service** Severity: Red GL.iNet confirmed that attackers exploited a vulnerability in its cloud-based remote management service to install custom malware on customer routers and KVM devices. Affected users have reported finding backdoors and reverse shells on their devices, giving attackers ongoing remote access well",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.cert.ug/Advisory?page=6",
+    "date_publication_source": "23 November 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "UG",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

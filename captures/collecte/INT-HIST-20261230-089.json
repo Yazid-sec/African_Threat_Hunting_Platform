@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-089",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/vulnerabilite-critique-affectant-zimbra/",
+  "date_collecte": "2026-12-30T07:06:10+01:00",
+  "empreinte_sha256": "47b4865afe6e27f110c7f39964a967631e025e584c9592b1d2e7856232417b03",
+  "empreinte_contenu": "896dba7eb104d2467a80ea2d4f787ac1888741518f50e4f31e59ef7793c7b4f0",
+  "resume_sanitise": "Vulnérabilité critique affectant Zimbra. Origine : bjCSIRT Numéro : 2026/ALERTE/114 APERÇU : Une vulnérabilité critique affectant Zimbra permettrait à un acteur malveillant non authentifié d’exécuter des commandes arbitraires à distance sur les systèmes affectés. DESCRIPTION : Zimbra est une solution de messagerie et une plateforme de collaboration qui permet de gérer les courriels, les calendriers et les contacts. Ce produit est affecté par une vulnérabilité libellée CVE-2026-93643 qui résulte ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/10/",
+    "date_publication_source": "Publication publiée : 28 septembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

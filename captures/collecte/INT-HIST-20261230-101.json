@@ -1,0 +1,35 @@
+{
+  "id": "INT-HIST-20261230-101",
+  "source_nom": "TZ-CERT - Alerts and Warnings",
+  "source_url": "https://www.tzcert.go.tz/index.php/publication/TZCERT-SU-26-4228-ubuntu-security-update",
+  "date_collecte": "2026-12-30T07:08:13+01:00",
+  "empreinte_sha256": "3299fc24918557280f3623f349d0218b367506835ac5798dcd1ba8ea8fa360a9",
+  "empreinte_contenu": "8a88997e2b797af8dbfe4b15190c0a8551ebe2dfc28d922fc4e182d222ca82c7",
+  "resume_sanitise": "TZCERT-SU-26-4228 (Ubuntu Security Update). TZCERT-SU-26-4228 (Ubuntu Security Update) Published On: Dec 11, 2026 22:41 Reference No: TZCERT-SU-26-4228 Ubuntu has released security updates to address vulnerabilities in its multiple products. Exploitation of these vulnerabilities may allow an attacker to take control of an affected system. Users and Administrators are encouraged to review Ubuntu Security Notices dated 01st to 11th December 2026 and apply necessary updates.",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.tzcert.go.tz/index.php/security-releases/alerts-warnings?page=9",
+    "date_publication_source": "Published On: Dec 11, 2026 22:41",
+    "classification_geographique": "avis_national",
+    "pays_source": "TZ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

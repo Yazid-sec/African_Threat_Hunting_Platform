@@ -1,0 +1,43 @@
+{
+  "id": "INT-HIST-20261230-110",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-nouvelles-failles-critiques-dans-cisco/",
+  "date_collecte": "2026-12-30T07:09:25+01:00",
+  "empreinte_sha256": "4184d497718283b9036ea891bb72c887ddf8f12fff7655cd0ab1d42ba028182d",
+  "empreinte_contenu": "fe16ffeb974c2b4cc6cde97f0582433fd4d78152c99ad43155c4c46ac1ca2fad",
+  "resume_sanitise": "[CRITIQUE] Nouvelles failles critiques dans Cisco. Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. Parmi elles, 2 sont déjà exploitées activement selon la CISA. Elles requièrent une",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/9/",
+    "date_publication_source": "October 2, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-104286": {
+        "date_ajout": "2026-10-01",
+        "fournisseur": "Fortinet",
+        "produit": "FortiMail",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-76504": {
+        "date_ajout": "2026-09-30",
+        "fournisseur": "Cisco",
+        "produit": "Catalyst SD-WAN Manager",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

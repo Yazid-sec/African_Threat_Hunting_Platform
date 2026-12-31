@@ -1,0 +1,50 @@
+{
+  "id": "INT-HIST-20261230-090",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-faille-critique-dans-cisco-traversee-de-repertoire/",
+  "date_collecte": "2026-12-30T07:06:25+01:00",
+  "empreinte_sha256": "63b95d0a827a19f365d80243a90a128f1188fabde0c904844f576aa9e6c452be",
+  "empreinte_contenu": "e966310fc4f151f611bfc6b02cee37e29704dd5d111e9d1587cafea07c86c55d",
+  "resume_sanitise": "[CRITIQUE] Faille critique dans Cisco : traversée de répertoire. Alerte de sécurité — 5 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans Cisco et Palo Alto. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif à appli",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/7/",
+    "date_publication_source": "October 25, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-0322": {
+        "date_ajout": "2026-10-14",
+        "fournisseur": "Palo Alto Networks",
+        "produit": "PAN-OS",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-105133": {
+        "date_ajout": "2026-10-14",
+        "fournisseur": "Ahsay",
+        "produit": "AhsayCBS",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-76519": {
+        "date_ajout": "2026-10-14",
+        "fournisseur": "Cisco",
+        "produit": "Secure Email Gateway",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

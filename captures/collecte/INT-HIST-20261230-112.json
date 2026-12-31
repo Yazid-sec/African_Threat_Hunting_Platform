@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-112",
+  "source_nom": "Uganda National CERT - Advisories",
+  "source_url": "https://www.cert.ug/years-old-apple-pointer-authentication-bypass-back-active-use-espionage-linked-malware-delivery-cve",
+  "date_collecte": "2026-12-30T07:09:52+01:00",
+  "empreinte_sha256": "1931042adb8e26a5387b8662158c847df28a7c677999f14d6b78f0307589dc63",
+  "empreinte_contenu": "746e6c136876d0a5f315548c0699e1e859ca00ff7d7abe8e1c97e13de4117935",
+  "resume_sanitise": "Years-Old Apple Pointer Authentication Bypass Back in Active Use for Espionage-Linked Malware Delivery (CVE-2024-27834). Scope: Older Apple devices and browsers on builds predating the May 2024 security updates (iOS/iPadOS 16.7.8 and 17.5, macOS Sonoma 14.5, tvOS 17.5, watchOS 10.5, Safari 17.5) Severity: Amber CISA added CVE-2024-27834 to its Known Exploited Vulnerabilities catalog on November 4, 2026, following a report from security firm Sekoia that threat actors possibly linked to Russia hav",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.cert.ug/Advisory?page=9",
+    "date_publication_source": "5 November 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "UG",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "supply chain"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2024-27834": {
+        "date_ajout": "2026-11-04",
+        "fournisseur": "Apple",
+        "produit": "Multiple Products",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

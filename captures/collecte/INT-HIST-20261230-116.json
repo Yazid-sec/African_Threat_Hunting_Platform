@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-116",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/contournement-dauthentification-affectant-microsoft-exchange-server/",
+  "date_collecte": "2026-12-30T07:10:42+01:00",
+  "empreinte_sha256": "f749a54be2eafebf50e4080d876c9993464e430d09e632f92e644547a6411976",
+  "empreinte_contenu": "542296ee890547953f89c52d9eac395689b912240f74a5ffe4f979b98aeebe1a",
+  "resume_sanitise": "Contournement d’authentification affectant Microsoft Exchange Server. Origine : bjCSIRT Numéro : 2026/ALERTE/093 APERÇU : Une vulnérabilité affectant Microsoft Exchange Server permettrait à un acteur malveillant d’élever ses privilèges sur le s ystème affecté . DESCRIPTION : Microsoft Exchange Server est une solution de messagerie électronique et de collaboration développée par Microsoft, largement déployée dans les environnements d’entreprise pour la gestion des courriels, calendriers et contac",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/13/",
+    "date_publication_source": "Publication publiée : 1 septembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

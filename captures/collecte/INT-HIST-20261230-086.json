@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-086",
+  "source_nom": "Uganda National CERT - Advisories",
+  "source_url": "https://www.cert.ug/attackers-hijack-msp-technicians-mid-session-through-connectwise-screenconnect-cve-2026-84869",
+  "date_collecte": "2026-12-30T07:05:25+01:00",
+  "empreinte_sha256": "81b6d46f6f9fd12a1ab104b6d576c138328df0cc73c410a19238710abef7a87d",
+  "empreinte_contenu": "ca52d1eae143ad027539d065d5f39c11890efb29b463b012d6fae8c100f27e73",
+  "resume_sanitise": "Attackers Hijack MSP Technicians Mid-Session Through ConnectWise ScreenConnect (CVE-2026-84869). Scope: ConnectWise ScreenConnect, self-hosted servers particularly affected** Severity: Red Threat actors are exploiting CVE-2026-84869, a critical flaw rated 9.9 on CVSS in ConnectWise ScreenConnect, the remote support tool widely used by managed service providers. The flaw allows a malicious guest in a remote support session to transfer a file to the connecting technician's own machine and get the ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.cert.ug/Advisory?page=6",
+    "date_publication_source": "24 November 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "UG",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-84869": {
+        "date_ajout": "2026-09-11",
+        "fournisseur": "ConnectWise",
+        "produit": "ScreenConnect",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

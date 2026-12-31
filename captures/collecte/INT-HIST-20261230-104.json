@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-104",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/vulnerabilite-critique-affectant-cpanel/",
+  "date_collecte": "2026-12-30T07:09:08+01:00",
+  "empreinte_sha256": "98a77ce962db84524d2f1155abd4ffde7684192e34208dc03a8f3ee833293a05",
+  "empreinte_contenu": "49c76be95ed22e498dfc76e1a48825699d7fb8abca165f38d1836af5d17bddab",
+  "resume_sanitise": "Vulnérabilité critique affectant cPanel. Origine : bjCSIRT Numéro : 2026/ALERTE/104 APERÇU : Une vulnérabilité critique affectant cPanel permettrait à un acteur malveillant authentifié de procéder à une exécution de code arbitraire à distance sur les systèmes affectés. DESCRIPTION : cPanel est une suite logicielle de gestion de serveurs web et d’hébergement, largement utilisée pour simplifier l’administration de sites web et de comptes de messagerie. Cette solution est affectée par une vulnérabi",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/12/",
+    "date_publication_source": "Publication publiée : 11 septembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

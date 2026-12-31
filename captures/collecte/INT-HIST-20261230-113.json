@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-113",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-des-produits-de-vmware",
+  "date_collecte": "2026-12-30T07:10:23+01:00",
+  "empreinte_sha256": "f7ac9ac1dfe51613a4a5a9db2176d1e50dec42fe94e5e1787a3aa4866b799f60",
+  "empreinte_contenu": "b50d502436c47042c4f28f69dde2f669c6c98d1886868887f3a3d522ca670704",
+  "resume_sanitise": "Vulnérabilités critiques affectant des produits de VMware. Titre Vulnérabilités critiques affectant des produits de VMware Numéro de Référence Numéro de Référence 71592411/26 Date de publication Date de publication 24 novembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés VMware vCenter Server versions 7.0, 8.0, 9.0.x.x et 9.1.x.x ; VMware ESXi versions 7.0, 8.0, 9.0.x.x et 9.1.x.x ; VMware Cloud Foundation versions ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "24 novembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telco"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-123903": {
+        "date_ajout": "2026-12-15",
+        "fournisseur": "Broadcom",
+        "produit": "VMware vCenter Server",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

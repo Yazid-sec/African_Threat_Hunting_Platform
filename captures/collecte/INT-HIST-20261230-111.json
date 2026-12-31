@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-111",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-correctifs-urgents-pour-citrix-et-adobe-les-equipements-reseau-et-solutions-dacces-distant/",
+  "date_collecte": "2026-12-30T07:09:27+01:00",
+  "empreinte_sha256": "b5e411ecb0df7955358ef0db79cfc9418fe52b44d1aaffc3ca60b1495faada8d",
+  "empreinte_contenu": "33baf285a1bd6092a99dddaa0afd7f38fd9fb76b144ef796d2c876c1ff2acd97",
+  "resume_sanitise": "[CRITIQUE] Correctifs urgents pour Citrix et Adobe (les équipements réseau et solutions d’accès distant). Alerte de sécurité — 5 vulnérabilités critiques Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT.cm) alerte les organisations camerounaises sur 5 vulnérabilités critiques identifiées ces derniers jours dans le cyberespace. Ces failles touchent des logiciels largement utilisés dans les entreprises, les administrations et les infrastructures réseau. Aucune exploitation active ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/9/",
+    "date_publication_source": "September 29, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

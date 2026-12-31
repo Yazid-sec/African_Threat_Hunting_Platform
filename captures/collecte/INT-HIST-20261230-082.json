@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-082",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-dans-plusieurs-produits-microsoft-patch-decembre-2026",
+  "date_collecte": "2026-12-30T07:04:14+01:00",
+  "empreinte_sha256": "7a3098aec0308beae10f97d79e729dc46152f263c7d9ea5a2ce9704fe10e3d3e",
+  "empreinte_contenu": "9d04bd3a6815d6dd283ae10d7bb52640143d40497e4fd7ed6bb2ac8966e25073",
+  "resume_sanitise": "Vulnérabilités critiques dans plusieurs produits Microsoft (Patch Décembre 2026). Titre Vulnérabilités critiques dans plusieurs produits Microsoft (Patch Décembre 2026) Numéro de Référence Numéro de Référence 72520912/26 Date de publication Date de publication 09 décembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés Microsoft Dataverse versions antérieures à 9.1.50.28 M365 Copilot for Desktop versions antérieures à ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "09 décembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

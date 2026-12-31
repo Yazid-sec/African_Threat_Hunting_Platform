@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-100",
+  "source_nom": "TZ-CERT - Security Advisories",
+  "source_url": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-25-0065-multiple-critical-vulnerabilities-in-wordpress-cve-2025-1315-cve-2024-12876-cve-2025-1475-cve-2024-12281-cve-2025-1515-cve-2024-13787-cve-2025-0912-cve-2025-1307",
+  "date_collecte": "2026-12-30T07:08:05+01:00",
+  "empreinte_sha256": "c188d9a0485aeabe235b421117ee70dcce0a5c2b76b542b7ceaf96a591a0665b",
+  "empreinte_contenu": "9223467607eb25d3eaea07071a71587423aeff5411db748f09cb6d882a8ecbc8",
+  "resume_sanitise": "Multiple Critical Vulnerabilities in WordPress (CVE-2025-1315, CVE-2024-12876, CVE-2025-1475, CVE-2024-12281, CVE-2025-1515, CVE-2024-13787, CVE-2025-0912, CVE-2025-1307). Multiple Critical Vulnerabilities in WordPress (CVE-2025-1315, CVE-2024-12876, CVE-2025-1475, CVE-2024-12281, CVE-2025-1515, CVE-2024-13787, CVE-2025-0912, CVE-2025-1307) Published On: Mar 07, 2025 16:27 Advisory No: TZCERT-SA-25-0065 Source: Wordfence Software Affected: iwjob, golo, wpcom-member, homey, wp-realestate-manager,",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.tzcert.go.tz/index.php/security-releases/advisories?page=9",
+    "date_publication_source": "Published On: Mar 07, 2025 16:27",
+    "classification_geographique": "avis_national",
+    "pays_source": "TZ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "subscriber"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

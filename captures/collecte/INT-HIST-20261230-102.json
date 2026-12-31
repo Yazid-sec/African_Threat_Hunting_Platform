@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-102",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-affectant-le-cms-joomla",
+  "date_collecte": "2026-12-30T07:08:29+01:00",
+  "empreinte_sha256": "42a1bb9a23edeb4edfeb954e5d4c6d21db72cc892b7fce2fffa4c2b7a71937bb",
+  "empreinte_contenu": "906e175d468dd96ea354dfe2ab2a40304404233559c4c346b833a7e52504b044",
+  "resume_sanitise": "Vulnérabilités critiques affectant le CMS Joomla. Titre Vulnérabilités critiques affectant le CMS Joomla Numéro de Référence Numéro de Référence 71970112/26 Date de publication Date de publication 01 décembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés Joomla versions 1.5.0 à 5.4.11 Joomla versions 6.0.0 à 6.2.1 Identificateurs externes: Identificateurs externes CVE-2026-133347 Bilan de la vulnérabilité: Bilan de l",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "01 décembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "INT-HIST-20261230-077",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-une-faille-deja-exploitee-wordpress-en-premiere-ligne/",
+  "date_collecte": "2026-12-30T07:02:22+01:00",
+  "empreinte_sha256": "a96b9b816a669b30a37a0e6b73d6832bad0d60556985586dc4241bb4fb5cab14",
+  "empreinte_contenu": "f71e4e91d443ebea0358317bc0362e18dd23cb88ea88c1040497d50ef9318de7",
+  "resume_sanitise": "[CRITIQUE] Une faille déjà exploitée : WordPress en première ligne. Alerte de sécurité — 1 vulnérabilités critiques Des failles critiques viennent d’être corrigées dans WordPress. Elles concernent des composants que l’on retrouve aussi bien dans les serveurs d’entreprise que dans les postes de travail. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a analysé ces annonces et en résume ci-dessous l’essentiel : nature de la faille, niveau de gravité et correctif à appliquer. ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/5/",
+    "date_publication_source": "November 16, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-119977": {
+        "date_ajout": "2026-11-03",
+        "fournisseur": "WordPress",
+        "produit": "WordPress Core",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null
+  }
+}

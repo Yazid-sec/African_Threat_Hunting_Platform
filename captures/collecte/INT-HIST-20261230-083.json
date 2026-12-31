@@ -1,0 +1,28 @@
+{
+  "id": "INT-HIST-20261230-083",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/multiples-vulnerabilites-affectant-pfsense/",
+  "date_collecte": "2026-12-30T07:04:43+01:00",
+  "empreinte_sha256": "28c302a061cad41b099a30873e66afba06eb93f317d3742bcdd22bb30e2f3f51",
+  "empreinte_contenu": "4a86c4f350dd990af1343e2901b12d817871a22c59db6859a691363cc196edbe",
+  "resume_sanitise": "Multiples vulnérabilités affectant pfSense. Origine : bjCSIRT Numéro : 2026/ALERTE/120 APERÇU : De multiples vulnérabilités affectant pfSense permettraient à un acteur malveillant authentifié d’exécuter des commandes à distance sur les systèmes affectés. DESCRIPTION : pfSense est une distribution logicielle de pare-feu et de routeur basée sur FreeBSD, déployée dans les environnements d’entreprise pour la gestion du trafic réseau, la terminaison de tunnels VPN et la segmentation réseau. Les vulné",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/9/",
+    "date_publication_source": "Publication publiée : 14 octobre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null
+  }
+}
