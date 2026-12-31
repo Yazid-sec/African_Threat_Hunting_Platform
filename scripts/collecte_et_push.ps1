@@ -126,17 +126,24 @@ function Lire-Json([string]$Chemin, [string]$Revision = '') {
 
 function Lire-Fiches([string]$Chemin, [string]$Revision = '') {
     $texte = Lire-ContenuProjet $Chemin $Revision
-    if ($texte.TrimStart().StartsWith('[')) { return @(ConvertFrom-Json -InputObject $texte) }
+    # Une propriete JSON conserve les tableaux de la meme facon en PowerShell 5.1 et 7.
+    if ($texte.TrimStart().StartsWith('[')) { $texte = '{"renseignements":' + $texte + '}' }
     $objet = ConvertFrom-Json -InputObject $texte
-    if (-not $objet.PSObject.Properties['renseignements']) { throw "Format d'export inconnu : $Chemin" }
-    return @($objet.renseignements)
+    if ($objet -isnot [pscustomobject] -or $objet.renseignements -isnot [array]) {
+        throw "Format d'export inconnu : $Chemin"
+    }
+    foreach ($fiche in $objet.renseignements) {
+        if ($fiche -isnot [pscustomobject]) { throw "Fiche JSON invalide dans $Chemin" }
+        $fiche
+    }
 }
 
 function Verifier-Preuve($Fiche, [string]$Revision = '') {
     if ($Fiche.tlp -cne 'TLP:CLEAR') {
         throw "La fiche $($Fiche.id) n'est pas TLP:CLEAR. Elle reste locale."
     }
-    if (-not $Fiche.id -or $Fiche.empreinte_sha256 -notmatch '^[a-fA-F0-9]{64}$' -or $Fiche.capture -notmatch '^captures/collecte/[^/\\]+\.json$') {
+    if (-not $Fiche.id -or $Fiche.empreinte_sha256 -notmatch '^[a-fA-F0-9]{64}$' -or
+        $Fiche.capture -isnot [string] -or $Fiche.capture -notmatch '^captures/collecte/[^/\\]+\.json$') {
         throw 'Fiche ou chemin de preuve incomplet.'
     }
     $preuve = Lire-Json $Fiche.capture $Revision
