@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270101-030",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-dans-microsoft-windows-patch-tuesday-novembre-2026",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:37:11+01:00",
+  "empreinte_sha256": "f5436d3fa9079fe43a7fc7085e9e6a74c9391b74e6b20c8b84cff1c640a9007d",
+  "empreinte_contenu": "0bf2c1112a47a4e2fb0b414021f3833506461311f4f17a29a4ac1d5221a928d5",
+  "resume_sanitise": "Vulnérabilités critiques dans Microsoft Windows (Patch Tuesday Novembre 2026). Titre Vulnérabilités critiques dans Microsoft Windows (Patch Tuesday Novembre 2026) Numéro de Référence Numéro de Référence 70851111/26 Date de publication Date de publication 11 novembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés Windows Server 2022 version antérieure à 10.0.20348.5870 Windows Server 2025 (Server Core installation) ver",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "11 novembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "manufacturer"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

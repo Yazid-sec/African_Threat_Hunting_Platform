@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270101-032",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/alerte-de-securite-campagne-antonkill-web-defacement-ciblant-les-institutions-sous-joomla-et-helix3/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:37:51+01:00",
+  "empreinte_sha256": "eb2a3feadbd3870ba4bcd7b5cab74370b6177b5074593f603e2c6e81ce674d76",
+  "empreinte_contenu": "e3f477b0f8823c9ce5cdc4b8c7689303883f60de300d8022f034fd88bc94aa9c",
+  "resume_sanitise": "Alerte de securite — Campagne ANTONKILL : Web Defacement ciblant les institutions sous Joomla! et Helix3. Alerte de securite — Campagne ANTONKILL : Web Defacement ciblant les institutions sous Joomla! et Helix3 Le Centre de Reponse aux Incidents de Securite Informatique (CIRT.cm) publie une alerte concernant la campagne de cyberattaques de type Web Defacement menee par le groupe cybercriminel ANTONKILL . Contexte Les equipes de securite du CIRT ont mis a jour une campagne de cyberattaques de typ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/14/",
+    "date_publication_source": "July 8, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

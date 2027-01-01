@@ -1,0 +1,49 @@
+{
+  "id": "INT-HIST-20270101-034",
+  "source_nom": "Uganda National CERT - Advisories",
+  "source_url": "https://www.cert.ug/peerstitch-memory-resident-implant-deployed-chained-fortimanager-and-fortios-flaws-federal-deadline",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:38:54+01:00",
+  "empreinte_sha256": "31fe24e59514868d132c970c4a1697666beacf044a93576ea2759cd9a6e3ef2e",
+  "empreinte_contenu": "711c40c8c983306ac66ca0969bdefac562debc6d8de43d283b04883574d4fd3c",
+  "resume_sanitise": "PEERSTITCH Memory-Resident Implant Deployed via Chained FortiManager and FortiOS Flaws, Federal Deadline Today (CVE-2025-61624). Scope: Fortinet FortiOS and FortiManager, devices previously exposed to the FortiJump vulnerability (CVE-2024-47575) Severity: Red A threat cluster tracked as CL-STA-0954, also known as UNC5820, chained a previously known FortiManager flaw dubbed FortiJump with a privilege escalation bug, CVE-2025-61624, to deploy PEERSTITCH, a memory-resident implant that builds a cov",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.cert.ug/Advisory?page=14",
+    "date_publication_source": "19 October 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "UG",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "ssl vpn",
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2024-47575": {
+        "date_ajout": "2024-10-23",
+        "fournisseur": "Fortinet",
+        "produit": "FortiManager",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2025-61624": {
+        "date_ajout": "2026-10-16",
+        "fournisseur": "Fortinet",
+        "produit": "Multiple Products",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

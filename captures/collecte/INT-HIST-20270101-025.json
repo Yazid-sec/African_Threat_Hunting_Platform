@@ -1,0 +1,40 @@
+{
+  "id": "INT-HIST-20270101-025",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/LaJMBFN",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:36:17+01:00",
+  "empreinte_sha256": "03dd16e863bbc552ae23f08fae5c52822c989040e8bea03ff848c6582332401c",
+  "empreinte_contenu": "f452b0541ec93c148df13ddb1848d3fe1c7939739caa9746ac72ce4d63c893e9",
+  "resume_sanitise": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu. Autorité Nationale de Cybersécurité 16-09-2025 BULLETIN D'ALERTES Object Multiples vulnérabilités dans le noyau Linux d'Ubuntu Réference 1389 Date de Publication 2025-09-05 Sévérité Elevé IMPACT : Atteinte à l'intégrité des données Atteinte à la confidentialité des données Contournement de la politique de sécurité Déni de service à distance Exécution de code arbitraire à distance Non spécifié par l'éditeur SYSTÉME AFFECTÉ : Ubuntu 14.04 ESM ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "05-09-2025",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "INT-HIST-20270101-019",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/UCtrJKO",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:34:08+01:00",
+  "empreinte_sha256": "3e999211234e44d351c9925a9371bd72449b8cbcaffa95607b9002357df6b8e6",
+  "empreinte_contenu": "2aacc8658c121ea930241dd52052630cc5d87244ca886e94c7d6bc8e7256ac9c",
+  "resume_sanitise": "Multiples vulnérabilités dans les produits VMware. Autorité Nationale de Cybersécurité 20-10-2025 BULLETIN D'ALERTES Object Multiples vulnérabilités dans les produits VMware Réference 1403 Date de Publication 2025-09-30 Sévérité Elevé IMPACT : Atteinte à la confidentialité des données Contournement de la politique de sécurité Élévation de privilèges SYSTÉME AFFECTÉ : Aria Operations versions 8.x antérieures à 8.18.5 Cloud Foundation versions 13.x antérieures à 13.0.5.0 Cloud Foundation versions ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "30-09-2025",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telco"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2025-41244": {
+        "date_ajout": "2025-10-30",
+        "fournisseur": "Broadcom",
+        "produit": "VMware Aria Operations and VMware Tools",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

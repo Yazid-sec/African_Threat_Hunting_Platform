@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270101-022",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-plusieurs-plugins-et-themes-wordpress-1",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:35:12+01:00",
+  "empreinte_sha256": "d9a029b24fac09eaf0de1fa87ca225892be5fa26b5162a3c553869b27732bf9d",
+  "empreinte_contenu": "02a81c1a83d512700733afa84f1cfc0e5a23c6996dd7f5126319638d9a41500b",
+  "resume_sanitise": "Vulnérabilités affectant plusieurs plugins et thèmes WordPress. Titre Vulnérabilités affectant plusieurs plugins et thèmes WordPress Numéro de Référence Numéro de Référence 71081311/26 Date de publication Date de publication 13 novembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés Plugin « WPSyncSheets For Contact Form 7 » versions antérieures ou égales à 1.8.0 Plugin « Motors » versions antérieures ou égales à 1.4.",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "13 novembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "sms"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "INT-HIST-20270101-023",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/deni-de-service-affectant-cisco-secure-firewall-asa-et-ftd-via-le-service-vpn-ssl-dacces-a-distance/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:35:47+01:00",
+  "empreinte_sha256": "f6485a102b04f091ba44d7c7508527583990ee9c010f2191cc3b1414d76bc49e",
+  "empreinte_contenu": "6b0f6796cdc48cc4aea7f3a767cc6ffc7b93cdfbcc3b83a14708422d17ff3ef1",
+  "resume_sanitise": "Déni de service affectant Cisco Secure Firewall ASA et FTD via le service VPN SSL d’accès à distance. Origine : bjCSIRT Numéro : 2026/ALERTE/082 APERÇU : Une vulnérabilité affectant Cisco Secure Firewall ASA et Cisco Secure Firewall Threat Defense (FTD) permettrait à un acteur malveillant distant et non authentifié d’envoyer une requête HTTP spécialement conçue au service VPN SSL d’accès à distance et de provoquer le rechargement inattendu de l’équipement, entraînant une condition de déni de ser",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/16/",
+    "date_publication_source": "Publication publiée : 15 août 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn",
+          "VPN SSL"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-20349": {
+        "date_ajout": "2026-08-11",
+        "fournisseur": "Cisco",
+        "produit": "Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD)",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

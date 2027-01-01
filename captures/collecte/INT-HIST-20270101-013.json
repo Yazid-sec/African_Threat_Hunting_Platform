@@ -1,0 +1,41 @@
+{
+  "id": "INT-HIST-20270101-013",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/execution-de-code-a-distance-affectant-jce-pour-joomla/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:33:36+01:00",
+  "empreinte_sha256": "cc62d17a48046543fab25e7109c0ff9ef3f4e30db2623f5b0c6d1d134ee21530",
+  "empreinte_contenu": "dc4b4e7c243afd6a1c074dcd1bf563c91ae1fa8f10f430e1cb2c203fbbfca5db",
+  "resume_sanitise": "Exécution de code à distance affectant JCE pour Joomla. Origine : bjCSIRT Numéro : 2026/ALERTE/087 APERÇU : Une vulnérabilité critique affectant JCE pour Joomla permettrait à un acteur malveillant non authentifié de créer un profil d’éditeur lui permettant de téléverser et d’exécuter du code PHP malveillant entrainant la compromission du serveur hébergeant l’instance vulnérable. DESCRIPTION : JCE (Joomla Content Editor) est un éditeur de contenue avancé intégré à Joomla qui permet aux utilisateu",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/15/",
+    "date_publication_source": "Publication publiée : 25 août 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-48907": {
+        "date_ajout": "2026-06-16",
+        "fournisseur": "Widget Factory",
+        "produit": "Joomla Content Editor",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

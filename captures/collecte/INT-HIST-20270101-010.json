@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270101-010",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-dans-les-produits-cisco-23",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:33:05+01:00",
+  "empreinte_sha256": "fef18293283960dc23d8094ac97d1c84b182f4ae96d4f25e78ea42df8ddd57ad",
+  "empreinte_contenu": "9110a95d111a729b48f70e8205dd237be8e2b66c6fae4b6cef632ec0fd4552d1",
+  "resume_sanitise": "Vulnérabilités critiques dans les produits Cisco. Titre Vulnérabilités critiques dans les produits Cisco Numéro de Référence Numéro de Référence 71281911/26 Date de publication Date de publication 19 novembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés Cisco Secure Endpoint Connector pour Windows. Versions antérieures à la 8.6.4; Cisco Secure Endpoint Connector pour Linux. Versions antérieures à la 1.29.3 ; Cisco S",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "19 novembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "subscriber"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

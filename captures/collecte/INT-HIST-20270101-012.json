@@ -1,0 +1,42 @@
+{
+  "id": "INT-HIST-20270101-012",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/multiples-vulnerabilites-affectant-les-produits-citrix-netscaler-adc-et-netscaler-gateway/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:33:35+01:00",
+  "empreinte_sha256": "3e763b0ed850d9741e72beb4543d78123dd71bf1cb87f6885439ad91eb896e86",
+  "empreinte_contenu": "8f87529eb3301010733d53ae8787993b5d947a0465dc318fa7002fdebd903afb",
+  "resume_sanitise": "Multiples vulnérabilités affectant les produits Citrix NetScaler ADC et NetScaler Gateway. Origine : bjCSIRT Numéro : 2026/ALERTE/088 APERÇU : De multiples vulnérabilités ont été découvertes dans les produits Citrix NetScaler ADC et NetScaler Gateway , et permettraient à un acteur malveillant de provoquer un déni de service ou de contourner les mécanismes d’authentification sur les équipements affectés. DESCRIPTION : NetScaler ADC est un contrôleur de mise en réseau conçu pour améliorer les perf",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/15/",
+    "date_publication_source": "Publication publiée : 26 août 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "ssl vpn",
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-19490": {
+        "date_ajout": "2026-09-09",
+        "fournisseur": "Citrix",
+        "produit": "NetScaler",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

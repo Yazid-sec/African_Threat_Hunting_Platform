@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270101-033",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/Bl1ZS7a",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:38:07+01:00",
+  "empreinte_sha256": "c28aaf3b1d778f312b0a400d8a2d9be903232cff9e05a4849214da93fe9765e6",
+  "empreinte_contenu": "d466f99bd16ffcc6b6008c404841e9497c5b3894212276d925ce2c68ae1ca81e",
+  "resume_sanitise": "Vulnérabilité dans AWS Client VPN pour Windows. Autorité Nationale de Cybersécurité 27-07-2025 BULLETIN D'ALERTES Object Vulnérabilité dans AWS Client VPN pour Windows Réference 1368 Date de Publication 2025-07-24 Sévérité Critique IMPACT : Elévation de privilèges SYSTÉME AFFECTÉ : AWS Client VPN pour Windows versions antérieures à 5.2.2 DÉSCRIPTION : Une vulnérabilité critique a été identifiée dans AWS Client VPN pour Windows. Cette faille pouvait permettre à un utilisateur non-administrateur d",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "24-07-2025",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

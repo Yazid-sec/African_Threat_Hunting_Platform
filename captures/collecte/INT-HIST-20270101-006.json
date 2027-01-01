@@ -1,0 +1,41 @@
+{
+  "id": "INT-HIST-20270101-006",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-activement-exploitee-affectant-des-produits-de-vmware",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:31:30+01:00",
+  "empreinte_sha256": "5baa91606d26f051b3f99ce90c79d1614e690ac35e526bd3732a3372006876d4",
+  "empreinte_contenu": "749db971204bd2bb7daae7dc0e7a95453160e149be42727aa1c3c7aef80c60a5",
+  "resume_sanitise": "Vulnérabilité critique activement exploitée affectant des produits de VMware. Titre Vulnérabilité critique activement exploitée affectant des produits de VMware Numéro de Référence Numéro de Référence 71351911/26 Date de publication Date de publication 20 novembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés Les vulnérabilités concernent les composants VMware vCenter, Tools, et SDDC Manager sur les produits suivants",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "20 novembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telco"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-123890": {
+        "date_ajout": "2026-11-20",
+        "fournisseur": "Broadcom",
+        "produit": "VMware vCenter",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

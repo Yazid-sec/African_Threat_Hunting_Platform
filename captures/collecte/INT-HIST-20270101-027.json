@@ -1,0 +1,43 @@
+{
+  "id": "INT-HIST-20270101-027",
+  "source_nom": "TZ-CERT - Security Advisories",
+  "source_url": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-24-0015-zero-day-flaw-in-apache-ofbiz-open-source-erp-allows-remote-code-execution-cve-2024-38856",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:36:39+01:00",
+  "empreinte_sha256": "bd1a8e15869456f24a30c7aea9117a3359a389203c27a63da63bc7b65b00f914",
+  "empreinte_contenu": "69f4ded7ca5990d8f9744a9f13c21d4f524fadae6e2df444e386eb4ecc4b0862",
+  "resume_sanitise": "Zero-Day Flaw in Apache OFBiz open-source ERP allows Remote Code Execution (CVE-2024-38856). Zero-Day Flaw in Apache OFBiz open-source ERP allows Remote Code Execution (CVE-2024-38856) Published On: Aug 16, 2024 18:59 Advisory No: TZCERT-SA-24-0015 Source: Apache OFBiz Software Affected: Apache OFBiz Overview Apache OFBiz is vulnerable to a zero-day remote code execution vulnerability. Successful exploitation of the vulnerability may allow attackers to take control of the affected device. Descri",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.tzcert.go.tz/index.php/security-releases/advisories?page=14",
+    "date_publication_source": "Published On: Aug 16, 2024 18:59",
+    "classification_geographique": "avis_national",
+    "pays_source": "TZ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "enterprise resource planning",
+          "ERP",
+          "erp"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2024-38856": {
+        "date_ajout": "2024-08-27",
+        "fournisseur": "Apache",
+        "produit": "OFBiz",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

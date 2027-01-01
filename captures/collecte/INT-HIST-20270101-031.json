@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270101-031",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-vulnerabilites-critiques-menaces-actives-2/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:37:50+01:00",
+  "empreinte_sha256": "bfcc5d43f5a8ec344ad5d9fc5b26b6662deb532dfb15d07f29b2f847cde4f957",
+  "empreinte_contenu": "8208ebc674245a3b7444e229058cce68cedc68b6975e83f04939deb81c3a9060",
+  "resume_sanitise": "[CRITIQUE] vulnerabilites critiques — Menaces actives. Vulnerabilites critiques — 9 Juillet 2026 Le Centre de Reponse aux Incidents de Securite Informatique (CIRT.cm) alerte les organisations camerounaises sur des vulnerabilites critiques identifiees recemment dans le cyberespace. Ces failles, pour certaines deja exploitees dans la nature, requerrent une attention immediate. Cette alerte couvre les publications de la semaine du 9 Juillet 2026, incluant les avis du NIST et du CISA KEV. CVE critiq",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/14/",
+    "date_publication_source": "July 9, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

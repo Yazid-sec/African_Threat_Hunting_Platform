@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270101-020",
+  "source_nom": "TZ-CERT - Security Advisories",
+  "source_url": "https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-24-0028-multiple-critical-vulnerabilities-in-wordpress-cve-2024-8621-cve-2024-8514-cve-2024-8275-cve-2024-8436-cve-2024-8671-cve-2024-8624-cve-2024-8791",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:34:19+01:00",
+  "empreinte_sha256": "1e5f34ffbc2d81590e9628f339e78963df95cfde9043752f97ef4567c80e2013",
+  "empreinte_contenu": "7559bfdc045e19033d714fbc0f46aadd7cb35ef897f2d07c638c5e4dc0422a86",
+  "resume_sanitise": "Multiple Critical Vulnerabilities in WordPress (CVE-2024-8621, CVE-2024-8514, CVE-2024-8275, CVE-2024-8436, CVE-2024-8671, CVE-2024-8624, CVE-2024-8791). Multiple Critical Vulnerabilities in WordPress (CVE-2024-8621, CVE-2024-8514, CVE-2024-8275, CVE-2024-8436, CVE-2024-8671, CVE-2024-8624, CVE-2024-8791) Published On: Sep 26, 2024 11:05 Advisory No: TZCERT-SA-24-0028 Source: Wordfence Software Affected: daily-prayer-time-for-mosques, google-website-translator, the-events-calendar, wp-easy-galle",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.tzcert.go.tz/index.php/security-releases/advisories?page=13",
+    "date_publication_source": "Published On: Sep 26, 2024 11:05",
+    "classification_geographique": "avis_national",
+    "pays_source": "TZ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "subscriber"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

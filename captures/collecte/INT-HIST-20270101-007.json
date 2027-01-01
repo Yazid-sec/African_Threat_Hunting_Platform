@@ -1,0 +1,41 @@
+{
+  "id": "INT-HIST-20270101-007",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/execution-de-code-a-distance-affectant-les-extensions-du-service-windows-internet-key-exchange-ike/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:31:51+01:00",
+  "empreinte_sha256": "4c23b9157035cfed5a50910d3c1d3e07ebb6a9266aa296dad311248d47024c85",
+  "empreinte_contenu": "b93d0c9dde9cf1c54c1fe789d7a8f9251db98b0184cf2b99cc9dda375ef69206",
+  "resume_sanitise": "Exécution de code à distance affectant les extensions du service Windows Internet Key Exchange (IKE). Origine : bjCSIRT Numéro : 2026/ALERTE/089 APERÇU : Une vulnérabilité critique affectant les extensions du service Windows Internet Key Exchange (IKE) permettrait à un acteur malveillant distant et non authentifié d’exécuter du code arbitraire sur les systèmes affectés. DESCRIPTION : Windows Internet Key Exchange (IKE) est un service de Microsoft permettant l’établissement et la gestion de commu",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/14/",
+    "date_publication_source": "Publication publiée : 26 août 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-33824": {
+        "date_ajout": "2026-08-18",
+        "fournisseur": "Microsoft",
+        "produit": "Internet Key Exchange (IKE) Service Extensions",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

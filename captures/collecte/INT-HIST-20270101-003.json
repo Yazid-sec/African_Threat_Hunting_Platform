@@ -1,0 +1,34 @@
+{
+  "id": "INT-HIST-20270101-003",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/4fBPsGn",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:29:25+01:00",
+  "empreinte_sha256": "4fbf60651b87c5f8e84996e8198d16f959f3ced1d704525de0cd924940687ad2",
+  "empreinte_contenu": "d0479eab246355aba3726607e2e1b8ec20eda81af98230e7e96bd0548e5dab0e",
+  "resume_sanitise": "Multiples vulnérabilités dans Synology SSL VPN Client. Autorité Nationale de Cybersécurité 16-04-2026 BULLETIN D'ALERTES Object Multiples vulnérabilités dans Synology SSL VPN Client Réference 1457 Date de Publication 2026-04-16 Sévérité Elevé IMPACT : Atteinte à l'intégrité des données Atteinte à la confidentialité des données SYSTÉME AFFECTÉ : Synology SSL VPN Client versions antérieures à 1.4.5-0684 DÉSCRIPTION : Plusieurs vulnérabilités ont été identifiées dans Synology SSL VPN Client. L’expl",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "16-04-2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "ssl vpn",
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

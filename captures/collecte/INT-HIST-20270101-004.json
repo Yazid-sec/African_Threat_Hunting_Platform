@@ -1,0 +1,55 @@
+{
+  "id": "INT-HIST-20270101-004",
+  "source_nom": "Uganda National CERT - Advisories",
+  "source_url": "https://www.cert.ug/attackers-chain-three-ivanti-connect-secure-flaws-achieve-unauthenticated-root-access-cve-2026",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:30:29+01:00",
+  "empreinte_sha256": "db3d2c5d09f1d21e3d023e02ec9083b4c37436fc890cdf3455a89cc11818b165",
+  "empreinte_contenu": "8c3730ed5ad6225a2873961a5c10a07be5aa08fb1e152803ab56993e92a950ee",
+  "resume_sanitise": "Attackers Chain Three Ivanti Connect Secure Flaws to Achieve Unauthenticated Root Access (CVE-2026-111357 / CVE-2026-118527). Scope: Ivanti Connect Secure (ICS), versions prior to the latest patched release covering all three chained CVEs Severity: Red CISA added two additional Ivanti Connect Secure flaws to its Known Exploited Vulnerabilities catalog after confirming attackers chained them together with an earlier vulnerability, CVE-2026-104935, to achieve full unauthenticated root-level code e",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.cert.ug/Advisory?page=10",
+    "date_publication_source": "2 November 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "UG",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "ics"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-104935": {
+        "date_ajout": "2026-10-13",
+        "fournisseur": "Ivanti",
+        "produit": "Connect Secure",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-111357": {
+        "date_ajout": "2026-10-30",
+        "fournisseur": "Ivanti",
+        "produit": "Connect Secure",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-118527": {
+        "date_ajout": "2026-10-30",
+        "fournisseur": "Ivanti",
+        "produit": "Connect Secure",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

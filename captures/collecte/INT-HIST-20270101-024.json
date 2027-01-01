@@ -1,0 +1,41 @@
+{
+  "id": "INT-HIST-20270101-024",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-faille-ios-et-palo-alto-3-autres-menaces-menaces-actives/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:36:06+01:00",
+  "empreinte_sha256": "08a96cba3814f7aa9aa0ea6a793b8dd5a2211ddc9077dbe24743549ae5d1f52e",
+  "empreinte_contenu": "33b451ca573801b05f04774e3683c487ee421bc00b52433dd9983669298fc463",
+  "resume_sanitise": "[CRITIQUE] faille iOS et Palo Alto — 3+ autres menaces — Menaces actives. Vulnerabilites critiques — 14 Juillet 2026 Le Centre de Reponse aux Incidents de Securite Informatique (CIRT.cm) alerte les organisations camerounaises sur des vulnerabilites critiques identifiees recemment dans le cyberespace. Ces failles, pour certaines deja exploitees dans la nature, requerrent une attention immediate. Cette alerte couvre les publications de la semaine du 14 Juillet 2026, incluant les avis du NIST et du",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/13/",
+    "date_publication_source": "July 14, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2008-4128": {
+        "date_ajout": "2026-07-13",
+        "fournisseur": "Cisco",
+        "produit": "IOS",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270101-018",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/65DdEnV",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:33:59+01:00",
+  "empreinte_sha256": "67bfac82deba9ddf9fbd2698c21cb55b34a5f5db43b6b3380a18824697ed78a5",
+  "empreinte_contenu": "6a8891c08a5ed6f2e96e531942c0bc71434da732cfc76224ae4cc5d25670d711",
+  "resume_sanitise": "Multiples Vulnérabilités dans les produits Azure Access Technology. Autorité Nationale de Cybersécurité 05-11-2025 BULLETIN D'ALERTES Object Multiples Vulnérabilités dans les produits Azure Access Technology Réference 1413 Date de Publication 2025-11-02 Sévérité Critique IMPACT : Déni de service ; Exfiltration de données sensibles ; SYSTÉME AFFECTÉ : Azure Access Technology BLU-IC2 Azure Access Technology BLU-IC4 DÉSCRIPTION : Trois vulnérabilités critiques ont été identifiées dans les produits ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "02-11-2025",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

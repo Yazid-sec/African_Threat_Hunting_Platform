@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270101-015",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-faille-vpn-3-autres-menaces-menaces-actives/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:33:52+01:00",
+  "empreinte_sha256": "a0746c27e321aee7cf712195d5cf7c18cab430f4e5739b67dcb0f9c3c46b4520",
+  "empreinte_contenu": "6a8274d856d0e6b8c799f6728156c6f0ce80980582c95cfe949b2d4cf780441b",
+  "resume_sanitise": "[CRITIQUE] faille VPN — 3+ autres menaces — Menaces actives. Vulnerabilites critiques — 15 Aout 2026 Le Centre de Reponse aux Incidents de Securite Informatique (CIRT.cm) alerte les organisations camerounaises sur des vulnerabilites critiques identifiees recemment dans le cyberespace. Ces failles, pour certaines deja exploitees dans la nature, requerrent une attention immediate. Cette alerte couvre les publications de la semaine du 15 Aout 2026, incluant les avis du NIST et du CISA KEV. CVE crit",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/12/",
+    "date_publication_source": "August 15, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

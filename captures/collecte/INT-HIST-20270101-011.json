@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270101-011",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/nginx2root-des-vulnerabilites-critiques-dans-f5-nginx",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:33:15+01:00",
+  "empreinte_sha256": "82e62cc410f107c3cefaa34b14a8aabe22b70f04585f67eaba3e4d7b5656f3d1",
+  "empreinte_contenu": "e070f775bbc5a6b3826450712939787292c47d64ae556502854380517b0c3f6e",
+  "resume_sanitise": "« NGINX2Root » des vulnérabilités critiques dans F5 NGINX. Titre « NGINX2Root » des vulnérabilités critiques dans F5 NGINX Numéro de Référence Numéro de Référence 71221811/26 Date de publication Date de publication 18 novembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés NGINX Open Source versions 1.31.x antérieures à 1.31.9 NGINX Open Source versions antérieures à 1.30.7 NGINX Plus versions 3.1.x à 3.2.x antérieure",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "18 novembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

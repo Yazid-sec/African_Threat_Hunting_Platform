@@ -1,0 +1,42 @@
+{
+  "id": "INT-HIST-20270101-021",
+  "source_nom": "Uganda National CERT - Advisories",
+  "source_url": "https://www.cert.ug/nodejs-brotli-decoder-flaw-allows-remote-code-execution-all-supported-versions-cve-2026-111497",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:35:04+01:00",
+  "empreinte_sha256": "132a1478585441348388f955b78f38c4c66014c186062602dd64e4ff0f78acac",
+  "empreinte_contenu": "6283c0fee0d6a2110a226d04b0292b4eef08d00e0e810a907d481a667fc13ef0",
+  "resume_sanitise": "Node.js Brotli Decoder Flaw Allows Remote Code Execution in All Supported Versions (CVE-2026-111497). Scope: Node.js 22.x prior to 22.23.4, 24.x prior to 24.22.1, and 26.x prior to 26.12.1; all end-of-life versions (20.x and earlier) are also exposed and will not be patched Severity: Red Node.js released security updates on October 21 for its 22.x, 24.x and 26.x release lines, fixing 10 flaws, the most serious of which is a bug in the bundled Brotli decompression code that the project says can a",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.cert.ug/Advisory?page=12",
+    "date_publication_source": "23 October 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "UG",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telecom",
+          "télécom"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-111497": {
+        "date_ajout": "2026-10-27",
+        "fournisseur": "Google",
+        "produit": "Brotli",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

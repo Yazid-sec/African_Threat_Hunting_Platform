@@ -1,0 +1,42 @@
+{
+  "id": "INT-HIST-20270101-035",
+  "source_nom": "Uganda National CERT - Advisories",
+  "source_url": "https://www.cert.ug/ivanti-connect-secure-zero-day-chain-gives-attackers-unauthenticated-root-access-october-1-cve-2026",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:38:58+01:00",
+  "empreinte_sha256": "baef4d67666a25f39d09b250784b2a9c40839abf804cd890a88b945e4c490e1d",
+  "empreinte_contenu": "832c27b2589fda8d23b732e6a534eac198585b2f4bcdbd679f5b53c7ff976a49",
+  "resume_sanitise": "Ivanti Connect Secure Zero-Day Chain Gives Attackers Unauthenticated Root Access Since October 1 (CVE-2026-104935). Scope: Ivanti Connect Secure (ICS) remote access gateway appliances Severity: Red CISA is urging administrators to patch CVE-2026-104935 immediately after threat intelligence firms Volexity and Defused both confirmed active zero-day exploitation dating back to at least October 1, 2026. This flaw is actually a chain, an authentication bypass combined with a remote code execution and",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.cert.ug/Advisory?page=14",
+    "date_publication_source": "15 October 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "UG",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "ics",
+          "remote access"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-104935": {
+        "date_ajout": "2026-10-13",
+        "fournisseur": "Ivanti",
+        "produit": "Connect Secure",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

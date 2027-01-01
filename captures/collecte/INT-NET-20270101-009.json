@@ -1,0 +1,49 @@
+{
+  "id": "INT-NET-20270101-009",
+  "source_nom": "IODA / Georgia Tech - Connectivite Internet",
+  "source_url": "https://api.ioda.inetintel.cc.gatech.edu/v2/outages/events?entityCode=ET%2CGA%2CGH%2CGM%2CGN%2CGQ%2CGW%2CKE&entityType=country&from=1798660800&includeAlerts=false&limit=100&overall=false&page=0&until=1798833600",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:25:34+01:00",
+  "empreinte_sha256": "5bb9a62817def505a5bfd505d7dfb020e90906f1b9d23e0b65535c9480c7abe4",
+  "empreinte_contenu": "79ef2d7e66173844921b27207d740027d83b08e6deb9d7a203def6404eb464fc",
+  "resume_sanitise": "IODA : anomalie de connectivite au Equatorial Guinea (GQ). IODA signale une anomalie de connectivite pour Equatorial Guinea (GQ), debut observe le 2026-12-22T02:45:00+00:00, signal bgp, methode median. Il s'agit d'une observation a l'echelle du pays. La cause est indeterminee ; aucune cyberattaque ni entreprise touchee n'est etablie. Duree retournee dans la fenetre consultee : 926100 secondes ; fin non confirmee.",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://api.ioda.inetintel.cc.gatech.edu/v2/outages/events?entityType=country&entityCode=ET%2CGA%2CGH%2CGM%2CGN%2CGQ%2CGW%2CKE&from=1798660800&until=1798833600&limit=100&page=0&includeAlerts=false&overall=false",
+    "date_publication_source": null,
+    "classification_geographique": "anomalie_connectivite_pays",
+    "pays_source": null,
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "connectivite Internet"
+        ],
+        "motif": "Mesure agregee du reseau, pertinente pour le secteur telecommunications."
+      }
+    ],
+    "contenu_disponible": "mesure_agregee_api",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": {
+      "lieu": "country/GQ",
+      "debut_observe": "2026-12-22T02:45:00+00:00",
+      "signal": "bgp",
+      "methode": "median",
+      "duree_retournee_secondes": 926100,
+      "fin_confirmee": false,
+      "interpretation": "Anomalie de connectivite observee. Cause non determinee ; une fin bornee par la requete ne prouve pas un retablissement.",
+      "attribution": "This data is Copyright (c) 2021-2027 Georgia Tech Research Corporation. All Rights Reserved."
+    },
+    "qualification": {
+      "cause": "indeterminee",
+      "cyberattaque_confirmee": false,
+      "portee": "mesure_agregee_pays",
+      "date_observation": "2026-12-22T02:45:00+00:00",
+      "date_publication": "non_communiquee_par_api"
+    },
+    "date_observation": "2026-12-22T02:45:00+00:00",
+    "licence_source": null
+  }
+}

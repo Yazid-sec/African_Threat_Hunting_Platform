@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270101-014",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/vulnerabilite-de-type-cross-site-scripting-xss-reflechi-sur-la-page-dauthentification-de-wordpress/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:33:39+01:00",
+  "empreinte_sha256": "4500f1d351314c4f0e17f7289d935b41f4bf0b9303c69e0c0c2b45a22d89aa93",
+  "empreinte_contenu": "35eb8332158b80aa438ca29c8064011ae1b4743f643ee1ac8078981fd72c69bc",
+  "resume_sanitise": "Vulnérabilité de type Cross-Site Scripting (XSS) réfléchi sur la page d’authentification de WordPress. Origine : bjCSIRT Numéro : 2026/ALERTE/084 APERÇU : Une vulnérabilité de type XSS réfléchi affectant le noyau de WordPress permettrait à un acteur malveillant d’exécuter du code arbitraire à distance sur la page d’authentification. DESCRIPTION WordPress est un système de gestion de contenu (CMS) open source permettant de créer, gérer et publier des sites web. Cette solution est affectée par une",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/15/",
+    "date_publication_source": "Publication publiée : 19 août 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

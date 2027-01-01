@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270101-009",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/RcdnPFN",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:32:23+01:00",
+  "empreinte_sha256": "913229caf0f16fcfa81acde7beb42ea2dc15e850176cf6efbe46bccb55c8a200",
+  "empreinte_contenu": "0660796f2e45a0d90f45ad2f6350003682c11ec2174caafd678964e24ddefcfe",
+  "resume_sanitise": "Vulnérabilité de type supply chain dans le package Cline de NPM. Autorité Nationale de Cybersécurité 24-02-2026 BULLETIN D'ALERTES Object Vulnérabilité de type supply chain dans le package Cline de NPM Réference 1419 Date de Publication 2026-02-23 Sévérité Critique IMPACT : Exécution de code non autorisé ; Porter atteinte à la confidentialité des données ; SYSTÉME AFFECTÉ : Cline CLI (via npm) version antérieure à 2.4.0 ; DÉSCRIPTION : Le 17 février 2026 , entre 11h26 et 19h30 (GMT) environ, les",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "23-02-2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "supply chain"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

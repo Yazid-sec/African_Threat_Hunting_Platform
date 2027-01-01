@@ -1,0 +1,42 @@
+{
+  "id": "INT-HIST-20270101-016",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/2NQrLiU",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:33:54+01:00",
+  "empreinte_sha256": "7e50ca848dac171a3547e4f2f5436083388f4fbea90d40ed427d0fcf560cd0c7",
+  "empreinte_contenu": "8b8f6eec689ae43ba1c107a493d9385abab5ae392a6d73bce09cc73d2eaeb477",
+  "resume_sanitise": "Vulnérabilité dans FortiOS SSL VPN. Autorité Nationale de Cybersécurité 03-02-2026 BULLETIN D'ALERTES Object Vulnérabilité dans FortiOS SSL VPN Réference 1414 Date de Publication 2025-12-26 Sévérité Critique IMPACT : Contournement de la politique de sécurité Accès aux informations confidentielles SYSTÉME AFFECTÉ : FortiOS 6.4.0 et versions inférieures FortiOS versions 6.2.0 à 6.2.3 FortiOS 6.0.9 et versions inférieures DÉSCRIPTION : Fortinet a identifié la vulnérabilité CVE-2020-12812, affectant",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "26-12-2025",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "ssl vpn",
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2020-12812": {
+        "date_ajout": "2021-11-03",
+        "fournisseur": "Fortinet",
+        "produit": "FortiOS",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

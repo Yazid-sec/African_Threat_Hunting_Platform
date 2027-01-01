@@ -1,0 +1,41 @@
+{
+  "id": "INT-HIST-20270101-029",
+  "source_nom": "Uganda National CERT - Advisories",
+  "source_url": "https://www.cert.ug/qilin-and-inc-ransomware-groups-continue-exploiting-patched-palo-alto-flaw-now-pivoting-directly",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-01T21:36:54+01:00",
+  "empreinte_sha256": "db5c64c5bfb7d242bcbae64c084518f0232c2fc7192a41c0b855b95d1dd5fb11",
+  "empreinte_contenu": "f0e96510d106ef1c7cde6e773ec9a24ba727163027b16242a91d1a3293cb7bff",
+  "resume_sanitise": "Qilin and INC Ransomware Groups Continue Exploiting Patched Palo Alto Flaw, Now Pivoting Directly to Virtualization Layer (CVE-2026-0257). Scope: Palo Alto Networks PAN-OS and Prisma Access (patched since May 2026) Severity: Amber Palo Alto Networks confirmed this week that ransomware actors Qilin and INC are still actively exploiting CVE-2026-0257, an authentication bypass patched back in May 2026 and added to CISA’s exploited catalog the same month, to set up unauthorised VPN sessions without ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.cert.ug/Advisory?page=13",
+    "date_publication_source": "21 October 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "UG",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-0257": {
+        "date_ajout": "2026-05-29",
+        "fournisseur": "Palo Alto Networks",
+        "produit": "PAN-OS",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}
