@@ -1,0 +1,56 @@
+{
+  "id": "INT-HIST-20270102-003",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-faille-microsoft-et-mongodb-3-autres-menaces-menaces-actives-3-juillet-2026/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:02:54+01:00",
+  "empreinte_sha256": "dd3c6b7fe908c6ad37185cc9ec1301360c6a5edc32b54d0b3ed47624a5726a2c",
+  "empreinte_contenu": "e9fa7688b32293a7fa26130e9727d3c5a5a8479f7eebb25bc01734e82f863b74",
+  "resume_sanitise": "[CRITIQUE] faille Microsoft et MongoDB — 3+ autres menaces — Menaces actives (3 Juillet 2026). Vulnerabilites critiques — 3 Juillet 2026 Le Centre de Reponse aux Incidents de Securite Informatique (CIRT.cm) alerte les organisations camerounaises sur des vulnerabilites critiques identifiees recemment dans le cyberespace. Ces failles, pour certaines deja exploitees dans la nature, requerrent une attention immediate. Cette alerte couvre les publications de la semaine du 3 Juillet 2026, incluant les",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/15/",
+    "date_publication_source": "July 3, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "ssl vpn",
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-45659": {
+        "date_ajout": "2026-07-01",
+        "fournisseur": "Microsoft",
+        "produit": "SharePoint Server",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-56290": {
+        "date_ajout": "2026-07-07",
+        "fournisseur": "Joomlack",
+        "produit": "Page Builder",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-8452": {
+        "date_ajout": "2026-08-26",
+        "fournisseur": "Citrix",
+        "produit": "NetScaler ADC and NetScaler Gateway",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

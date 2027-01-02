@@ -1,0 +1,34 @@
+{
+  "id": "INT-HIST-20270102-024",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/fortibleed-20-nouvelle-exposition-de-configurations-et-didentifiants-fortigate",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:06:58+01:00",
+  "empreinte_sha256": "e33d2daec34d57e27dca14b0e964aefba6e57018715e1b177f4f3647862fd55a",
+  "empreinte_contenu": "e483847e9c998cded16f4bc69d08b8a7ebcc9eee29441828916a424aead6c755",
+  "resume_sanitise": "FortiBleed 2.0 : nouvelle exposition de configurations et d'identifiants FortiGate. Titre FortiBleed 2.0 : nouvelle exposition de configurations et d'identifiants FortiGate Numéro de Référence Numéro de Référence 70333010/26 Date de publication Date de publication 30 octobre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Déscription note de sécurité Une nouvelle fuite de données massive nommée « FortiBleed 2.0 » a révélé un ensemble supplémentaire de don",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "30 octobre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "ssl vpn",
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

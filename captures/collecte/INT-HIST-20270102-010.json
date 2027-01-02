@@ -1,0 +1,40 @@
+{
+  "id": "INT-HIST-20270102-010",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/elevation-locale-de-privileges-affectant-le-noyau-linux/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:05:26+01:00",
+  "empreinte_sha256": "b8d15c0379f429b2d7db6c361411277d2cb4fcf08ffc2ed7f72791968893a992",
+  "empreinte_contenu": "cc79ea3fbfb9c0b1b642b4c043be2d52d56623cd0170289dff677b0c879eefc2",
+  "resume_sanitise": "Élévation locale de privilèges affectant le noyau Linux. Origine : bjCSIRT Numéro : 2026/ALERTE/060 APERÇU : Une vulnérabilité affectant le noyau Linux permettrait à un acteur malveillant de provoquer une élévation de privilèges sur les systèmes affectés. DESCRIPTION Le noyau Linux constitue le cœur du système d’exploitation de nombreuses distributions déployées dans les environnements virtuels, physiques et cloud. Ce composant est affecté par une vulnérabilité libellée CVE-2026-46331 , résultan",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/19/",
+    "date_publication_source": "Publication publiée : 29 juin 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

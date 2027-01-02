@@ -1,0 +1,42 @@
+{
+  "id": "INT-HIST-20270102-037",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/contournement-dauthentification-affectant-pan-os-et-prisma-access/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:10:46+01:00",
+  "empreinte_sha256": "85d97dacc308d91278b854941c44ea16a2dcc65dbd0adffe53bb7e5c7acf7308",
+  "empreinte_contenu": "559aa13c384a7c2353258d819632a046e09673a04cfee1a5535b778941a8302a",
+  "resume_sanitise": "Contournement d’authentification affectant PAN-OS et Prisma Access. Origine : bjCSIRT Numéro : 2026/ALERTE/044 APERÇU : Une vulnérabilité de type contournement d’authentification affectant le portail et la passerelle GlobalProtect de PAN- OS permettrait à un acteur malveillant non authentifié d’établir une connexion VPN non autorisée. DESCRIPTION PAN-OS est le système d’exploitation propriétaire de Palo Alto Networks conçu pour gérer les pare-feux de nouvelle génération et sécuriser l’infrastruc",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/22/",
+    "date_publication_source": "Publication publiée : 31 mai 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "portail VPN",
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-0257": {
+        "date_ajout": "2026-05-29",
+        "fournisseur": "Palo Alto Networks",
+        "produit": "PAN-OS",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

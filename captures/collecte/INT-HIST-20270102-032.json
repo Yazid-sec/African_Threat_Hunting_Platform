@@ -1,0 +1,41 @@
+{
+  "id": "INT-HIST-20270102-032",
+  "source_nom": "Uganda National CERT - Advisories",
+  "source_url": "https://www.cert.ug/citrix-netscaler-flaw-now-confirmed-deployed-root-access-and-web-shells-real-attacks-cve-2026-88772",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:08:11+01:00",
+  "empreinte_sha256": "1aa15ddd771bc2966f728c783d7289d584b1220e0f2d0784cee89dfdf2ee9b93",
+  "empreinte_contenu": "bb14497c5871f38e4f3ff84c1458759db9343e782d5ab8a56b2e9d0b30217bb2",
+  "resume_sanitise": "Citrix NetScaler Flaw Now Confirmed Deployed for Root Access and Web Shells in Real Attacks (CVE-2026-88772). Scope: Citrix NetScaler ADC and NetScaler Gateway with DTLS Enabled (On by Default on VPN Virtual Servers) Severity: Red Mandiant Consulting and Google's Threat Intelligence Group confirmed on September 30, 2026 that unknown threat actors have been actively exploiting CVE-2026-88772, one of two NetScaler zero-days Citrix disclosed just two days ago, to compromise organizations across Nor",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.cert.ug/Advisory?page=17",
+    "date_publication_source": "30 September 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "UG",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-88772": {
+        "date_ajout": "2026-09-27",
+        "fournisseur": "Citrix",
+        "produit": "NetScaler",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

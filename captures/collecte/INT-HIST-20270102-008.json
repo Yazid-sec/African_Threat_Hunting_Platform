@@ -1,0 +1,41 @@
+{
+  "id": "INT-HIST-20270102-008",
+  "source_nom": "Uganda National CERT - Advisories",
+  "source_url": "https://www.cert.ug/rejetto-hfs-weak-session-key-flaw-lets-attackers-forge-admin-sessions-and-run-code-scanning-has",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:04:17+01:00",
+  "empreinte_sha256": "f350ea9a1b0b1c3f832781ec159ae30c18e479c859fc4439edb7d165f33f3f08",
+  "empreinte_contenu": "685ca7705e504e53b03b42b36ef23a31fa902bd168977fac6ab6c3425b48fa15",
+  "resume_sanitise": "Rejetto HFS Weak Session Key Flaw Lets Attackers Forge Admin Sessions and Run Code, Scanning Has Started (CVE-2026-61500). Scope: Rejetto HTTP File Server (HFS) versions 3.0.0 through 3.2.0 Severity: Red CVE-2026-61500 (CVSS 9.3) is a session forgery flaw in Rejetto HFS, the free file-sharing server used on Windows, Linux, and macOS. HFS builds its session cookie signing key with JavaScript's Math.random(), which is not a cryptographic generator, and leaks outputs from the same generator to unau",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.cert.ug/Advisory?page=15",
+    "date_publication_source": "6 October 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "UG",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-61500": {
+        "date_ajout": "2026-11-30",
+        "fournisseur": "Rejetto",
+        "produit": "HTTP File Server (HFS)",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

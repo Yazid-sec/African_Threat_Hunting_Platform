@@ -1,0 +1,41 @@
+{
+  "id": "INT-HIST-20270102-025",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/contournement-dauthentification-affectant-palo-alto-networks-pan-os/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:07:09+01:00",
+  "empreinte_sha256": "434b63dd6a53741ebd49ff30caefdf6ff20666a3427678fb455e6796ad6445f8",
+  "empreinte_contenu": "73aa250c717be68de1c28ccd478ba912bc10d128abb48c2b10120732cc82a910",
+  "resume_sanitise": "Contournement d’authentification affectant Palo Alto Networks PAN-OS. Origine : bjCSIRT Numéro : 2026/ALERTE/057 APERÇU : Une vulnérabilité affectant Palo Alto Networks PAN-OS permettrait à un acteur malveillant non authentifié de contourner les mécanismes d’authentification et d’établir des connexions VPN non autorisées sur les systèmes affectés. DESCRIPTION PAN-OS est le système d’exploitation des pares-feux nouvelle génération de Palo Alto Networks , utilisés pour la sécurisation des réseaux ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/20/",
+    "date_publication_source": "Publication publiée : 19 juin 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-0257": {
+        "date_ajout": "2026-05-29",
+        "fournisseur": "Palo Alto Networks",
+        "produit": "PAN-OS",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

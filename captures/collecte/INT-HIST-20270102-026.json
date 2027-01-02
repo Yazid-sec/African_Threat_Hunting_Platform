@@ -1,0 +1,42 @@
+{
+  "id": "INT-HIST-20270102-026",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/campagne-massive-de-compromission-des-equipements-fortigate/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:07:10+01:00",
+  "empreinte_sha256": "5b97f660a4a66c7ca31e340afc68a42b5145967a2b77ac747b6fed71998dfce9",
+  "empreinte_contenu": "646faf0421cad6d13d7609c8e080dbc0c83157b456bf5d20b9ac9a6d37866ba8",
+  "resume_sanitise": "Campagne massive de compromission des équipements FortiGate. Origine : bjCSIRT Numéro : 2026/ALERTE/056 APERÇU : Une vaste opération de compromission d’identifiants à l’échelle mondiale, baptisée « FortiBleed », affecte actuellement plus de 86 000 pare-feux et passerelles VPN Fortinet . Elle permet trait à des acteurs malveillants d’obtenir des accès administratifs et réseau non autorisés sur les systèmes exposés. DESCRIPTION Fortinet développe des équipements de sécurité réseau, dont les pare-f",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/20/",
+    "date_publication_source": "Publication publiée : 18 juin 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "ssl vpn",
+          "vpn",
+          "VPN SSL"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "télécoms"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

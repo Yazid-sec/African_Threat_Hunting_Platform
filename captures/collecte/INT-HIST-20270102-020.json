@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270102-020",
+  "source_nom": "Uganda National CERT - Advisories",
+  "source_url": "https://www.cert.ug/teamviewer-patches-five-flaws-including-remote-access-control-bypass-can-lead-code-execution-cve",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:06:21+01:00",
+  "empreinte_sha256": "65c5e3df554d605a039f76e7bd12a001ba917dd564a7b8cb4572e1991d599b72",
+  "empreinte_contenu": "5b20c7f34fa36c10bfcae835819d8cd283cddf15c5c52bc6c95063f3b5aeafeb",
+  "resume_sanitise": "TeamViewer Patches Five Flaws Including a Remote Access Control Bypass That Can Lead to Code Execution (CVE-2026-92370 and Others). Scope: TeamViewer Full Client and Host for Windows, Linux, and macOS, versions before 15.82 and supported maintenance and legacy releases before their fixed builds Severity: Amber TeamViewer published security bulletin TV-2026-1010 urging all users to update as soon as possible, in what BleepingComputer called a rare warning from the company. The most serious issue,",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.cert.ug/Advisory?page=16",
+    "date_publication_source": "6 October 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "UG",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

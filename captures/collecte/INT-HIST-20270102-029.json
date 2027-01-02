@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270102-029",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/zimbra-les-failles-qui-traversent-le-coeur-des-communications-numeriques/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:07:26+01:00",
+  "empreinte_sha256": "b5ddaccf7baa315aee0f27ffc134fed349d9190fba88e2bc1f46600d195f9a20",
+  "empreinte_contenu": "77686ee304116be3c8435e9065b75d34ec8647a27c41fac3ad0836b0d4a4fa04",
+  "resume_sanitise": "Zimbra : Les Failles Qui Traversent le Cœur des Communications Numériques. Une vulnérabilité critique affectant les serveurs Zimbra expose les infrastructures de messagerie à des compromissions pouvant conduire à l’exécution de code arbitraire, à l’accès non autorisé aux données et à la prise de contrôle des environnements vulnérables. Exploitée au cœur des services collaboratifs et des mécanismes d’authentification, cette faille transforme un outil de communication essentiel en vecteur d’intrus",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/17/",
+    "date_publication_source": "May 18, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

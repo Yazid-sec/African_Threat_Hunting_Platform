@@ -1,0 +1,40 @@
+{
+  "id": "INT-HIST-20270102-019",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/IawuH5L",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:05:55+01:00",
+  "empreinte_sha256": "89618d885f1475bf793ab0505e569864c7d128f76655d19601bf70178527afb3",
+  "empreinte_contenu": "42f8ec9d590d2349ba4c1f8d8027245d1869c919742b41ab476e4b2d0ef4fc77",
+  "resume_sanitise": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu. Autorité Nationale de Cybersécurité 25-01-2025 BULLETIN D'ALERTES Object Multiples vulnérabilités dans le noyau Linux d'Ubuntu Réference 1320 Date de Publication 2025-01-25 Sévérité Elevé IMPACT : Atteinte à l'intégrité des données Atteinte à la confidentialité des données Contournement de la politique de sécurité SYSTÉME AFFECTÉ : Ubuntu 22.04 LTS Ubuntu 24.04 LTS DÉSCRIPTION : Plusieurs vulnérabilités ont été identifiées dans le noyau Linu",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "25-01-2025",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

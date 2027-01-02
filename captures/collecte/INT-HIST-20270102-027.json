@@ -1,0 +1,48 @@
+{
+  "id": "INT-HIST-20270102-027",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-solarwinds-kev-pan-os-exploitee-chrome-record-429-bugs-et-android-124-failles-menaces-actives-juin-2026/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:07:18+01:00",
+  "empreinte_sha256": "455a130abef67182bb89d0e83e543864f7eb4272c72b30a35062e17ed4b6209e",
+  "empreinte_contenu": "00cc7b67a387d0690adc972fe1508698ba89b82727d7802f140e74582e433cf8",
+  "resume_sanitise": "[CRITIQUE] SolarWinds KEV, PAN-OS exploitee, Chrome record 429 bugs et Android 124 failles — Menaces actives Juin 2026. Resume des menaces de la semaine — Juin 2026 La presente alerte compile les vulnerabilites critiques et les cyberattaques actives identifiees au cours de la premiere semaine de juin 2026. CIRT.cm recommande une mise a jour urgente des systemes concernes. 1. SolarWinds Serv-U CVE-2026-28318 (CVSS 7.5) — Ajoute au KEV de la CISA Statut : Activement exploitee dans la nature La CIS",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/17/",
+    "date_publication_source": "June 7, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-0257": {
+        "date_ajout": "2026-05-29",
+        "fournisseur": "Palo Alto Networks",
+        "produit": "PAN-OS",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-28318": {
+        "date_ajout": "2026-06-05",
+        "fournisseur": "SolarWinds",
+        "produit": "Serv-U",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

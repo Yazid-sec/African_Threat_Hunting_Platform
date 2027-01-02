@@ -1,0 +1,40 @@
+{
+  "id": "INT-HIST-20270102-023",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-affectant-le-noyau-linux-0",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:06:56+01:00",
+  "empreinte_sha256": "b7bc6d85136fa40fc13404ada96ff0c38716ad05f1a6289396afcf172ec18239",
+  "empreinte_contenu": "ebcf90c7717d25faef91e8f6b30b27b54f6be907f336ce60e7ee61b011e076de",
+  "resume_sanitise": "Vulnérabilité critique affectant le noyau Linux. Titre Vulnérabilité critique affectant le noyau Linux Numéro de Référence Numéro de Référence 70343010/26 Date de publication Date de publication 30 octobre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés Noyau de Linux sur plusieurs distributions (Debian, Ubuntu, Red Hat, Suse, Amazon Linux, Oracle Linux, …) Identificateurs externes: Identificateurs externes CVE-2026-98",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "30 octobre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

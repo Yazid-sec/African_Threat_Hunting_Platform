@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270102-028",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-alerte-de-securite-vulnerabilites-critiques-identifiees-dans-le-cyberespace-juin-2026-2/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:07:19+01:00",
+  "empreinte_sha256": "b165fb3625a3259069c642ae4224ced60a861b21f5c67690f1e4bf844000389d",
+  "empreinte_contenu": "292dbe152e7a7fdcc7dea5fd663a7cddb237105715c191f3734fe12bb5c96abf",
+  "resume_sanitise": "[CRITIQUE] Zero-day Chrome, faille FortiGate exploitee et Operation Sahel Shield — Menaces actives sur le Cameroun (Juin 2026). Vulnerabilites critiques — Juin 2026 Le Centre de Reponse aux Incidents de Securite Informatique (CIRT.cm) alerte les organisations camerounaises sur des vulnerabilites critiques actuellement exploitees dans le cyberespace. 🔴 CVE critiques identifiees CVE Score CVSS Description Correctif CVE-2026-23456 9.1 — Critique Execution de code a distance dans la pile TCP/IP de M",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/17/",
+    "date_publication_source": "June 6, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

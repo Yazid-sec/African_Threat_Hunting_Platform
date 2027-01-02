@@ -1,0 +1,55 @@
+{
+  "id": "INT-HIST-20270102-022",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-activement-exploitees-affectant-ivanti-connect-secure",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:06:54+01:00",
+  "empreinte_sha256": "8eadd6634a1cd15c458f75b902b957be64d34ea8a61dd4c63b8fc0d4b24fb843",
+  "empreinte_contenu": "d288c3682c51b5689ef98bd06c547736aa3634d11c2ba3f38e73f1c9927d3b51",
+  "resume_sanitise": "Vulnérabilités critiques activement exploitées affectant Ivanti Connect Secure. Titre Vulnérabilités critiques activement exploitées affectant Ivanti Connect Secure Numéro de Référence Numéro de Référence 70350211/26 Date de publication Date de publication 02 novembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés Ivanti Connect Secure (ICS) versions 22.8R2 antérieure à 22.8R2.6. Ivanti Connect Secure (ICS) versions 2",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "02 novembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "ics"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-104935": {
+        "date_ajout": "2026-10-13",
+        "fournisseur": "Ivanti",
+        "produit": "Connect Secure",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-111357": {
+        "date_ajout": "2026-10-30",
+        "fournisseur": "Ivanti",
+        "produit": "Connect Secure",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-118527": {
+        "date_ajout": "2026-10-30",
+        "fournisseur": "Ivanti",
+        "produit": "Connect Secure",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

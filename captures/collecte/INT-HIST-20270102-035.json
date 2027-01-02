@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270102-035",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/Dy1kaEY",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:09:24+01:00",
+  "empreinte_sha256": "b37f18b767ca7644d7d8ff12e869b2ab62df887d0133860cdce35a225d01eb5e",
+  "empreinte_contenu": "e24388be5a7acbf385460411580e5ebda22748ce18ddb3aec60104c500f78fe3",
+  "resume_sanitise": "Vulnérabilité critique affectant le plugin «WP Umbrella» pour WordPress. Autorité Nationale de Cybersécurité 10-12-2024 BULLETIN D'ALERTES Object Vulnérabilité critique affectant le plugin «WP Umbrella» pour WordPress Réference 1289 Date de Publication 2024-12-10 Sévérité Critique IMPACT : Contrôle total du site web vulnérable SYSTÉME AFFECTÉ : Plugin «WP Umbrella» versions antérieures à 2.17.1 DÉSCRIPTION : Une vulnérabilité critique affectant le plugin « WP Umbrella» pour Wordpress a été corri",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "10-12-2024",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "INT-NET-20270102-003",
+  "source_nom": "IODA / Georgia Tech - Connectivite Internet",
+  "source_url": "https://api.ioda.inetintel.cc.gatech.edu/v2/outages/events?entityCode=AO%2CBF%2CBI%2CBJ%2CBW%2CCD%2CCF%2CCG&entityType=country&from=1798696800&includeAlerts=false&limit=100&overall=false&page=0&until=1798869600",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:00:17+01:00",
+  "empreinte_sha256": "61229310fefeb7126e7231f1d57b70da836616c614d4cf0e328657a66c70f3cc",
+  "empreinte_contenu": "728c96be20d1b6665e86837d873737b089610da399a132fcbcf7f633bae149e0",
+  "resume_sanitise": "IODA : anomalie de connectivite au Central African Republic (CF). IODA signale une anomalie de connectivite pour Central African Republic (CF), debut observe le 2026-12-22T02:45:00+00:00, signal bgp, methode median. Il s'agit d'une observation a l'echelle du pays. La cause est indeterminee ; aucune cyberattaque ni entreprise touchee n'est etablie. Duree retournee dans la fenetre consultee : 962100 secondes ; fin non confirmee.",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://api.ioda.inetintel.cc.gatech.edu/v2/outages/events?entityType=country&entityCode=AO%2CBF%2CBI%2CBJ%2CBW%2CCD%2CCF%2CCG&from=1798696800&until=1798869600&limit=100&page=0&includeAlerts=false&overall=false",
+    "date_publication_source": null,
+    "classification_geographique": "anomalie_connectivite_pays",
+    "pays_source": null,
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "connectivite Internet"
+        ],
+        "motif": "Mesure agregee du reseau, pertinente pour le secteur telecommunications."
+      }
+    ],
+    "contenu_disponible": "mesure_agregee_api",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": {
+      "lieu": "country/CF",
+      "debut_observe": "2026-12-22T02:45:00+00:00",
+      "signal": "bgp",
+      "methode": "median",
+      "duree_retournee_secondes": 962100,
+      "fin_confirmee": false,
+      "interpretation": "Anomalie de connectivite observee. Cause non determinee ; une fin bornee par la requete ne prouve pas un retablissement.",
+      "attribution": "This data is Copyright (c) 2021-2027 Georgia Tech Research Corporation. All Rights Reserved."
+    },
+    "qualification": {
+      "cause": "indeterminee",
+      "cyberattaque_confirmee": false,
+      "portee": "mesure_agregee_pays",
+      "date_observation": "2026-12-22T02:45:00+00:00",
+      "date_publication": "non_communiquee_par_api"
+    },
+    "date_observation": "2026-12-22T02:45:00+00:00",
+    "licence_source": null
+  }
+}

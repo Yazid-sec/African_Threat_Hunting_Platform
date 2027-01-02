@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270102-002",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/falsification-de-requete-cote-serveur-ssrf-affectant-roundcube-webmail/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:02:41+01:00",
+  "empreinte_sha256": "36d7cc6dff7f9a88c8c5bfaf341379f408f3f752c8060342385e188f6af13c95",
+  "empreinte_contenu": "3a091a0c0e2fc9eb0deda98af3d3a5ab713e1cbd870588b8c106297bd8b66d7d",
+  "resume_sanitise": "Falsification de requête côté serveur (SSRF) affectant Roundcube Webmail. Origine : bjCSIRT Numéro : 2026/ALERTE/067 APERÇU : Une vulnérabilité affectant Roundcube Webmail permettrait à un acteur malveillant non authentifié de provoquer une falsification de requête côté serveur (SSRF) ainsi qu’une divulgation d’informations sur les systèmes affectés. DESCRIPTION Roundcube Webmail est un client de messagerie web open-source largement déployé. Ce produit est affecté par une vulnérabilité libellée ",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/18/",
+    "date_publication_source": "Publication publiée : 17 juillet 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

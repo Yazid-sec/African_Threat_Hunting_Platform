@@ -1,0 +1,63 @@
+{
+  "id": "INT-HIST-20270102-012",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-cve-2026-50751-check-point-vpn-zero-day-android-privilege-escalation-cve-2025-48595-miasma-worm-et-expansion-ta4922-vers-lafrique-alerte-securite-juin-2026/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:05:36+01:00",
+  "empreinte_sha256": "d9e7a397f482e18d9b13fea3399610af32183036651c999299de242b3b27ae0d",
+  "empreinte_contenu": "7f42bf805e76e5a0da8fc8f846037ec29d03b71ec4334012feaeb13f88211ba7",
+  "resume_sanitise": "[CRITIQUE] CVE-2026-50751 Check Point VPN zero-day, Android privilege escalation CVE-2025-48595, Miasma worm et expansion TA4922 vers l’Afrique — Alerte securite Juin 2026. Vulnerabilites critiques — Juin 2026 Le Centre de Reponse aux Incidents de Securite Informatique (CIRT.cm) alerte les organisations camerounaises sur des vulnerabilites critiques identifiees cette semaine dans le cyberespace. Ces failles, pour certaines deja exploitees dans la nature, requerrent une attention immediate des eq",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/16/",
+    "date_publication_source": "June 8, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "supply chain",
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2025-48595": {
+        "date_ajout": "2026-06-02",
+        "fournisseur": "Android",
+        "produit": "Framework",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-28318": {
+        "date_ajout": "2026-06-05",
+        "fournisseur": "SolarWinds",
+        "produit": "Serv-U",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-42271": {
+        "date_ajout": "2026-06-08",
+        "fournisseur": "BerriAI",
+        "produit": "LiteLLM",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-50751": {
+        "date_ajout": "2026-06-08",
+        "fournisseur": "Check Point",
+        "produit": "Security Gateway",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

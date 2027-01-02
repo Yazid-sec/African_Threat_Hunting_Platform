@@ -1,0 +1,34 @@
+{
+  "id": "INT-HIST-20270102-009",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-les-plugins-wordpress-7",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:04:42+01:00",
+  "empreinte_sha256": "4dd5b23b5ae24c5762b165bbc36f97d148d1fed6a6cc004ffc5ecc99f500c7ec",
+  "empreinte_contenu": "7fd55be26e4ae3906d9071ec45e347dc7eee8a53d7dd1f4c4e4f6fb63528dfdc",
+  "resume_sanitise": "Vulnérabilités dans les plugins WordPress. Titre Vulnérabilités dans les plugins WordPress Numéro de Référence Numéro de Référence 70680511/26 Date de publication Date de publication 05 novembre 2026 Niveau de Risque Niveau de Risque Important Niveau d'Impact Niveau d'Impact Important Systèmes affectés: Systèmes affectés Plugin « Acadlix LMS » versions antérieures ou égales à 1.1.9 Plugin « PDF Invoices & Packing Slips for WooCommerce » versions antérieures ou égales à 5.16.4 Plugin « WPO365 | M",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "05 novembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web",
+          "subscriber"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

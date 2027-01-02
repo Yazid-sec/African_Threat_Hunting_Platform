@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270102-007",
+  "source_nom": "Uganda National CERT - Advisories",
+  "source_url": "https://www.cert.ug/sap-patches-maximum-severity-oauth2-ssrf-cloud-sdk-python-cve-2026-89111",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:04:12+01:00",
+  "empreinte_sha256": "a85885c4ea85de16ec486f061c4f9fe4b39597ba9d2718a40e10ef66967ba11e",
+  "empreinte_contenu": "72cfcc5720e728bca98be0bb6814ea2e5b71fa12c2e505c81a913210e06c8ad1",
+  "resume_sanitise": "SAP Patches Maximum Severity OAuth2 SSRF in Cloud SDK for Python (CVE-2026-89111). Scope: SAP Cloud SDK for Python, multi-tenant SAP BTP applications Severity: Red SAP addressed 20 security flaws in its October 2026 updates, the most severe being CVE-2026-89111, a maximum severity OAuth2 server-side request forgery vulnerability in the Cloud SDK for Python that a remote attacker can exploit with no privileges at all to steal credentials from multi-tenant BTP applications. SAP also patched CVE-20",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.cert.ug/Advisory?page=15",
+    "date_publication_source": "14 October 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "UG",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "manufacturing"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

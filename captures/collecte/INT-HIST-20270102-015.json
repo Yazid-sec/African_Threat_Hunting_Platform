@@ -1,0 +1,41 @@
+{
+  "id": "INT-HIST-20270102-015",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/0zRPs6k",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:05:39+01:00",
+  "empreinte_sha256": "5d92acd36d26828101316b1079be36e6211e5938a767350f76d44e53a6524597",
+  "empreinte_contenu": "5fcc99716f4950366a568b8a9fa8ff53904182c4168d0d59c3320df2a2b57800",
+  "resume_sanitise": "Vulnérabilité dans le noyau Linux d'Ubuntu. Autorité Nationale de Cybersécurité 29-03-2025 BULLETIN D'ALERTES Object Vulnérabilité dans le noyau Linux d'Ubuntu Réference 1340 Date de Publication 2025-03-28 Sévérité Elevé IMPACT : Déni de service Exécution de code arbitraire Perte de confidentialité Perte d'intégrité SYSTÉME AFFECTÉ : Ubuntu 22.04 LTS Ubuntu 24.04 LTS Ubuntu 24.10 Ubuntu 20.04 LTS DÉSCRIPTION : Une vulnérabilité a été découverte dans le noyau Linux Ubuntu. L'exploitation de cette",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "28-03-2025",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "Linux Ubuntu",
+          "ubuntu"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

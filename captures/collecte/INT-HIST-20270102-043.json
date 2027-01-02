@@ -1,0 +1,48 @@
+{
+  "id": "INT-HIST-20270102-043",
+  "source_nom": "TZ-CERT - Security Advisories",
+  "source_url": "https://www.tzcert.go.tz/index.php/advisory/ivanti-vpn-zero-day-vulnerability-cve-2024-21887-and-cve-2023-46805",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:11:29+01:00",
+  "empreinte_sha256": "184cf4b4ea386e3b4366369cac3cc65d5e122c1fc7cf78778b5d3fe9156eaf76",
+  "empreinte_contenu": "d5fc1d93aba46a96709f1f67f441e4a4c9a9e8f7365721d3e26c9d8a0a1664d7",
+  "resume_sanitise": "Ivanti VPN Zero-Day Vulnerability (CVE-2024-21887 and CVE-2023-46805). Ivanti VPN Zero-Day Vulnerability (CVE-2024-21887 and CVE-2023-46805) Published On: Jan 15, 2024 15:22 Advisory No: TZCERT/SA/2024/01/15 Source: Ivanti Software Affected: Version 9.x and 22.x Overview Ivanti has issued an advisory on two critical zero-day vulnerabilities discovered in Ivanti Connect Secure VPN and Ivanti Policy Secure appliances. The vulnerability could lead to unauthenticated remote code execution. Descripti",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.tzcert.go.tz/index.php/security-releases/advisories?page=20",
+    "date_publication_source": "Published On: Jan 15, 2024 15:22",
+    "classification_geographique": "avis_national",
+    "pays_source": "TZ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2023-46805": {
+        "date_ajout": "2024-01-10",
+        "fournisseur": "Ivanti",
+        "produit": "Connect Secure and Policy Secure",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2024-21887": {
+        "date_ajout": "2024-01-10",
+        "fournisseur": "Ivanti",
+        "produit": "Connect Secure and Policy Secure",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

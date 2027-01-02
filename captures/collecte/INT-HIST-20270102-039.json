@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270102-039",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/les-sites-de-phishing-detectent-les-machines-virttuelles-pour-contourner-la-detection/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:10:57+01:00",
+  "empreinte_sha256": "65652ecacc0ecf898e9704087f66be53205641fd61d0a13b25fbcaa91e71d724",
+  "empreinte_contenu": "8b035bd7cd503a444d3b363449c828e9f366f6aa860236c1a5139ed942201810",
+  "resume_sanitise": "Les sites de phishing détectent les machines virtuélles pour contourner la détection. Les sites de phishing utilisent désormais JavaScript pour échapper à la détection en vérifiant si un visiteur navigue sur le site à partir d’une machine virtuelle ou d’un appareil virtuel. En effet, les entreprises de cybersécurité utilisent couramment des machines virtuelles pour déterminer si un site Web est utilisé pour le phishing",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/19/",
+    "date_publication_source": "May 11, 2022",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

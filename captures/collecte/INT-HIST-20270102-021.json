@@ -1,0 +1,34 @@
+{
+  "id": "INT-HIST-20270102-021",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-affectant-plusieurs-plugins-et-themes-wordpress-0",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:06:52+01:00",
+  "empreinte_sha256": "f5ec0721b804ff4112e048cd9ee37f5b9a3ecb1d84a9713d2bf8f918dee05553",
+  "empreinte_contenu": "f6931f869d7b60d15138416d4db1371df6b7bdfddbb4f049fa6b176394ad9acc",
+  "resume_sanitise": "Vulnérabilités affectant plusieurs plugins et thèmes WordPress. Titre Vulnérabilités affectant plusieurs plugins et thèmes WordPress Numéro de Référence Numéro de Référence 70360211/26 Date de publication Date de publication 02 novembre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés Plugin « 10Web Social Photo Feed » versions antérieures ou égales à 1.5.6 Plugin « AI Engine » versions antérieures ou égales à 3.8.6 Plu",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "02 novembre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "sms",
+          "subscriber"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

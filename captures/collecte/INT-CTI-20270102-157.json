@@ -1,0 +1,42 @@
+{
+  "id": "INT-CTI-20270102-157",
+  "source_nom": "Phishing.Database - Domaines actifs",
+  "source_url": "https://phish.co.za/latest/phishing-domains-ACTIVE.txt",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:00:10+01:00",
+  "empreinte_sha256": "068917dfe77b509e034a7c14981679e7d47ca041e3910bacd8d418854c524b6a",
+  "empreinte_contenu": "1eede29a520827ce99ce77d7e8f446e88459a4f1a7fdbe3503c8b1bb0ce07e3c",
+  "resume_sanitise": "Domaine signalé par Phishing.Database - Domaines actifs. Domaine présent dans la liste publique de phishing : ltc-ucz[.]org[.]zm. L’extension .zm constitue seulement un indice géographique. Le secteur, la localisation des victimes et une attaque en Afrique ne sont pas établis.",
+  "ioc_defang": [
+    {
+      "type": "domain",
+      "valeur": "ltc-ucz[.]org[.]zm"
+    }
+  ],
+  "details": {
+    "page_archive": null,
+    "date_publication_source": null,
+    "classification_geographique": "indicateur_tld_a_qualifier",
+    "pays_source": null,
+    "profils_correspondants": [],
+    "contenu_disponible": "indicateur_flux",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": {
+      "indice_geographique": "extension_du_domaine",
+      "extension": "zm",
+      "code_reference": "ZM",
+      "secteur_confirme": false,
+      "victime_localisee": false,
+      "verifie_par_visite_du_domaine": false,
+      "validite": "signalement présent lors de la collecte ; pas une consigne de blocage permanente"
+    },
+    "date_observation": "2027-01-02T06:00:10+00:00",
+    "licence_source": {
+      "nom": "MIT",
+      "url": "https://github.com/Phishing-Database/Phishing.Database/blob/master/LICENSE",
+      "notice": "MIT License\n\nCopyright (c) 2018-2026 Mitchell Krog - github.com/mitchellkrogza\nCopyright (c) 2018-2026 Nissar Chababy - github.com/funilrys\nCopyright (c) 2018-2026 Phishing.Database Contributors - github.com/Phishing-Database\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    }
+  }
+}

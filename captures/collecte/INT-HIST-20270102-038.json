@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270102-038",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/multiples-vulnerabilites-affectant-roundcube-webmail/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:10:47+01:00",
+  "empreinte_sha256": "5b5fe5d40288d86fefb4eac0d92d6d4d622a51d5c7d89c2bfa5a38a750d18c35",
+  "empreinte_contenu": "3feed1aa2f1aed0854577b6f1ed84744b8d2cf48da3b88b6273ab64981d31530",
+  "resume_sanitise": "Multiples vulnérabilités affectant Roundcube Webmail. Origine : bjCSIRT Numéro : 2026/ALERTE/043 APERÇU : De multiples vulnérabilités ont été découvertes dans Roundcube Webmail. Elles permettent à un acteur malveillant d’effectuer des injections SQL sans authentification, de provoquer des requêtes forgées côté serveur (SSRF), de divulguer des informations sensibles et d’injecter du code arbitraire. DESCRIPTION Roundcube Webmail est un client de messagerie web open source qui permet aux utilisate",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/22/",
+    "date_publication_source": "Publication publiée : 29 mai 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

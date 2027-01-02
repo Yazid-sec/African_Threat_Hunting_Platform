@@ -1,0 +1,49 @@
+{
+  "id": "INT-NET-20270102-011",
+  "source_nom": "IODA / Georgia Tech - Connectivite Internet",
+  "source_url": "https://api.ioda.inetintel.cc.gatech.edu/v2/outages/events?entityCode=KM%2CLR%2CLS%2CLY%2CMA%2CMG%2CML%2CMR&entityType=country&from=1798696800&includeAlerts=false&limit=100&overall=false&page=0&until=1798869600",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:00:20+01:00",
+  "empreinte_sha256": "9abf643bfaf8b4bd9d20fd89c5743b24a5d77ea03a232409bd19d8c23a141924",
+  "empreinte_contenu": "924aec18c3b2c9dc109d614bf0f4b2cd0c26cbc1e29a6fad3001877cafffcdda",
+  "resume_sanitise": "IODA : anomalie de connectivite au Comoros (KM). IODA signale une anomalie de connectivite pour Comoros (KM), debut observe le 2026-12-22T02:45:00+00:00, signal bgp, methode median. Il s'agit d'une observation a l'echelle du pays. La cause est indeterminee ; aucune cyberattaque ni entreprise touchee n'est etablie. Duree retournee dans la fenetre consultee : 962100 secondes ; fin non confirmee.",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://api.ioda.inetintel.cc.gatech.edu/v2/outages/events?entityType=country&entityCode=KM%2CLR%2CLS%2CLY%2CMA%2CMG%2CML%2CMR&from=1798696800&until=1798869600&limit=100&page=0&includeAlerts=false&overall=false",
+    "date_publication_source": null,
+    "classification_geographique": "anomalie_connectivite_pays",
+    "pays_source": null,
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "connectivite Internet"
+        ],
+        "motif": "Mesure agregee du reseau, pertinente pour le secteur telecommunications."
+      }
+    ],
+    "contenu_disponible": "mesure_agregee_api",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": {
+      "lieu": "country/KM",
+      "debut_observe": "2026-12-22T02:45:00+00:00",
+      "signal": "bgp",
+      "methode": "median",
+      "duree_retournee_secondes": 962100,
+      "fin_confirmee": false,
+      "interpretation": "Anomalie de connectivite observee. Cause non determinee ; une fin bornee par la requete ne prouve pas un retablissement.",
+      "attribution": "This data is Copyright (c) 2021-2027 Georgia Tech Research Corporation. All Rights Reserved."
+    },
+    "qualification": {
+      "cause": "indeterminee",
+      "cyberattaque_confirmee": false,
+      "portee": "mesure_agregee_pays",
+      "date_observation": "2026-12-22T02:45:00+00:00",
+      "date_publication": "non_communiquee_par_api"
+    },
+    "date_observation": "2026-12-22T02:45:00+00:00",
+    "licence_source": null
+  }
+}

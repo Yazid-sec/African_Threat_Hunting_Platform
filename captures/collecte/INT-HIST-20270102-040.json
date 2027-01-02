@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270102-040",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/google-alerte-de-securite/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:10:59+01:00",
+  "empreinte_sha256": "176c0e03ef0174baeccf69e7ed1f6ea087f0efc8a9a5b2da2572e7b25c54c495",
+  "empreinte_contenu": "9911bb9fb595f08887bf4b3a4b004ccbac76f658f4c6938eb162a5c143283946",
+  "resume_sanitise": "Google alerte de sécurité. Le navigateur Google Chrome n’affichera plus d’informations si un site que vous visitez est sécurisé, l’information ne s’affichera que lorsque vous visitez un site Web non sécurisé. Pendant des années, Google a déployé des efforts concertés pour pousser les sites Web à utiliser le protocole HTTPS afin de fournir une expérience de navigation plus sécurisée. Pour pousser davantage les développeurs Web à n’utiliser que HTTPS sur leurs sites, Google a introduit le protocol",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/19/",
+    "date_publication_source": "May 6, 2022",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

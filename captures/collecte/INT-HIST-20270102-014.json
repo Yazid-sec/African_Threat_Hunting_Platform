@@ -1,0 +1,42 @@
+{
+  "id": "INT-HIST-20270102-014",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-check-point-vpn-contournee-cve-2026-50751-ver-miasma-frappe-73-depots-microsoft-zero-day-android-menaces-actives-juin-2026/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:05:38+01:00",
+  "empreinte_sha256": "3c057d5968fbe7da20bac177ced19aab9e8723b0c043191d7e1bdeebaceb06b3",
+  "empreinte_contenu": "29abc6bcf7585e634dfe1139170f2f78cadf35f6982f80aab4e6defb9b807c45",
+  "resume_sanitise": "[CRITIQUE] Check Point VPN contournee (CVE-2026-50751), ver Miasma frappe 73 depots Microsoft, zero-day Android — Menaces actives Juin 2026. Vulnerabilites critiques – Juin 2026 Le CIRT-CM (Centre de Reponse aux Incidents de Securite Informatique) alerte les organisations camerounaises sur les menaces et vulnerabilites critiques identifiees dans le cyberespace cette semaine. 1. CVE-2026-50751 (CVSS 9.3) — Check Point VPN IKEv1 contournement d’authentification Check Point a confirme l’exploitatio",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/16/",
+    "date_publication_source": "June 8, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access",
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-50751": {
+        "date_ajout": "2026-06-08",
+        "fournisseur": "Check Point",
+        "produit": "Security Gateway",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

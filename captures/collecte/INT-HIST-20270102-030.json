@@ -1,0 +1,40 @@
+{
+  "id": "INT-HIST-20270102-030",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/VHsoAMC",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:07:44+01:00",
+  "empreinte_sha256": "59664cdc647c942eb05af6c9a938912caacaad922bd8fa3321fab186a8aa5836",
+  "empreinte_contenu": "a832b10bd99c78bef009091fd3b1f9cf90a3ab568ef6b37d140f6a933ed22a06",
+  "resume_sanitise": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu. Autorité Nationale de Cybersécurité 30-12-2024 BULLETIN D'ALERTES Object Multiples vulnérabilités dans le noyau Linux d'Ubuntu Réference 1303 Date de Publication 2024-12-30 Sévérité Elevé IMPACT : Non spécifié par l'éditeur SYSTÉME AFFECTÉ : Ubuntu 18.04 ESM Ubuntu 20.04 LTS Ubuntu 22.04 LTS DÉSCRIPTION : De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu, permettant à un attaquant de provoquer un problème de sécuri",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "30-12-2024",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

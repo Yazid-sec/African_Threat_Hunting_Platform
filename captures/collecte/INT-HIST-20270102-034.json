@@ -1,0 +1,41 @@
+{
+  "id": "INT-HIST-20270102-034",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/smartermail-sous-menace-une-faille-critique-dauthentification-ouvre-la-voie-a-la-prise-de-controle-totale/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:09:08+01:00",
+  "empreinte_sha256": "9b51180d0261a2c38f4c53367da20297744b5b494902f5f321293957f17afc12",
+  "empreinte_contenu": "ccfdd5f383c94b8543ef4215f70a6eb9b2a3561dda7d0f69fbff62012ef0e366",
+  "resume_sanitise": "SmarterMail sous Menace : Une Faille Critique d’Authentification ouvre la Voie à la Prise de Contrôle Totale. Une vulnérabilité critique référencée CVE-2026-23760 frappe les serveurs de messagerie SmarterMail , exposant des milliers d’instances connectées à Internet à une compromission immédiate et silencieuse. Au cœur du système, le mécanisme de réinitialisation de mot de passe, censé protéger l’accès, devient le point de rupture. Une simple connaissance du nom d’utilisateur administrateur suff",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/18/",
+    "date_publication_source": "February 23, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "messagerie"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-23760": {
+        "date_ajout": "2026-01-26",
+        "fournisseur": "SmarterTools",
+        "produit": "SmarterMail",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

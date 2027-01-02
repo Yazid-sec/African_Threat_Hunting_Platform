@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270102-004",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/DlR1jrd",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:03:13+01:00",
+  "empreinte_sha256": "d34bd2097836220ec1c5f59798d27bafd10fe5e4eebc63e22f8af36235ecd7a2",
+  "empreinte_contenu": "77f35716bbf576e7c29792d6312178e5b15202f919a378e10e7920aa6babf730",
+  "resume_sanitise": "Une vulnérabilité dans Cisco Meraki MX. Autorité Nationale de Cybersécurité 21-06-2025 BULLETIN D'ALERTES Object Une vulnérabilité dans Cisco Meraki MX Réference 1358 Date de Publication 2025-06-20 Sévérité Elevé IMPACT : Déni de service à distance SYSTÉME AFFECTÉ : Meraki MX versions 18.2x antérieures à 18.211.6 Meraki MX versions 19.1.x antérieures à 19.1.8 Meraki MX versions postérieures à 16.2 et antérieures à 18.107.13 DÉSCRIPTION : Une vulnérabilité a été découverte dans Cisco Meraki MX. L",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "20-06-2025",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

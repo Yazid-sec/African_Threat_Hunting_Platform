@@ -1,0 +1,42 @@
+{
+  "id": "INT-CTI-20270102-094",
+  "source_nom": "Phishing.Database - Domaines actifs",
+  "source_url": "https://phish.co.za/latest/phishing-domains-ACTIVE.txt",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:00:09+01:00",
+  "empreinte_sha256": "8effa02542b1a2d5767a457b7131e0ea45a63ae4bcbede9f91390eb2c1fdfb35",
+  "empreinte_contenu": "3703d782116301d084a6635513babdf063543b1d7194f3730b3a616e60b87f2e",
+  "resume_sanitise": "Domaine signalé par Phishing.Database - Domaines actifs. Domaine présent dans la liste publique de phishing : el-wess[.]tn. L’extension .tn constitue seulement un indice géographique. Le secteur, la localisation des victimes et une attaque en Afrique ne sont pas établis.",
+  "ioc_defang": [
+    {
+      "type": "domain",
+      "valeur": "el-wess[.]tn"
+    }
+  ],
+  "details": {
+    "page_archive": null,
+    "date_publication_source": null,
+    "classification_geographique": "indicateur_tld_a_qualifier",
+    "pays_source": null,
+    "profils_correspondants": [],
+    "contenu_disponible": "indicateur_flux",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": {
+      "indice_geographique": "extension_du_domaine",
+      "extension": "tn",
+      "code_reference": "TN",
+      "secteur_confirme": false,
+      "victime_localisee": false,
+      "verifie_par_visite_du_domaine": false,
+      "validite": "signalement présent lors de la collecte ; pas une consigne de blocage permanente"
+    },
+    "date_observation": "2027-01-02T06:00:09+00:00",
+    "licence_source": {
+      "nom": "MIT",
+      "url": "https://github.com/Phishing-Database/Phishing.Database/blob/master/LICENSE",
+      "notice": "MIT License\n\nCopyright (c) 2018-2026 Mitchell Krog - github.com/mitchellkrogza\nCopyright (c) 2018-2026 Nissar Chababy - github.com/funilrys\nCopyright (c) 2018-2026 Phishing.Database Contributors - github.com/Phishing-Database\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    }
+  }
+}

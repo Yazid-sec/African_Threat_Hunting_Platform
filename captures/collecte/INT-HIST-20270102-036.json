@@ -1,0 +1,34 @@
+{
+  "id": "INT-HIST-20270102-036",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-critiques-dans-les-plugins-wordpress-16",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:10:26+01:00",
+  "empreinte_sha256": "b522dc799d7c8c5ed645d059ae8eeacd9fe55d6d24f82ce7712ba09a38354c42",
+  "empreinte_contenu": "215d95e4fc804154d8f9b01f7b77b86f51b1233a665d7990a85c4b5128f5bd46",
+  "resume_sanitise": "Vulnérabilités critiques dans les plugins WordPress. Titre Vulnérabilités critiques dans les plugins WordPress Numéro de Référence Numéro de Référence 69972310/26 Date de publication Date de publication 23 octobre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés Plugin « European VAT Compliance Assistant for WooCommerce » versions antérieures ou égales à 1.36.10 Plugin « EU VAT Assistant for WooCommerce » versions antér",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "23 octobre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "site web",
+          "subscriber"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

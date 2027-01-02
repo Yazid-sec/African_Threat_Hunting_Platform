@@ -1,0 +1,33 @@
+{
+  "id": "INT-HIST-20270102-001",
+  "source_nom": "bjCSIRT — Alertes et avis",
+  "source_url": "https://csirt.bj/injection-de-commande-systeme-affectant-les-routeurs-cisco-small-business-rv130-rv130w-rv110w/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:02:40+01:00",
+  "empreinte_sha256": "141eeb9b4d527f31bd00c9537ecccbc6c1ac99fd10b445da2f416a89ca820429",
+  "empreinte_contenu": "3b46c2ae593efa9fddb00d0cf2030e6ca426f1ea68dad095984ad424645aae44",
+  "resume_sanitise": "Injection de commande système affectant les routeurs Cisco Small Business RV130, RV130W, RV110W. Origine : bjCSIRT Numéro : 2026/ALERTE/068 APERÇU : Une vulnérabilité affectant les routeurs Cisco RV130 , RV130W et RV110W permettrait à un acteur malv eillant authentifié d’exécuter du code arbitraire à distance avec les privilèges root sur les systèmes affectés. DESCRIPTION Les routeurs Cisco RV130 , RV130W et RV110W sont des routeurs VPN destinés aux petites entreprises. Ces produits sont affecté",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://csirt.bj/category/alertes-et-avis/page/18/",
+    "date_publication_source": "Publication publiée : 17 juillet 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "BJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

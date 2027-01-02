@@ -1,0 +1,42 @@
+{
+  "id": "INT-HIST-20270102-033",
+  "source_nom": "DGSSI / maCERT — Bulletins de sécurité",
+  "source_url": "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilite-critique-affectant-cisco-asa-et-ftd-activement-exploitee",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:08:30+01:00",
+  "empreinte_sha256": "2fb4d49e7bf18d63e29223bd0aa0ab815e9322261f76646acfc2df5626939346",
+  "empreinte_contenu": "54d2e44e8a133fccafda9befe22ec201381b4993662fd9169c1a012ae99582f6",
+  "resume_sanitise": "Vulnérabilité critique affectant Cisco ASA et FTD activement exploitée. Titre Vulnérabilité critique affectant Cisco ASA et FTD activement exploitée Numéro de Référence Numéro de Référence 70222910/26 Date de publication Date de publication 29 octobre 2026 Niveau de Risque Niveau de Risque Critique Niveau d'Impact Niveau d'Impact Critique Systèmes affectés: Systèmes affectés Cisco Secure Firewall ASA Software versions antérieures aux correctifs 9.16.4.104, 9.18.4.96, 9.20.4.50, 9.22.3.200, 9.23.",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://www.dgssi.gov.ma/fr/bulletins/",
+    "date_publication_source": "29 octobre 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "MA",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "vpn",
+          "VPN SSL"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2026-76418": {
+        "date_ajout": "2026-10-29",
+        "fournisseur": "Cisco",
+        "produit": "Secure Firewall ASA Software and Cisco Secure FTD Software",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "INT-HIST-20270102-017",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/jKvz7IV",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:05:44+01:00",
+  "empreinte_sha256": "c4a1752fc33dcfe02bae3e1758147b97614a06d009c6c76b454bb6fbc923302c",
+  "empreinte_contenu": "957b41ec2d5e5ae375fe2b82056f5ba4d59c982cb089de73065a8e1a5bc43655",
+  "resume_sanitise": "Multiples vulnérabilités dans les produits VMware. Autorité Nationale de Cybersécurité 05-03-2025 BULLETIN D'ALERTES Object Multiples vulnérabilités dans les produits VMware Réference 1332 Date de Publication 2025-03-05 Sévérité Critique IMPACT : Exécution du code arbitraire à distance Contournement de la politique de sécurité Atteinte à la confidentialité des données SYSTÉME AFFECTÉ : VMware ESXi VMware Workstation Pro / Player (Workstation) VMware Fusion VMware Cloud Foundation VMware Telco Cl",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "05-03-2025",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "telco"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2025-22224": {
+        "date_ajout": "2025-03-04",
+        "fournisseur": "VMware",
+        "produit": "ESXi and Workstation",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2025-22225": {
+        "date_ajout": "2025-03-04",
+        "fournisseur": "VMware",
+        "produit": "ESXi",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2025-22226": {
+        "date_ajout": "2025-03-04",
+        "fournisseur": "VMware",
+        "produit": "ESXi, Workstation, and Fusion",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "INT-CTI-20270102-145",
+  "source_nom": "Phishing.Database - Domaines actifs",
+  "source_url": "https://phish.co.za/latest/phishing-domains-ACTIVE.txt",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:00:10+01:00",
+  "empreinte_sha256": "e5e2bcee49a9888bb43ae4bad93df8e3900fe25f029651780f04d492e8aed05a",
+  "empreinte_contenu": "61a03ad661f457a519adc0ad28126da9a87dcdbf5f7d4c4bde97aa6fe0f7c44d",
+  "resume_sanitise": "Domaine signalé par Phishing.Database - Domaines actifs. Domaine présent dans la liste publique de phishing : 5fgfgfgfg4g4h4fg4[.]blogspot[.]com[.]ng. L’extension .ng constitue seulement un indice géographique. Le secteur, la localisation des victimes et une attaque en Afrique ne sont pas établis.",
+  "ioc_defang": [
+    {
+      "type": "domain",
+      "valeur": "5fgfgfgfg4g4h4fg4[.]blogspot[.]com[.]ng"
+    }
+  ],
+  "details": {
+    "page_archive": null,
+    "date_publication_source": null,
+    "classification_geographique": "indicateur_tld_a_qualifier",
+    "pays_source": null,
+    "profils_correspondants": [],
+    "contenu_disponible": "indicateur_flux",
+    "cisa_kev": {},
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": {
+      "indice_geographique": "extension_du_domaine",
+      "extension": "ng",
+      "code_reference": "NG",
+      "secteur_confirme": false,
+      "victime_localisee": false,
+      "verifie_par_visite_du_domaine": false,
+      "validite": "signalement présent lors de la collecte ; pas une consigne de blocage permanente"
+    },
+    "date_observation": "2027-01-02T06:00:10+00:00",
+    "licence_source": {
+      "nom": "MIT",
+      "url": "https://github.com/Phishing-Database/Phishing.Database/blob/master/LICENSE",
+      "notice": "MIT License\n\nCopyright (c) 2018-2026 Mitchell Krog - github.com/mitchellkrogza\nCopyright (c) 2018-2026 Nissar Chababy - github.com/funilrys\nCopyright (c) 2018-2026 Phishing.Database Contributors - github.com/Phishing-Database\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    }
+  }
+}

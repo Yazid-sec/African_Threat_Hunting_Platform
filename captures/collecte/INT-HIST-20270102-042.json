@@ -1,0 +1,48 @@
+{
+  "id": "INT-HIST-20270102-042",
+  "source_nom": "DJ-CERT — Alertes de sécurité",
+  "source_url": "https://cert.gouv.dj/Alertes/getAlertesDetails/7wQEZWm",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:11:18+01:00",
+  "empreinte_sha256": "2aace1ba9e65a648bec7d6f1d7b899266d5d8ad77b1a371b902d9374c09a365f",
+  "empreinte_contenu": "061ffbd0984588c513ab0dd1fd3442470d75af901a0daa2e26dcd7ced4a3c294",
+  "resume_sanitise": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu. Autorité Nationale de Cybersécurité 21-10-2024 BULLETIN D'ALERTES Object Multiples vulnérabilités dans le noyau Linux d'Ubuntu Réference 1262 Date de Publication 2024-10-21 Sévérité Elevé IMPACT : Atteinte à la confidentialité des données Contournement de la politique de sécurité Déni de service Non spécifié par l'éditeur SYSTÉME AFFECTÉ : Ubuntu 14.04 ESM Ubuntu 16.04 ESM Ubuntu 18.04 ESM Ubuntu 20.04 LTS Ubuntu 22.04 LTS Ubuntu 24.04 LTS D",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cert.gouv.dj/Alertes/",
+    "date_publication_source": "21-10-2024",
+    "classification_geographique": "avis_national",
+    "pays_source": "DJ",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "Ubuntu"
+        ]
+      },
+      {
+        "profil": "wavecome.yaml",
+        "secteur": "télécommunications",
+        "mots": [
+          "ubuntu"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2024-36971": {
+        "date_ajout": "2024-08-07",
+        "fournisseur": "Android",
+        "produit": "Kernel",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}

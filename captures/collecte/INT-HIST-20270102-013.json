@@ -1,0 +1,50 @@
+{
+  "id": "INT-HIST-20270102-013",
+  "source_nom": "CIRT Cameroun — Alertes de sécurité",
+  "source_url": "https://cirt.cm/critique-cve-2026-50751-checkpoint-vpn-cve-2025-48595-android-zero-day-miasma-worm-et-op-512-menaces-actives-8-juin-2026/",
+  "tlp": "TLP:CLEAR",
+  "date_collecte": "2027-01-02T07:05:37+01:00",
+  "empreinte_sha256": "2b3f4cc9e24e298a82646078ea4c9bd5725419e2137f72895c50c33808bf4ef1",
+  "empreinte_contenu": "49402ce4daa1d96646927ba780af12e48c72c38741fcbec688beca2f43dad198",
+  "resume_sanitise": "[CRITIQUE] CVE-2026-50751 CheckPoint VPN, CVE-2025-48595 Android zero-day, Miasma worm et OP-512 — Menaces actives (8 Juin 2026). Alarme cybersécurité — 8 Juin 2026 Le CIRT-CM (Computer Incident Response Team) du Cameroun publie son alerte de sécurité quotidienne. Plusieurs vulnérabilités critiques et menaces actives ont été identifiées ce jour. Les organisations camerounaises sont invitées à prendre les mesures correctives sans délai. 🔴 1. CVE-2026-50751 — Check Point VPN : contournement d’auth",
+  "ioc_defang": [],
+  "details": {
+    "page_archive": "https://cirt.cm/category/alerts/page/16/",
+    "date_publication_source": "June 8, 2026",
+    "classification_geographique": "avis_national",
+    "pays_source": "CM",
+    "profils_correspondants": [
+      {
+        "profil": "industrial.yaml",
+        "secteur": "industrie",
+        "mots": [
+          "remote access",
+          "supply chain",
+          "vpn"
+        ]
+      }
+    ],
+    "contenu_disponible": "texte_html",
+    "cisa_kev": {
+      "CVE-2025-48595": {
+        "date_ajout": "2026-06-02",
+        "fournisseur": "Android",
+        "produit": "Framework",
+        "rancon": "Unknown",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      "CVE-2026-50751": {
+        "date_ajout": "2026-06-08",
+        "fournisseur": "Check Point",
+        "produit": "Security Gateway",
+        "rancon": "Known",
+        "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    },
+    "internetdb": null,
+    "observation_reseau": null,
+    "qualification": null,
+    "date_observation": null,
+    "licence_source": null
+  }
+}
