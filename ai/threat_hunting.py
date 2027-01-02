@@ -1,5 +1,4 @@
-
-import argparse
+﻿import argparse
 import json
 import re
 from datetime import datetime, timezone
@@ -304,6 +303,11 @@ CATALOGUE MITRE ATT&CK AUTORISE :
 ============================================================
 2. REGLES FONDAMENTALES DE RAISONNEMENT
 ============================================================
+
+EXEMPLES VALIDES PAR L'ANALYSTE (ne jamais les recopier comme des faits) :
+1. Faille sur un automate Siemens, entreprise telecom sans automate : pertinence faible.
+2. Attaque contre des societes de paiement en Chine, industriel africain : pertinence faible, aucune technique MITRE.
+3. Faille ERP sans authentification, ERP de l'entreprise non identifie : pertinence moyenne, produit a verifier.
 
 REGLE 1 - DISTINGUER LES FAITS DES HYPOTHESES
 
@@ -615,7 +619,7 @@ def ask_ollama(prompt):
         "options": {
             "temperature": 0.1,
             "num_predict": 1200,
-            "num_ctx": 4096
+            "num_ctx": 6144
         }
     }
 
@@ -623,7 +627,7 @@ def ask_ollama(prompt):
         response = requests.post(
             OLLAMA_URL,
             json=payload,
-            timeout=(10, 600)
+            timeout=(10, 1800)
         )
 
         response.raise_for_status()

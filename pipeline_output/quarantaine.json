@@ -1,0 +1,47 @@
+{
+  "INT-CTI-20261220-001": [
+    "champs manquants : capture"
+  ],
+  "INT-KEV-20261220-001": [
+    "champs manquants : capture"
+  ],
+  "INT-KEV-20261220-002": [
+    "champs manquants : capture"
+  ],
+  "INT-KEV-20261220-003": [
+    "champs manquants : capture"
+  ],
+  "INT-INST-20261220-001": [
+    "champs manquants : capture"
+  ],
+  "INT-INST-20261220-002": [
+    "champs manquants : capture"
+  ],
+  "INT-CTI-20261204-001": [
+    "champs manquants : empreinte_sha256"
+  ],
+  "INT-CTI-20261204-002": [
+    "champs manquants : empreinte_sha256"
+  ],
+  "INT-INST-20261204-001": [
+    "champs manquants : empreinte_sha256"
+  ],
+  "INT-INST-20261204-002": [
+    "champs manquants : empreinte_sha256"
+  ],
+  "INT-INST-20261204-003": [
+    "champs manquants : empreinte_sha256"
+  ],
+  "INT-OSINT-20261204-001": [
+    "champs manquants : empreinte_sha256"
+  ],
+  "INT-OSINT-20261204-002": [
+    "champs manquants : empreinte_sha256"
+  ],
+  "INT-TG-20261204-001": [
+    "champs manquants : empreinte_sha256"
+  ],
+  "INT-DW-20261108-001": [
+    "champs manquants : empreinte_sha256"
+  ]
+}

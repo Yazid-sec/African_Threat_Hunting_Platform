@@ -1,4 +1,4 @@
-
+﻿
 """
 Profile Matcher
 African Threat Hunting Platform
@@ -168,7 +168,7 @@ def find_profile_matches(profile_values, intelligence_text):
         }
 
         # Correspondance exacte de l'expression complète.
-        if normalized_value in intelligence_text:
+        if f" {normalized_value} " in f" {intelligence_text} ":
             matches.append({
                 "value": value,
                 "match_type": "exact",

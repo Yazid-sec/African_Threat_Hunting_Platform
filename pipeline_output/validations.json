@@ -1,0 +1,417 @@
+{
+  "INT-HIST-20261230-079|Wavecome": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T12:55:09",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1133"
+    ],
+    "pertinence_corrigee": "moyenne",
+    "mitre_corrige": "T1189",
+    "commentaire": "FortiClient non declare dans le profil, a verifier. Attaque par page web malveillante et non par service distant expose."
+  },
+  "INT-HIST-20261230-071|Industrial": {
+    "decision": "rejetee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T12:56:21",
+    "pertinence_ia": "faible",
+    "mitre_ia": [
+      "T1021"
+    ],
+    "commentaire": "Doublon de INT-HIST-20261230-070 (meme article CIRT Cameroun en francais, meme CVE-2026-123007)."
+  },
+  "INT-HIST-20261230-070|Industrial": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:16:39",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1021"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "moyenne",
+    "mitre_corrige": "T1190",
+    "commentaire": "Serveur web expose, NGINX a verifier."
+  },
+  "INT-HIST-20261230-116|Wavecome": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:16:41",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1078"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "moyenne",
+    "mitre_corrige": "T1068",
+    "commentaire": "Elevation de privileges, Exchange a verifier."
+  },
+  "INT-HIST-20261230-115|Wavecome": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:16:42",
+    "pertinence_ia": "faible",
+    "mitre_ia": [
+      "T1021"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "moyenne",
+    "mitre_corrige": "T1190",
+    "commentaire": "Execution de code sans authentification, Zimbra a verifier."
+  },
+  "INT-HIST-20261230-114|Wavecome": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:02:59",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1078",
+      "T1133"
+    ],
+    "pertinence_corrigee": "faible",
+    "mitre_corrige": "T1078, T1068",
+    "commentaire": "Plesk non declare dans le profil. La faille demande un compte (T1078) et permet une elevation de privileges (T1068). T1133 non justifiee."
+  },
+  "INT-HIST-20261230-104|Wavecome": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:06:06",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1078"
+    ],
+    "pertinence_corrigee": "faible",
+    "mitre_corrige": "T1078",
+    "commentaire": "cPanel non declare dans le profil. T1078 coherente car la faille demande un compte authentifie."
+  },
+  "INT-HIST-20261230-102|Wavecome": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:11:20",
+    "pertinence_ia": "faible",
+    "mitre_ia": [
+      "T1078",
+      "T1133"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "faible",
+    "mitre_corrige": "T1190",
+    "commentaire": "Joomla non declare, T1078 et T1133 non justifiees."
+  },
+  "INT-HIST-20261230-094|Wavecome": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:12:42",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1078",
+      "T1133"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "faible",
+    "mitre_corrige": "T1068",
+    "commentaire": "Plesk non declare, elevation de privileges."
+  },
+  "INT-HIST-20261230-091|Wavecome": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:12:43",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1021"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "faible",
+    "mitre_corrige": "T1190",
+    "commentaire": "WordPress et TeamCity non declares."
+  },
+  "INT-HIST-20270101-027|Industrial": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:12:44",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1021"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "faible",
+    "mitre_corrige": "T1190",
+    "commentaire": "Alerte de 2024, OFBiz non declare."
+  },
+  "INT-HIST-20270101-026|Industrial": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:12:45",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1021"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "moyenne",
+    "mitre_corrige": "aucune",
+    "commentaire": "Ubuntu utilise, versions a verifier, T1021 non justifiee."
+  },
+  "INT-HIST-20270101-025|Industrial": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:12:46",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1021"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "faible",
+    "mitre_corrige": "aucune",
+    "commentaire": "Ubuntu 14.04 non declare, T1021 non justifiee."
+  },
+  "INT-HIST-20270101-023|Industrial": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:12:48",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1133",
+      "T1021"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "moyenne",
+    "mitre_corrige": "T1499.004",
+    "commentaire": "Deni de service sur VPN SSL, equipement Cisco a verifier."
+  },
+  "INT-HIST-20270101-014|Wavecome": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:12:49",
+    "pertinence_ia": "faible",
+    "mitre_ia": [
+      "T1078"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "faible",
+    "mitre_corrige": "T1190",
+    "commentaire": "Le resume affirme a tort que Wavecome utilise WordPress."
+  },
+  "INT-HIST-20270101-013|Wavecome": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:12:50",
+    "pertinence_ia": "faible",
+    "mitre_ia": [
+      "T1078"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "faible",
+    "mitre_corrige": "T1190",
+    "commentaire": "Joomla non declare."
+  },
+  "INT-HIST-20270101-011|Wavecome": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:12:51",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1078",
+      "T1133"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "moyenne",
+    "mitre_corrige": "T1190",
+    "commentaire": "Serveur web expose possible, NGINX a verifier."
+  },
+  "INT-HIST-20270101-008|Industrial": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:12:51",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1021",
+      "T1133"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "moyenne",
+    "mitre_corrige": "aucune",
+    "commentaire": "Ubuntu utilise, versions a verifier, techniques non justifiees."
+  },
+  "INT-SA-20261227-028|Wavecome": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:12:53",
+    "pertinence_ia": "faible",
+    "mitre_ia": [
+      "T1133"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "faible",
+    "mitre_corrige": "aucune",
+    "commentaire": "Domaine sans lien avec Wavecome."
+  },
+  "INT-OSINT-20261227-001|Industrial": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:12:54",
+    "pertinence_ia": "faible",
+    "mitre_ia": [
+      "T1021"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "faible",
+    "mitre_corrige": "aucune",
+    "commentaire": "Cible des societes de paiement en Chine, T1021 non justifiee."
+  },
+  "INT-OSINT-20261225-033|Industrial": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:12:55",
+    "pertinence_ia": "faible",
+    "mitre_ia": [
+      "T1566"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "faible",
+    "mitre_corrige": "T1566.004",
+    "commentaire": "Vishing, vise surtout la finance et le cloud."
+  },
+  "INT-OSINT-20261225-006|Industrial": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:12:56",
+    "pertinence_ia": "faible",
+    "mitre_ia": [
+      "T1021"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "moyenne",
+    "mitre_corrige": "T1102",
+    "commentaire": "RAT visant SCADA, commande et controle via Telegram."
+  },
+  "INT-INST-20261225-002|Industrial": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:12:56",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1078",
+      "T1133"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "moyenne",
+    "mitre_corrige": "T1190",
+    "commentaire": "Faille ERP critique sans authentification, ERP utilise a verifier."
+  },
+  "INT-OSINT-20261229-002|Industrial": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:12:57",
+    "pertinence_ia": "faible",
+    "mitre_ia": [
+      "T1133"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "moyenne",
+    "mitre_corrige": "T1133, T1190",
+    "commentaire": "Passerelle VPN exposee, proche d'un scenario prioritaire."
+  },
+  "INT-INST-20261227-002|Industrial": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:12:58",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1021"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "faible",
+    "mitre_corrige": "aucune",
+    "commentaire": "debsbom non declare, T1021 non justifiee."
+  },
+  "INT-INST-20261227-001|Industrial": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:13:00",
+    "pertinence_ia": "faible",
+    "mitre_ia": [
+      "T1021",
+      "T1078"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "faible",
+    "mitre_corrige": "aucune",
+    "commentaire": "Produit concerne non declare, techniques non justifiees."
+  },
+  "INT-OSINT-20261225-033|Wavecome": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:13:01",
+    "pertinence_ia": "faible",
+    "mitre_ia": [
+      "T1566"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "faible",
+    "mitre_corrige": "T1566.004",
+    "commentaire": "Vishing, aucun lien direct avec le profil."
+  },
+  "INT-INST-20261225-020|Industrial": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:13:02",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1021"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "moyenne",
+    "mitre_corrige": "T1190",
+    "commentaire": "Execution de code sur automates, produit a verifier."
+  },
+  "INT-INST-20261225-019|Industrial": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:13:03",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1133",
+      "T1021"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "moyenne",
+    "mitre_corrige": "T1190",
+    "commentaire": "Serveur web d'automate, Siemens S7 non declare, a verifier."
+  },
+  "INT-INST-20261225-019|Wavecome": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:13:05",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1133"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "faible",
+    "mitre_corrige": "aucune",
+    "commentaire": "Aucun automate Siemens dans un profil telecom."
+  },
+  "INT-INST-20261225-018|Industrial": {
+    "decision": "corrigee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:13:06",
+    "pertinence_ia": "moyenne",
+    "mitre_ia": [
+      "T1566"
+    ],
+    "proposition_assistee": true,
+    "pertinence_corrigee": "faible",
+    "mitre_corrige": "T1204.002",
+    "commentaire": "Fichier piege a ouvrir, produit non declare."
+  },
+  "INT-INST-20261225-018|Wavecome": {
+    "decision": "validee",
+    "analyste": "Anaïs AHOSSI",
+    "date": "2027-01-02T13:13:12",
+    "pertinence_ia": "faible",
+    "mitre_ia": [],
+    "proposition_assistee": true,
+    "commentaire": "Analyse correcte, produit absent du profil."
+  }
+}

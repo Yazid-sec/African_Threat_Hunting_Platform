@@ -1,0 +1,2296 @@
+[
+  {
+    "publication_id": "INT-SA-20261227-028",
+    "entreprise": "Wavecome",
+    "modele": "qwen3:4b",
+    "date_analyse": "2026-12-31T11:57:52.551539+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "faible",
+      "resume_analyse": "La publication CTI indique que l'adresse IP 216.150.16.193, associée au domaine www.ledger-web.app, expose les ports 80 et 443 sur Shodan InternetDB. Aucun CVE n'est répertorié, et les étiquettes incluent mptcp et pqc. Le profil de l'entreprise Wavecome, fournisseur de réseau mobile en Afrique (MA, BF, CD), utilise des technologies comme Linux Ubuntu et des applications web. Cependant, le domaine www.ledger-web.app n'est pas explicitement lié au profil de Wavecome, et le secteur de télécommunications n'est pas directement ciblé par cette publication.",
+      "faits_observes": [
+        "L'adresse IP 216.150.16.193 est associée au domaine www.ledger-web.app",
+        "Ports répertoriés : 80, 443",
+        "Aucun CVE répertorié",
+        "Étiquettes : mptcp, pqc",
+        "Source : Shodan InternetDB",
+        "Statut : RÉEL",
+        "Fiabilité de la source : B3",
+        "TLP : CLEAR"
+      ],
+      "hypothese": "Il serait pertinent de rechercher si le domaine www.ledger-web.app ou l'IP 216.150.16.193 est utilisé par Wavecome pour des services web non autorisés, en particulier dans le contexte de l'application web ou du portail d'administration réseau, compte tenu des technologies Linux Ubuntu et des applications web mentionnées dans le profil.",
+      "techniques_mitre": [
+        {
+          "id": "T1133",
+          "nom": "External Remote Services",
+          "justification": "L'exposition des ports 80 et 443 suggère l'utilisation de services d'accès distant, mais la publication ne fournit pas de preuve d'utilisation de ces services pour accéder à des systèmes d'entreprise."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des connexions réseau pour l'IP 216.150.16.193",
+        "Analyse des journaux d'authentification pour des accès suspects au portail d'administration réseau",
+        "Recherche des connexions VPN associées à l'IP 216.150.16.193",
+        "Vérification des logs des applications web pour des comportements inhabituels"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification",
+        "Journaux réseau",
+        "Journaux des applications web"
+      ],
+      "indicateurs_recherche": [
+        "216.150.16.193",
+        "www.ledger-web.app"
+      ],
+      "niveau_confiance": "faible",
+      "limites": [
+        "Aucun lien direct entre le domaine www.ledger-web.app et le profil de Wavecome",
+        "Aucune preuve d'utilisation de services d'accès distant par Wavecome",
+        "Les étiquettes mptcp et pqc ne sont pas explicitement liées aux technologies de Wavecome",
+        "Le secteur de télécommunications n'est pas directement ciblé par cette publication"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 2,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 8,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien indirect ou correspondance partielle avec le profil de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": []
+  },
+  {
+    "publication_id": "INT-OSINT-20261227-001",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2026-12-31T12:06:50.026293+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "faible",
+      "resume_analyse": "La publication CTI indique que plus de 50 entreprises chinoises de paiement ont été ciblées par des attaques AI exploitant des systèmes ERP et de bureau pour manipuler des transferts et voler des millions de yuans. L'entreprise 'Industrial' opère dans le secteur de la production de pièces automobiles en Afrique (MA, BF, BJ) et utilise des technologies comme ERP, SCADA, et VPN SSL. Aucun lien direct avec l'entreprise ou son environnement n'est établi.",
+      "faits_observes": [
+        "AI-driven attacks hit over 50 Chinese payment firms",
+        "Exploiting ERP and office systems to manipulate transfers and steal millions of yuan",
+        "Financial news outlet Caixin reported the attacks on December 26",
+        "The latest [...]"
+      ],
+      "hypothese": "Il serait pertinent de rechercher si des attaques AI exploitant des systèmes ERP ou des connexions VPN pourraient avoir ciblé des entreprises similaires à l'entreprise 'Industrial' en raison de l'utilisation commune de technologies comme ERP et VPN SSL, mais aucun compromis n'est établi.",
+      "techniques_mitre": [
+        {
+          "id": "T1021",
+          "nom": "Remote Services",
+          "justification": "La publication mentionne l'exploitation de systèmes ERP et de bureau pour manipuler des transferts, ce qui pourrait impliquer l'utilisation de services distants pour accéder à d'autres systèmes."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour détecter des connexions anormales via des systèmes ERP",
+        "Analyse des connexions VPN pour identifier des accès distants non autorisés",
+        "Examen des journaux réseau pour repérer des tentatives d'exploitation de systèmes ERP"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification des systèmes ERP",
+        "Journaux de connexions VPN",
+        "Journaux réseau"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "faible",
+      "limites": [
+        "Aucun lien géographique ou sectoriel direct entre les entreprises chinoises ciblées et l'entreprise 'Industrial' en Afrique",
+        "Aucun indicateur spécifique (IP, URL, etc.) n'est mentionné dans la publication CTI",
+        "L'entreprise 'Industrial' utilise des technologies similaires (ERP) mais la publication ne précise pas de compromission de ces systèmes",
+        "La publication ne fournit pas d'informations sur les fournisseurs ou les infrastructures spécifiques de l'entreprise 'Industrial'"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 1
+      },
+      "total": 6,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact limité sur l'entreprise."
+      }
+    },
+    "alertes": [
+      "désaccord : règles 3/3, IA faible"
+    ]
+  },
+  {
+    "publication_id": "INT-OSINT-20261225-033",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2026-12-31T15:07:25.056633+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "faible",
+      "resume_analyse": "La publication CTI de Google Threat Intelligence indique que UNC6671, une entité active dans le domaine de l'extorsion par vishing (appel de voix frauduleux), cible les environnements financiers et les environnements cloud d'entreprise. Cette menace a été observée en continu malgré l'annonce de retrait de la marque BlackFile en mai 2026. Le profil de l'entreprise 'Industrial' appartient au secteur de la production de pièces automobiles, avec des technologies comme SCADA, ERP, et VPN SSL. Cependant, la menace décrite ne correspond pas directement au secteur ou aux technologies spécifiques de l'entreprise, ni à ses fournisseurs ou systèmes critiques.",
+      "faits_observes": [
+        "Google Threat Intelligence Group (GTIG) continue de suivre UNC6671 en activité de compromission menant à l'extorsion de données",
+        "UNC6671 a été observé en activité malgré l'annonce de retrait de la marque BlackFile en mai 2026",
+        "La menace cible les environnements financiers et les environnements cloud d'entreprise",
+        "L'entité est décrite comme effectuant des compromises menant à l'extorsion de données"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des activités de phishing ciblant les identifiants VPN potentiellement compromis ou revendus, en particulier dans le contexte des environnements SCADA et ERP de l'entreprise, en raison de la mention de vishing dans la menace et des technologies similaires utilisées par l'entreprise.",
+      "techniques_mitre": [
+        {
+          "id": "T1566",
+          "nom": "Phishing",
+          "justification": "La publication mentionne explicitement que UNC6671 utilise des techniques de vishing (appel de voix frauduleux) pour l'extorsion, ce qui correspond à la technique MITRE T1566 (Phishing). L'entreprise utilise des systèmes de VPN et des applications SCADA, ce qui pourrait être ciblé par des attaques de phishing."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour détecter des tentatives de connexion à des comptes VPN",
+        "Analyse des connexions VPN pour identifier des accès inhabituels ou des connexions externes",
+        "Examen des journaux réseau pour repérer des activités de phishing ou des tentatives de compromission de comptes",
+        "Vérification des événements de sécurité liés aux systèmes SCADA et ERP pour détecter des accès non autorisés"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification des systèmes VPN",
+        "Journaux réseau des systèmes SCADA",
+        "Journaux des applications ERP"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "faible",
+      "limites": [
+        "Aucun indicateur spécifique (IP, URL, email, etc.) n'est fourni dans la publication CTI",
+        "La menace décrite cible les environnements financiers et cloud d'entreprise, mais l'entreprise 'Industrial' est dans le secteur de la production automobile, ce qui ne correspond pas directement",
+        "Il n'y a pas de lien explicite avec les fournisseurs ou les technologies spécifiques de l'entreprise (ScadaManager, PreMat, etc.)",
+        "La publication ne fournit pas d'informations sur les comptes ou systèmes spécifiques de l'entreprise"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 1
+      },
+      "total": 6,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact limité sur l'entreprise."
+      }
+    },
+    "alertes": [
+      "désaccord : règles 3/3, IA faible"
+    ]
+  },
+  {
+    "publication_id": "INT-OSINT-20261225-006",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2026-12-31T15:15:47.177529+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "faible",
+      "resume_analyse": "La publication CTI de Unit 42 Palo Alto décrit Neural Override, un RAT Python utilisant l'IA pour planifier des attaques ciblant les systèmes SCADA via Telegram. L'entreprise industrielle en production de pièces automobiles (pays : MA, BF, BJ) utilise des technologies SCADA, ERP, Ubuntu et OpenPLC, ce qui crée une correspondance sectorielle et technologique. Cependant, la publication ne fournit aucun lien direct avec l'entreprise spécifique ou ses infrastructures.",
+      "faits_observes": [
+        "Publication de Unit 42 Palo Alto : Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+        "Neural Override est un RAT Python utilisant l'IA pour planifier des attaques",
+        "Cible les systèmes SCADA",
+        "Utilise Telegram pour la communication",
+        "Pouvant exécuter des ransomware, DDoS, theft de credentials et SCADA commands",
+        "Source : https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des connexions réseau inhabituelles via Telegram ou des activités de commande et contrôle (C2) sur les systèmes SCADA de l'entreprise, en particulier en lien avec les fournisseurs ScadaManager et PreMat, compte tenu de l'utilisation des technologies SCADA et OpenPLC.",
+      "techniques_mitre": [
+        {
+          "id": "T1021",
+          "nom": "Remote Services",
+          "justification": "La publication mentionne l'utilisation de Telegram pour la communication du RAT, ce qui implique des services distants pour accéder aux systèmes SCADA."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des connexions réseau via Telegram",
+        "Analyse des connexions VPN pour des activités inhabituelles liées aux fournisseurs ScadaManager et PreMat",
+        "Recherche d'événements de sécurité sur les systèmes SCADA utilisant OpenPLC",
+        "Analyse des journaux réseau pour des communications avec des adresses IP ou domaines associés à Telegram"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification",
+        "Journaux réseau",
+        "Journaux des applications SCADA",
+        "Événements de sécurité"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucun lien direct avec l'entreprise spécifique ou ses infrastructures",
+        "Aucun indicateur technique ou IP explicite dans la publication",
+        "Pas de preuve de compromission des comptes ou des systèmes SCADA",
+        "La publication ne précise pas les mécanismes d'attaque spécifiques à l'entreprise"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 1
+      },
+      "total": 6,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact limité sur l'entreprise."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : ['Telegram']",
+      "désaccord : règles 3/3, IA faible"
+    ]
+  },
+  {
+    "publication_id": "INT-INST-20261225-002",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2026-12-31T15:25:10.913172+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CISA mentionne une vulnérabilité critique (CVE-2026-147536) dans Crebri Technologies ERP, affectant toutes les versions de l'ERP. Cette vulnérabilité permet un accès non authentifié aux comptes utilisateurs. L'entreprise concernée (secteur industriel, production de pièces automobiles) utilise un ERP, ce qui établit une correspondance technologique. Cependant, la vulnérabilité n'est pas spécifique à la région ou au pays de l'entreprise (MA, BF, BJ) et ne mentionne pas de fournisseurs ou de configurations spécifiques.",
+      "faits_observes": [
+        "Publication de CISA Cybersecurity Advisories : Crebri Technologies ERP",
+        "Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts",
+        "The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536)",
+        "CVSS Vendor Equipment v3 9.8",
+        "Crebri Technologies ERP 1 Vulnerability",
+        "Weak Password Recovery Mechanism for Forgotten Password",
+        "Critical Infrastructure Sectors: Critical Manufacturing",
+        "Countri"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'accès non authentifiées à l'ERP de gestion des stocks de l'entreprise, en particulier en lien avec les identifiants VPN potentiellement compromis ou revendus, en raison de la vulnérabilité de récupération de mot de passe faible.",
+      "techniques_mitre": [
+        {
+          "id": "T1078",
+          "nom": "Valid Accounts",
+          "justification": "La vulnérabilité permet un accès non authentifié aux comptes utilisateurs, ce qui pourrait conduire à l'utilisation de comptes valides pour accéder à l'ERP."
+        },
+        {
+          "id": "T1133",
+          "nom": "External Remote Services",
+          "justification": "L'entreprise utilise un portail VPN, et la vulnérabilité pourrait permettre l'accès distant non authentifié via ce service."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des tentatives d'accès non authentifiées à l'ERP",
+        "Analyse des connexions VPN pour des accès suspects depuis des adresses IP non autorisées",
+        "Examen des journaux réseau pour des connexions externes liées à l'ERP de gestion des stocks"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification de l'ERP",
+        "Journaux de connexion VPN",
+        "Journaux réseau"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucune preuve directe de compromission de l'entreprise",
+        "La vulnérabilité n'est pas spécifique aux pays ou fournisseurs de l'entreprise",
+        "Aucun indicateur de compromission explicite dans la publication (pas d'IP, URL, etc.)"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 1
+      },
+      "total": 6,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact limité sur l'entreprise."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : ['CVE-2026-147536']"
+    ]
+  },
+  {
+    "publication_id": "INT-OSINT-20261229-002",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2026-12-31T15:34:08.636294+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "faible",
+      "resume_analyse": "La publication CTI décrit un scénario où un attaquant utilise un système d'IA pour automatiser une campagne d'attaque, commençant par identifier un gateway VPN exposé, essayer une exploitation, et s'insérer dans le réseau en 20 minutes sans intervention humaine. L'entreprise industrielle spécialisée dans la production de pièces automobiles utilise des technologies comme des VPN SSL, SCADA, et des systèmes ERP, ce qui suggère une possible exposition à des services réseau exposés. Cependant, la publication ne fournit aucune preuve directe de ciblage ou d'activité sur l'entreprise spécifique.",
+      "faits_observes": [
+        "Un attaquant utilise un système d'IA pour automatiser une campagne d'attaque",
+        "L'IA identifie un gateway VPN exposé",
+        "L'IA essaie une exploitation, échoue, puis réécrit et réessaie",
+        "L'IA s'insère dans le réseau en 20 minutes sans intervention humaine",
+        "Les défenseurs utilisent de l'IA pour des tâches spécifiques comme résumer des advisories ou écrire des détections"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des connexions VPN exposées ou des tentatives d'exploitation automatisées sur les systèmes SCADA et ERP de l'entreprise, en particulier en lien avec les fournisseurs ScadaManager et PreMat, compte tenu de l'utilisation de technologies comme le VPN SSL et les systèmes SCADA.",
+      "techniques_mitre": [
+        {
+          "id": "T1133",
+          "nom": "External Remote Services",
+          "justification": "La publication mentionne l'identification d'un gateway VPN exposé, ce qui pourrait correspondre à l'utilisation de services d'accès distant exposés (T1133) dans le contexte des infrastructures de l'entreprise utilisant des VPN SSL."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des connexions VPN récentes",
+        "Analyse des connexions réseau pour des tentatives d'exploitation automatisées",
+        "Recherche d'événements inhabituels sur les systèmes SCADA et ERP",
+        "Vérification des logs des fournisseurs ScadaManager et PreMat pour des activités suspectes"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification des systèmes SCADA",
+        "Journaux réseau des connexions VPN",
+        "Journaux des applications ERP"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "faible",
+      "limites": [
+        "Aucun indicateur spécifique (IP, URL, etc.) n'est mentionné dans la publication CTI",
+        "La publication ne fournit pas de preuve directe de ciblage ou d'activité sur l'entreprise",
+        "L'hypothèse repose sur une correspondance technologique générale (VPN exposé) sans preuve d'exploitation réelle",
+        "Aucune technologie ou fournisseur spécifique n'est ciblé dans la publication"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 2,
+        "fiabilite": 2,
+        "criticite": 1
+      },
+      "total": 4,
+      "score_max": 27,
+      "priority": "faible",
+      "priority_description": "Menace peu pertinente ou impact limité.",
+      "explanations": {
+        "pertinence": "Lien indirect ou correspondance partielle avec le profil de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact limité sur l'entreprise."
+      }
+    },
+    "alertes": []
+  },
+  {
+    "publication_id": "INT-INST-20261227-002",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2026-12-31T15:43:36.978210+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CISA (INT-INST-20261227-002) identifie une vulnérabilité dans le logiciel Siemens debsbom concernant une vérification incorrecte de la somme de contrôle lors du téléchargement de fichiers source. Cette vulnérabilité pourrait permettre à un attaquant d'introduire des fichiers modifiés sans détection, compromettant l'intégrité des packages source. L'entreprise 'Industrial' opère dans le secteur de la production de pièces automobiles, utilise des technologies comme SCADA, Ubuntu et OpenPLC, et est active dans les pays MA, BF, BJ. La vulnérabilité concerne un logiciel (debsbom) utilisé dans le contexte industriel, ce qui établit une correspondance sectorielle et technologique avec l'entreprise, mais sans lien direct avec ses infrastructures spécifiques.",
+      "faits_observes": [
+        "Publication de CISA Cybersecurity Advisories : Siemens debsbom",
+        "Vulnérabilité d'improper checksum verification dans la fonctionnalité de téléchargement",
+        "Risque d'introduction de fichiers modifiés sans détection",
+        "Compromission potentielle de l'intégrité des packages source",
+        "Siemens a publié une nouvelle version pour debsbom",
+        "Recommandation d'update à la dernière version"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'exploitation de la vulnérabilité debsbom dans les systèmes industriels de l'entreprise, en particulier sur les environnements SCADA et les applications de gestion de stock utilisant Ubuntu ou OpenPLC, en vérifiant les connexions réseau et les fichiers source modifiés.",
+      "techniques_mitre": [
+        {
+          "id": "T1021",
+          "nom": "Remote Services",
+          "justification": "La vulnérabilité debsbom permet d'exploiter des services de téléchargement distants, ce qui pourrait conduire à l'utilisation de services distants pour accéder à des systèmes industriels."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des connexions réseau pour détecter des accès distants vers des serveurs de debsbom",
+        "Analyse des journaux d'authentification pour identifier des tentatives de téléchargement de fichiers source modifiés",
+        "Recherche d'activités inhabituelles sur les systèmes SCADA et les applications de gestion de stock utilisant Ubuntu ou OpenPLC",
+        "Vérification des fichiers source modifiés dans les environnements de production"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification",
+        "Journaux réseau",
+        "Journaux des applications SCADA",
+        "Journaux des systèmes Ubuntu"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucun indicateur spécifique (IP, URL, etc.) n'est fourni dans la publication",
+        "Aucune preuve directe de compromission des systèmes industriels de l'entreprise",
+        "La vulnérabilité debsbom n'est pas explicitement liée aux technologies spécifiques de l'entreprise (SCADA, Ubuntu, OpenPLC)",
+        "Pas de données sur les fournisseurs ou les versions exactes de debsbom utilisées par l'entreprise"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 2,
+        "fiabilite": 2,
+        "criticite": 1
+      },
+      "total": 4,
+      "score_max": 27,
+      "priority": "faible",
+      "priority_description": "Menace peu pertinente ou impact limité.",
+      "explanations": {
+        "pertinence": "Lien indirect ou correspondance partielle avec le profil de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact limité sur l'entreprise."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : ['Siemens debsbom']"
+    ]
+  },
+  {
+    "publication_id": "INT-INST-20261227-001",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2026-12-31T15:52:39.268569+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "faible",
+      "resume_analyse": "La publication CISA mentionne une vulnérabilité critique dans la bibliothèque de décompression Brotli (Node2Shell/Brotli2Shell) affectant des composants comme Node.js et Microsoft .NET. Schneider Electric est concerné, mais la publication ne précise pas de compromission directe. L'entreprise 'Industrial' opère dans le secteur automobile avec des technologies comme SCADA, Ubuntu et OpenPLC, ce qui présente une corrélation sectorielle mais pas de lien direct avec la vulnérabilité décrite.",
+      "faits_observes": [
+        "Publication de CISA Cybersecurity Advisories : Schneider Electric Google Brotli Decoder",
+        "Vulnérabilité critique nommée Node2Shell, Brotli2Shell, HTTP2Shell, ou Broccoli2Shell",
+        "Impact sur des composants tiers comme Node.js et Microsoft .NET",
+        "Schneider Electric est affecté par la vulnérabilité",
+        "La vulnérabilité pourrait permettre un accès non autorisé"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'accès non autorisées via des services distants ou des comptes valides exploités dans les environnements SCADA et ERP de l'entreprise, en particulier en lien avec les fournisseurs ScadaManager et PreMat.",
+      "techniques_mitre": [
+        {
+          "id": "T1021",
+          "nom": "Remote Services",
+          "justification": "La vulnérabilité permet un accès non autorisé via des services distants (Node.js et .NET), ce qui pourrait être exploité pour accéder aux systèmes SCADA et ERP de l'entreprise."
+        },
+        {
+          "id": "T1078",
+          "nom": "Valid Accounts",
+          "justification": "L'exploitation de la vulnérabilité pourrait permettre l'utilisation de comptes valides pour accéder aux systèmes industriels, en particulier si des identifiants sont partagés avec des fournisseurs comme ScadaManager."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des connexions VPN pour détecter des accès non autorisés",
+        "Analyse des journaux d'authentification pour identifier des tentatives de connexion non autorisées",
+        "Recherche d'activités inhabituelles sur les systèmes SCADA et ERP",
+        "Vérification des connexions avec les fournisseurs ScadaManager et PreMat"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification",
+        "Journaux réseau",
+        "Journaux des applications SCADA et ERP"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "faible",
+      "limites": [
+        "Aucune preuve directe de compromission de l'entreprise",
+        "La publication ne précise pas les détails techniques de l'exploitation",
+        "Aucun indicateur spécifique (IP, URL, etc.) n'est fourni dans la publication",
+        "L'impact exact sur les technologies de l'entreprise (SCADA, Ubuntu) n'est pas explicitement confirmé"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 2,
+        "fiabilite": 2,
+        "criticite": 1
+      },
+      "total": 4,
+      "score_max": 27,
+      "priority": "faible",
+      "priority_description": "Menace peu pertinente ou impact limité.",
+      "explanations": {
+        "pertinence": "Lien indirect ou correspondance partielle avec le profil de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact limité sur l'entreprise."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : ['Schneider Electric Google Brotli Decoder']"
+    ]
+  },
+  {
+    "publication_id": "INT-OSINT-20261225-033",
+    "entreprise": "Wavecome",
+    "modele": "qwen3:4b",
+    "date_analyse": "2026-12-31T16:02:03.379259+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "faible",
+      "resume_analyse": "La publication CTI de Google Threat Intelligence (GTIG) indique que l'actif UNC6671, qui a été censé avoir été désactivé en mai 2026, continue d'effectuer des compromissions menant à des extorsions de données. Cette menace cible spécifiquement les services financiers et les environnements cloud d'entreprise. Le profil de Wavecome, entreprise de télécommunications fournissant des réseaux mobiles en Mauritanie (MA), Burkina Faso (BF) et Congo (CD), n'est pas directement lié à la cible sectorielle ou géographique de la menace décrite. Aucun lien concret avec les technologies, fournisseurs ou scénarios prioritaires de Wavecome n'est établi dans la publication.",
+      "faits_observes": [
+        "Google Threat Intelligence Group (GTIG) continue de suivre UNC6671",
+        "UNC6671 effectue des compromissions menant à des extorsions de données",
+        "L'actif UNC6671 a été censé avoir été désactivé en mai 2026",
+        "La menace cible les services financiers et les environnements cloud d'entreprise"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives de phishing ciblant les employés de Wavecome, en particulier via des messages frauduleux (T1566) pour obtenir des identifiants de comptes, en raison de la cible sectorielle des services financiers et des environnements cloud d'entreprise décrits dans la publication, bien que ce scénario reste hypothétique et non confirmé.",
+      "techniques_mitre": [
+        {
+          "id": "T1566",
+          "nom": "Phishing",
+          "justification": "La publication mentionne que UNC6671 utilise des techniques de vishing (appel vocal frauduleux) pour extorser des données financières et des environnements cloud, ce qui correspond à la définition de T1566 (Phishing) en termes de messages frauduleux pour compromettre des cibles."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des tentatives de connexion avec des identifiants de comptes de test",
+        "Analyse des connexions réseau pour détecter des tentatives de phishing via des appels vocaux (vishing)",
+        "Recherche d'activités inhabituelles sur les portails d'administration réseau de Wavecome"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification",
+        "Journaux réseau",
+        "Journaux des applications réseau"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "faible",
+      "limites": [
+        "Aucun indicateur spécifique (IP, URL, email, etc.) n'est fourni dans la publication CTI",
+        "Aucune correspondance géographique directe avec les pays de Wavecome (MA, BF, CD) n'est établie dans la publication",
+        "La menace décrite cible les services financiers et les environnements cloud d'entreprise, mais le profil de Wavecome ne mentionne pas de services financiers ou d'environnements cloud comme cibles spécifiques",
+        "Aucune preuve directe de compromission ou d'activité de phishing sur Wavecome n'est disponible dans la publication"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 2,
+        "fiabilite": 2,
+        "criticite": 1
+      },
+      "total": 4,
+      "score_max": 27,
+      "priority": "faible",
+      "priority_description": "Menace peu pertinente ou impact limité.",
+      "explanations": {
+        "pertinence": "Lien indirect ou correspondance partielle avec le profil de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact limité sur l'entreprise."
+      }
+    },
+    "alertes": []
+  },
+  {
+    "publication_id": "INT-INST-20261225-020",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2026-12-31T16:10:35.551162+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CISA mentionne une vulnérabilité critique CVE-2026-127148 affectant le CODESYS Control runtime utilisé dans les produits Schneider Electric (Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System). Cette vulnérabilité pourrait permettre un exécution de code distant non authentifiée. L'entreprise concernée (secteur automobile de production de pièces) utilise des technologies SCADA, OpenPLC et des systèmes de supervision industriels, ce qui correspond au secteur ciblé par la vulnérabilité. Cependant, aucun lien direct avec l'entreprise spécifique ou ses infrastructures n'est établi.",
+      "faits_observes": [
+        "Publication de CISA Cybersecurity Advisories : Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+        "Critical vulnerability CVE-2026-127148 part of the PLC2Shell research project",
+        "Affecting the CODESYS Control runtime",
+        "Affecting multiple Schneider Electric products",
+        "Risk of unauthenticated remote code execution",
+        "Potential disruption of normal system"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'exécution de code distant non authentifiées sur les systèmes SCADA et OpenPLC de l'entreprise, en particulier en lien avec les produits Schneider Electric mentionnés dans la vulnérabilité.",
+      "techniques_mitre": [
+        {
+          "id": "T1021",
+          "nom": "Remote Services",
+          "justification": "La vulnérabilité permet un exécution de code distant non authentifiée, ce qui pourrait impliquer l'utilisation de services distants pour accéder à des systèmes industriels."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des tentatives de connexion non authentifiées sur les systèmes SCADA",
+        "Analyse des connexions VPN pour des accès suspects vers des systèmes Schneider Electric",
+        "Examen des journaux réseau pour des connexions non authentifiées vers les systèmes OpenPLC",
+        "Recherche d'événements de sécurité liés à des exécutions de code distant non authentifiées"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification des systèmes SCADA",
+        "Journaux réseau des infrastructures OpenPLC",
+        "Journaux des applications SCADA de supervision"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucun lien direct avec les infrastructures spécifiques de l'entreprise",
+        "Aucune preuve d'exploitation de la vulnérabilité sur l'entreprise",
+        "Les fournisseurs et technologies mentionnés dans le profil ne sont pas explicitement liés à la vulnérabilité"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 2,
+        "fiabilite": 2,
+        "criticite": 1
+      },
+      "total": 4,
+      "score_max": 27,
+      "priority": "faible",
+      "priority_description": "Menace peu pertinente ou impact limité.",
+      "explanations": {
+        "pertinence": "Lien indirect ou correspondance partielle avec le profil de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact limité sur l'entreprise."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : ['CVE-2026-127148']"
+    ]
+  },
+  {
+    "publication_id": "INT-INST-20261225-019",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2026-12-31T16:19:46.349536+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CISA concerne des vulnérabilités dans le web server des dispositifs Siemens SIMATIC S7-1500, permettant aux attaquants d'effectuer des actions non autorisées via des sessions actives ou des attaques par cross-site request forgery. L'entreprise opère dans le secteur de la production de pièces automobiles avec des technologies SCADA et OpenPLC, ce qui présente un lien sectoriel et technologique avec la menace décrite.",
+      "faits_observes": [
+        "Publication de CISA Cybersecurity Advisories : Siemens SIMATIC S7 PLCs Web Server",
+        "SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server",
+        "Could allow remote attackers to retain unauthorized access through active sessions",
+        "Perform unintended PLC variable writes through cross-site request forgery",
+        "Successful exploitation could compromise confidentiality, integrity, and availability",
+        "Siemens has released new versions"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'accès non autorisées via des sessions actives ou des attaques par cross-site request forgery sur les dispositifs SCADA de l'entreprise, en particulier sur les systèmes OpenPLC ou les interfaces de supervision SCADA, compte tenu de la vulnérabilité des dispositifs Siemens SIMATIC S7-1500.",
+      "techniques_mitre": [
+        {
+          "id": "T1133",
+          "nom": "External Remote Services",
+          "justification": "La publication mentionne des vulnérabilités dans le web server permettant aux attaquants de maintenir l'accès via des sessions actives, ce qui pourrait indiquer l'utilisation de services d'accès distant exposés."
+        },
+        {
+          "id": "T1021",
+          "nom": "Remote Services",
+          "justification": "Les vulnérabilités permettant d'effectuer des écritures non autorisées sur les variables PLC via cross-site request forgery suggèrent l'utilisation de services distants pour accéder aux systèmes SCADA."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des connexions non autorisées via des sessions actives",
+        "Analyse des connexions VPN pour des tentatives d'accès à des systèmes SCADA",
+        "Examen des journaux réseau pour des requêtes cross-site request forgery",
+        "Vérification des événements de sécurité liés aux systèmes OpenPLC et SCADA"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification",
+        "Journaux réseau",
+        "Événements de sécurité SCADA",
+        "Journaux des applications SCADA"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucun indicateur spécifique (IP, URL, etc.) n'est fourni dans la publication",
+        "La vulnérabilité n'est pas directement liée aux technologies OpenPLC ou SCADA de l'entreprise",
+        "Il n'y a pas de preuve directe de compromission des systèmes de l'entreprise",
+        "Les scénarios prioritaires de l'entreprise ne sont pas explicitement confirmés par la publication"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 2,
+        "fiabilite": 2,
+        "criticite": 1
+      },
+      "total": 4,
+      "score_max": 27,
+      "priority": "faible",
+      "priority_description": "Menace peu pertinente ou impact limité.",
+      "explanations": {
+        "pertinence": "Lien indirect ou correspondance partielle avec le profil de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact limité sur l'entreprise."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : ['SIMATIC S7-1500']"
+    ]
+  },
+  {
+    "publication_id": "INT-INST-20261225-019",
+    "entreprise": "Wavecome",
+    "modele": "qwen3:4b",
+    "date_analyse": "2026-12-31T16:29:06.515176+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CISA (INT-INST-20261225-019) identifie des vulnérabilités dans le web server intégré des dispositifs Siemens SIMATIC S7-1500, pouvant permettre à des attaquants externes d'effectuer des actions comme la rétention d'accès non autorisé ou des écritures non intentionnelles de variables PLC via des attaques de forgery cross-site. L'entreprise Wavecome, opérant dans le secteur des télécommunications (fournisseur de réseau mobile) avec des technologies incluant Linux Ubuntu et des applications de gestion réseau, est exposée à ce risque en raison de la correspondance sectorielle (télécoms) et technologique (dispositifs industriels susceptibles d'être utilisés dans les infrastructures réseau). Cependant, aucun lien direct avec l'entreprise ou ses infrastructures n'est établi.",
+      "faits_observes": [
+        "Publication de CISA Cybersecurity Advisories : Siemens SIMATIC S7 PLCs Web Server",
+        "SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server",
+        "Could allow remote attackers to retain unauthorized access through active sessions",
+        "Perform unintended PLC variable writes through cross-site request forgery",
+        "Successful exploitation could compromise confidentiality, integrity, and availability",
+        "Siemens has released new versions"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'accès non autorisées via des sessions actives ou des attaques de forgery cross-site sur le web server des dispositifs Siemens SIMATIC S7-1500, en particulier dans les environnements de gestion réseau de Wavecome (portail d'administration réseau, applications mobiles), en raison de la vulnérabilité décrite dans la publication CISA.",
+      "techniques_mitre": [
+        {
+          "id": "T1133",
+          "nom": "External Remote Services",
+          "justification": "La publication mentionne des vulnérabilités dans le web server des dispositifs Siemens SIMATIC S7-1500 pouvant permettre à des attaquants externes d'effectuer des actions via des sessions actives, ce qui correspond à l'utilisation de services d'accès distant exposés (T1133)."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des connexions non autorisées via des sessions actives",
+        "Analyse des connexions réseau pour des tentatives de forgery cross-site sur le web server des dispositifs Siemens SIMATIC S7-1500",
+        "Examen des journaux des applications de gestion réseau (portail d'administration) pour des écritures non intentionnelles de variables PLC"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification",
+        "Journaux réseau",
+        "Journaux des applications de gestion réseau"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucun lien direct avec les infrastructures de Wavecome n'est établi dans la publication",
+        "Les vulnérabilités spécifiques à Siemens SIMATIC S7-1500 ne sont pas confirmées dans le profil technologique de l'entreprise",
+        "Aucun indicateur technique ou IP spécifique n'est fourni dans la publication pour vérification"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 2,
+        "fiabilite": 2,
+        "criticite": 1
+      },
+      "total": 4,
+      "score_max": 27,
+      "priority": "faible",
+      "priority_description": "Menace peu pertinente ou impact limité.",
+      "explanations": {
+        "pertinence": "Lien indirect ou correspondance partielle avec le profil de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact limité sur l'entreprise."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : ['Siemens SIMATIC S7-1500']"
+    ]
+  },
+  {
+    "publication_id": "INT-INST-20261225-018",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2026-12-31T17:05:18.827026+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CISA mentionne deux vulnérabilités de parsing de fichiers dans Siemens Tecnomatix Plant Simulation (SPP format) pouvant conduire à des exécutions arbitraires de code si un utilisateur ouvre un fichier malveillant. L'entreprise industrielle concernée (production de pièces automobiles) utilise des technologies SCADA, ERP et des systèmes de supervision industriels, ce qui correspond au secteur ciblé par la publication. Cependant, aucune preuve directe de compromission ou de ciblage spécifique à l'entreprise n'est fournie.",
+      "faits_observes": [
+        "Siemens Tecnomatix Plant Simulation contient deux vulnérabilités de parsing de fichiers",
+        "Les vulnérabilités peuvent être déclenchées lorsque l'application lit des fichiers au format SPP",
+        "Une exécution arbitraire de code est possible si un utilisateur ouvre un fichier malveillant",
+        "Siemens a publié des mises à jour pour les produits affectés",
+        "La publication provient de CISA Cybersecurity Advisories (ICS Advisory CSA-26-349-16)"
+      ],
+      "hypothese": "Il serait pertinent de rechercher si des fichiers SPP ont été ouverts par des utilisateurs finaux dans le contexte de l'interface SCADA de supervision, en particulier en lien avec les fournisseurs ScadaManager et PreMat, pour identifier des activités suspectes liées à la vulnérabilité décrite.",
+      "techniques_mitre": [
+        {
+          "id": "T1566",
+          "nom": "Phishing",
+          "justification": "La publication indique que des fichiers malveillants pourraient être ouverts par des utilisateurs finaux, ce qui pourrait impliquer des campagnes de phishing pour distribuer des fichiers SPP compromis."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des connexions réseau liées à l'interface SCADA de supervision",
+        "Analyse des journaux d'authentification pour détecter des tentatives d'ouverture de fichiers SPP",
+        "Recherche d'activités inhabituelles sur les systèmes SCADA et ERP",
+        "Vérification des fournisseurs ScadaManager et PreMat pour des signalements de vulnérabilités"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification des systèmes SCADA",
+        "Journaux réseau des applications de supervision",
+        "Journaux des fournisseurs ScadaManager et PreMat"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucune preuve directe de compromission ou d'activité malveillante dans le profil de l'entreprise",
+        "La publication ne spécifie pas de vulnérabilités spécifiques aux fournisseurs ScadaManager ou PreMat",
+        "Aucun indicateur technique ou réseau n'est explicitement mentionné dans la publication pour vérifier l'hypothèse",
+        "Le profil de l'entreprise ne fournit pas d'informations sur les versions exactes de Siemens Tecnomatix Plant Simulation utilisées"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 2,
+        "fiabilite": 2,
+        "criticite": 1
+      },
+      "total": 4,
+      "score_max": 27,
+      "priority": "faible",
+      "priority_description": "Menace peu pertinente ou impact limité.",
+      "explanations": {
+        "pertinence": "Lien indirect ou correspondance partielle avec le profil de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact limité sur l'entreprise."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : ['Format SPP']"
+    ]
+  },
+  {
+    "publication_id": "INT-INST-20261225-018",
+    "entreprise": "Wavecome",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-01T19:31:02.804108+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "faible",
+      "resume_analyse": "La publication CISA identifie une faille de sécurité dans Siemens Tecnomatix Plant Simulation concernant des vulnérabilités de parsing de fichiers (format SPP) pouvant conduire à des crashes ou à l'exécution arbitraire de code. L'entreprise Wavecome, opérant dans le secteur des télécommunications (fournisseur de réseau mobile) avec des technologies Linux Ubuntu, n'utilise pas d'automates Siemens Tecnomatix Plant Simulation selon son profil. Aucun lien direct avec ses infrastructures ou fournisseurs n'est établi.",
+      "faits_observes": [
+        "Publication de CISA Cybersecurity Advisories : Siemens Tecnomatix Plant Simulation",
+        "Deux vulnérabilités de parsing de fichiers (format SPP)",
+        "Risque de crash ou d'exécution arbitraire de code si un utilisateur ouvre un fichier malveillant",
+        "Siemens a publié des mises à jour pour les produits affectés",
+        "Recommandation d'actualisation aux versions les plus récentes"
+      ],
+      "hypothese": "Il serait pertinent de rechercher si des fichiers SPP malveillants ont été utilisés pour compromettre des systèmes de Wavecome, mais aucun lien direct avec ses infrastructures ou fournisseurs n'est établi.",
+      "techniques_mitre": [],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des tentatives d'accès à des fichiers SPP",
+        "Analyse des connexions réseau pour des communications avec des domaines suspects liés à Siemens Tecnomatix",
+        "Recherche d'activités inhabituelles sur les systèmes Linux Ubuntu utilisés par Wavecome"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification",
+        "Journaux réseau",
+        "Journaux des applications Linux Ubuntu"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "faible",
+      "limites": [
+        "Aucun indicateur spécifique (IP, URL, etc.) n'est fourni dans la publication CTI",
+        "Wavecome n'utilise pas d'automates Siemens Tecnomatix Plant Simulation selon son profil",
+        "Aucune technologie ou fournisseur lié à Siemens n'est mentionné dans le profil de l'entreprise",
+        "La publication ne fournit pas d'informations sur les fournisseurs ou les infrastructures spécifiques de Wavecome"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 2,
+        "fiabilite": 2,
+        "criticite": 1
+      },
+      "total": 4,
+      "score_max": 27,
+      "priority": "faible",
+      "priority_description": "Menace peu pertinente ou impact limité.",
+      "explanations": {
+        "pertinence": "Lien indirect ou correspondance partielle avec le profil de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact limité sur l'entreprise."
+      }
+    },
+    "alertes": []
+  },
+  {
+    "publication_id": "INT-HIST-20261230-079",
+    "entreprise": "Wavecome",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-01T19:58:11.600904+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CTI décrit une vulnérabilité critique (CVE-2026-121529) dans FortiClient (versions 7.2.0 à 7.4.7) permettant à un attaquant distant d'exécuter du code sans authentification via une page web malveillante. L'entreprise Wavecome, fournisseur de réseau mobile en Afrique (pays MA, BF, CD), utilise des technologies incluant des services mobiles, messagerie et Linux Ubuntu, ainsi que des applications comme le portail d'administration réseau. La vulnérabilité pourrait affecter ses systèmes si des employés utilisent FortiClient pour accéder à des ressources en ligne.",
+      "faits_observes": [
+        "Une vulnérabilité critique (CVE-2026-121529) dans FortiClient (versions 7.2.0 à 7.4.7) avec un score CVSS 9.1",
+        "Permet à un attaquant distant d'exécuter du code sans authentification via une page web malveillante",
+        "Versions concernées : FortiClient Windows et Mac 7.4.0 à 7.4.7, FortiClient Windows 7.2.0 à 7.2.14 (y compris les versions PAM)",
+        "Source : CIRT Cameroun — Alertes de sécurité"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'exécution de code via des pages web malveillantes sur les systèmes utilisant FortiClient version 7.2.0 à 7.4.7, en particulier pour les employés de Wavecome qui accèdent au portail d'administration réseau ou aux applications mobiles via des connexions VPN.",
+      "techniques_mitre": [
+        {
+          "id": "T1133",
+          "nom": "External Remote Services",
+          "justification": "La vulnérabilité permet à un attaquant distant d'exécuter du code via une page web malveillante, ce qui pourrait impliquer l'utilisation de services externes pour accéder à des systèmes sans authentification."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des connexions VPN utilisant FortiClient dans le portail d'administration réseau",
+        "Analyse des journaux d'authentification pour des tentatives d'exécution de code sans authentification",
+        "Recherche d'activités inhabituelles sur les applications mobiles et le portail d'administration réseau"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification des systèmes utilisant FortiClient",
+        "Journaux réseau pour les connexions VPN",
+        "Journaux des applications mobiles et portail d'administration réseau"
+      ],
+      "indicateurs_recherche": [
+        "CVE-2026-121529"
+      ],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucune preuve directe que Wavecome utilise FortiClient ou que des employés accèdent à des pages web malveillantes",
+        "Pas de données sur les versions exactes de FortiClient utilisées par Wavecome",
+        "Aucune information sur les scénarios de phishing ou d'attaques ciblant spécifiquement les employés de Wavecome"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 3
+      },
+      "total": 18,
+      "score_max": 27,
+      "priority": "elevee",
+      "priority_description": "Menace nécessitant une analyse prioritaire.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact majeur sur les activités ou les actifs critiques."
+      }
+    },
+    "alertes": []
+  },
+  {
+    "publication_id": "INT-HIST-20261230-071",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-01T20:07:41.774108+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "faible",
+      "resume_analyse": "La publication CTI décrit une vulnérabilité critique dans NGINX (CVE-2026-123007) permettant à un attaquant non authentifié d'exécuter du code à distance via HTTP/2. L'entreprise industrielle en production de pièces automobiles utilise des technologies comme SCADA, ERP, Ubuntu et OpenPLC, mais n'utilise pas NGINX comme serveur web ou proxy inverse. Aucun lien direct avec les technologies ou infrastructures de l'entreprise n'est établi.",
+      "faits_observes": [
+        "NGINX : vulnérabilité critique vieille de dix ans dans HTTP/2",
+        "Cinq vulnérabilités critiques ont été corrigées dans NGINX",
+        "La vulnérabilité la plus grave, CVE-2026-123007, surnommée « nginx2root » (score CVSS 9.2)",
+        "Elle permet à un attaquant non authentifié d'exécuter du code à distance sur tout serveur NGINX dont HTTP/2 est activé",
+        "Elle est active dans la plupart des sites HTTPS"
+      ],
+      "hypothese": "Il serait pertinent de rechercher si des systèmes SCADA ou ERP utilisant des serveurs web HTTPS avec HTTP/2 sont exposés à cette vulnérabilité, en particulier si des fournisseurs comme ScadaManager ou PreMat utilisent des infrastructures NGINX.",
+      "techniques_mitre": [
+        {
+          "id": "T1021",
+          "nom": "Remote Services",
+          "justification": "La vulnérabilité permet l'exécution de code à distance via HTTP/2, ce qui pourrait impliquer l'utilisation de services distants pour accéder à des systèmes SCADA ou ERP."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des connexions HTTP/2",
+        "Analyse des connexions VPN pour des accès distants",
+        "Recherche d'activités inhabituelles sur les systèmes SCADA et ERP",
+        "Vérification des configurations des serveurs web HTTPS utilisant HTTP/2"
+      ],
+      "sources_journaux": [
+        "Journaux des applications SCADA",
+        "Journaux réseau des systèmes ERP",
+        "Journaux d'authentification des serveurs web"
+      ],
+      "indicateurs_recherche": [
+        "CVE-2026-123007"
+      ],
+      "niveau_confiance": "faible",
+      "limites": [
+        "L'entreprise n'utilise pas explicitement NGINX dans son profil",
+        "Aucune technologie ou fournisseur ne mentionne NGINX ou HTTP/2",
+        "Aucun indicateur spécifique pour les systèmes SCADA ou ERP n'est fourni dans la publication",
+        "La vulnérabilité nécessite HTTP/2 activé, mais l'entreprise utilise des technologies comme SCADA et OpenPLC sans précision sur les serveurs web"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 3
+      },
+      "total": 18,
+      "score_max": 27,
+      "priority": "elevee",
+      "priority_description": "Menace nécessitant une analyse prioritaire.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact majeur sur les activités ou les actifs critiques."
+      }
+    },
+    "alertes": [
+      "désaccord : règles 3/3, IA faible"
+    ]
+  },
+  {
+    "publication_id": "INT-HIST-20261230-070",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-01T20:17:31.198520+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CTI indique une vulnérabilité critique de 10 ans dans le module HTTP/2 de NGINX (CVE-2026-123007), permettant à un attaquant non authentifié d'exécuter du code distant sur les serveurs NGINX avec HTTP/2 activé. L'entreprise industrielle en production de pièces automobiles utilise des technologies incluant des systèmes SCADA, un ERP, et des connexions VPN SSL. La vulnérabilité concerne les serveurs web et reverse proxy, ce qui pourrait affecter les interfaces SCADA de supervision et le portail VPN de l'entreprise, mais aucun lien direct avec ses infrastructures n'est établi.",
+      "faits_observes": [
+        "NGINX: vulnérabilité critique de 10 ans dans HTTP/2",
+        "CVE-2026-123007 (nommé 'nginx2root') avec CVSS 9.2",
+        "Permet à un attaquant non authentifié d'exécuter du code distant sur NGINX avec HTTP/2 activé",
+        "Le module HTTP/2 est activé pour la plupart des sites HTTPS",
+        "Une preuve de concept est déjà publique"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des connexions non authentifiées à des serveurs NGINX avec HTTP/2 activé, notamment pour les interfaces SCADA de supervision et le portail VPN, en raison de la vulnérabilité CVE-2026-123007 qui pourrait permettre une exécution de code distant.",
+      "techniques_mitre": [
+        {
+          "id": "T1021",
+          "nom": "Remote Services",
+          "justification": "La vulnérabilité permet l'exécution de code distant via HTTP/2, ce qui pourrait impliquer l'utilisation de services distants pour accéder à des systèmes industriels."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des connexions VPN pour détecter des accès non authentifiés",
+        "Analyse des journaux d'authentification des systèmes SCADA pour des connexions inhabituelles",
+        "Recherche d'activités réseau liées à des serveurs NGINX avec HTTP/2 activé",
+        "Vérification des journaux des applications SCADA pour des signes d'exécution de code distant"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification des systèmes SCADA",
+        "Journaux réseau des serveurs NGINX",
+        "Journaux des applications SCADA"
+      ],
+      "indicateurs_recherche": [
+        "CVE-2026-123007"
+      ],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucune preuve directe de vulnérabilité dans les infrastructures de l'entreprise",
+        "Aucun indicateur spécifique pour les systèmes SCADA ou le portail VPN",
+        "La vulnérabilité n'est pas explicitement activée sur les serveurs de l'entreprise"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 3
+      },
+      "total": 18,
+      "score_max": 27,
+      "priority": "elevee",
+      "priority_description": "Menace nécessitant une analyse prioritaire.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact majeur sur les activités ou les actifs critiques."
+      }
+    },
+    "alertes": []
+  },
+  {
+    "publication_id": "INT-HIST-20261230-116",
+    "entreprise": "Wavecome",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-01T20:26:31.693320+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CTI indique une vulnérabilité affectant Microsoft Exchange Server permettant à un acteur malveillant d'élever ses privilèges sur le système. L'entreprise Wavecome, opérant dans le secteur des télécommunications (fournisseur de réseau mobile) avec des technologies incluant la messagerie, présente un lien sectoriel et technologique avec la vulnérabilité décrite. Cependant, aucune preuve directe de ciblage ou d'impact sur l'entreprise n'est fournie.",
+      "faits_observes": [
+        "Une vulnérabilité affectant Microsoft Exchange Server permettrait à un acteur malveillant d'élever ses privilèges sur le système affecté",
+        "Microsoft Exchange Server est une solution de messagerie électronique et de collaboration développée par Microsoft, largement déployée dans les environnements d'entreprise pour la gestion des courriels, calendriers et contacts"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'élever des privilèges sur des systèmes Microsoft Exchange Server dans l'environnement réseau de Wavecome, en particulier en lien avec des accès suspects aux données clients ou des tentatives de SIM swap simulée, conformément aux scénarios prioritaires de l'entreprise.",
+      "techniques_mitre": [
+        {
+          "id": "T1078",
+          "nom": "Valid Accounts",
+          "justification": "La vulnérabilité décrite permet d'élever des privilèges sur le système, ce qui pourrait impliquer l'utilisation de comptes valides pour accéder à des ressources protégées."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour détecter des tentatives d'élever des privilèges sur Microsoft Exchange Server",
+        "Analyse des connexions réseau pour identifier des activités inhabituelles liées aux systèmes de messagerie",
+        "Recherche d'événements de sécurité associés à des accès suspects aux données clients ou à des tentatives de SIM swap simulée"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification",
+        "Journaux réseau",
+        "Événements de sécurité"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucun indicateur spécifique (IP, URL, email, etc.) n'est fourni dans la publication CTI",
+        "Aucune preuve directe de ciblage ou d'impact sur Wavecome n'est disponible",
+        "La vulnérabilité décrite ne spécifie pas de mécanisme d'exploitation ou de compromission directe de l'entreprise"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 12,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": []
+  },
+  {
+    "publication_id": "INT-HIST-20261230-115",
+    "entreprise": "Wavecome",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-01T20:35:19.429748+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "faible",
+      "resume_analyse": "La publication CTI décrit une vulnérabilité affectant Zimbra Collaboration permettant à un acteur malveillant non authentifié d'exécuter des commandes arbitraires à distance. L'entreprise Wavecome, fournisseur de réseau mobile en Afrique (MA, BF, CD), utilise des technologies comme Linux Ubuntu et des applications de messagerie. Cependant, la publication ne mentionne pas explicitement Zimbra Collaboration dans le profil de l'entreprise ni aucun lien direct avec ses infrastructures ou fournisseurs.",
+      "faits_observes": [
+        "Exécution de code à distance affectant Zimbra Collaboration",
+        "Une vulnérabilité permettrait à un acteur malveillant non authentifié d'exécuter des commandes arbitraires à distance",
+        "cPanel & WHM est une plateforme de gestion d'hébergement web",
+        "Zimbra Collaboration est une solution (texte incomplet)"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'exécution de code à distance via des vulnérabilités Zimbra Collaboration sur les infrastructures de Wavecome, en particulier sur les systèmes de messagerie ou les serveurs hébergés via cPanel & WHM.",
+      "techniques_mitre": [
+        {
+          "id": "T1021",
+          "nom": "Remote Services",
+          "justification": "La vulnérabilité décrite permet d'exécuter des commandes arbitraires à distance, ce qui correspond à l'utilisation de services distants pour accéder à d'autres systèmes (T1021)."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des connexions suspectes sur les serveurs Zimbra Collaboration",
+        "Analyse des connexions réseau pour des tentatives d'exécution de code à distance",
+        "Recherche d'activités inhabituelles sur les systèmes de messagerie de Wavecome"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification des serveurs Zimbra Collaboration",
+        "Journaux réseau pour les connexions suspectes",
+        "Journaux des applications de messagerie"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "faible",
+      "limites": [
+        "La publication ne précise pas si Wavecome utilise Zimbra Collaboration ou cPanel & WHM",
+        "Aucun indicateur spécifique (IP, URL, etc.) n'est fourni dans la publication",
+        "Aucune preuve directe de compromission ou d'activité malveillante sur l'entreprise"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 12,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : ['Zimbra Collaboration']",
+      "désaccord : règles 3/3, IA faible"
+    ]
+  },
+  {
+    "publication_id": "INT-HIST-20261230-114",
+    "entreprise": "Wavecome",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-01T20:46:03.902295+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CTI identifie des vulnérabilités dans Plesk permettant à un acteur malveillant authentifié d'accéder non autorisé aux bases de données, de lire des fichiers arbitraires et d'élever ses privilèges jusqu'au niveau root. L'entreprise Wavecome, opérant dans le secteur des télécommunications (fournisseur de réseau mobile) avec des technologies incluant Linux Ubuntu et un portail d'administration réseau, présente un lien sectoriel et technologique avec la publication, car Plesk est un panneau de contrôle couramment utilisé pour l'administration de serveurs web. Cependant, aucun ciblage direct ou compromission n'est établi.",
+      "faits_observes": [
+        "Multiples vulnérabilités dans Plesk",
+        "Permettant à un acteur malveillant authentifié d'accéder de manière non autorisée aux bases de données",
+        "Lecture de fichiers arbitraires sur le serveur",
+        "Élevation des privilèges jusqu'au niveau root",
+        "Plesk est un panneau de contrôle d'hébergement largement utilisé pour l'administration de serveurs web"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des accès non autorisés au portail d'administration réseau de Wavecome via des vulnérabilités dans Plesk, en particulier des tentatives d'élevation de privilèges ou de lecture de fichiers arbitraires, compte tenu de l'utilisation de Linux Ubuntu et du portail d'administration réseau par l'entreprise.",
+      "techniques_mitre": [
+        {
+          "id": "T1078",
+          "nom": "Valid Accounts",
+          "justification": "La publication mentionne que des vulnérabilités permettent à un acteur malveillant authentifié d'accéder non autorisé, ce qui suggère l'utilisation de comptes valides pour accéder à des systèmes."
+        },
+        {
+          "id": "T1133",
+          "nom": "External Remote Services",
+          "justification": "Les vulnérabilités permettent de lire des fichiers arbitraires et d'élever des privilèges, ce qui pourrait impliquer l'utilisation de services d'accès distant exposés."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des accès non autorisés au portail d'administration réseau",
+        "Analyse des connexions réseau pour des tentatives d'élevation de privilèges ou de lecture de fichiers arbitraires",
+        "Recherche d'activités inhabituelles sur les systèmes Linux Ubuntu utilisés pour l'administration réseau"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification",
+        "Journaux réseau",
+        "Journaux des applications réseau"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucune preuve directe d'une compromission ou d'un accès non autorisé à l'entreprise",
+        "Pas de données spécifiques sur les vulnérabilités Plesk dans le profil de l'entreprise",
+        "L'absence d'indications sur les versions de Plesk ou les configurations spécifiques utilisées par Wavecome"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 12,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : ['Vulnérabilités dans Plesk']"
+    ]
+  },
+  {
+    "publication_id": "INT-HIST-20261230-104",
+    "entreprise": "Wavecome",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-01T20:55:21.713895+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CTI décrit une vulnérabilité critique affectant cPanel permettant à un acteur malveillant authentifié d'exécuter du code arbitraire à distance. L'entreprise Wavecome, fournisseur de réseau mobile en Afrique (MA, BF, CD), utilise des technologies incluant des services web, messagerie et Linux Ubuntu. La vulnérabilité concerne une solution de gestion de serveurs web et d'hébergement (cPanel) qui pourrait être utilisée pour exécuter du code arbitraire à distance. Cependant, l'entreprise n'utilise pas explicitement cPanel dans son profil, ce qui réduit la pertinence directe.",
+      "faits_observes": [
+        "Une vulnérabilité critique affectant cPanel permettrait à un acteur malveillant authentifié de procéder à une exécution de code arbitraire à distance",
+        "cPanel est une suite logicielle de gestion de serveurs web et d'hébergement",
+        "L'entreprise Wavecome est un fournisseur de réseau mobile en Afrique (MA, BF, CD)",
+        "Wavecome utilise des technologies incluant des services web, messagerie et Linux Ubuntu"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'exécution de code arbitraire à distance via des comptes authentifiés sur des systèmes cPanel, en particulier dans les environnements de gestion de sites web ou de messagerie de Wavecome, compte tenu de l'utilisation de technologies web et de messagerie.",
+      "techniques_mitre": [
+        {
+          "id": "T1078",
+          "nom": "Valid Accounts",
+          "justification": "La vulnérabilité permet à un acteur malveillant authentifié d'exécuter du code arbitraire à distance, ce qui implique l'utilisation de comptes valides pour accéder à un système."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des connexions à des systèmes web ou de messagerie",
+        "Analyse des connexions réseau pour des tentatives d'exécution de code arbitraire",
+        "Recherche d'activités inhabituelles sur les systèmes de gestion de sites web de Wavecome"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification",
+        "Journaux réseau",
+        "Journaux des applications web et de messagerie"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "L'entreprise Wavecome n'utilise pas explicitement cPanel dans son profil technologique",
+        "Aucun indicateur spécifique (IP, URL, etc.) n'est fourni dans la publication CTI",
+        "Il n'y a pas de preuve directe que l'entreprise est ciblée ou affectée par la vulnérabilité"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 12,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": []
+  },
+  {
+    "publication_id": "INT-HIST-20261230-102",
+    "entreprise": "Wavecome",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-01T21:05:51.211633+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "faible",
+      "resume_analyse": "La publication CTI identifie des vulnérabilités critiques affectant Joomla versions 1.5.0 à 5.4.11 et 6.0.0 à 6.2.1 (CVE-2026-133347), publiée le 01 décembre 2026. L'entreprise Wavecome, opérant dans le secteur des télécommunications (fournisseur de réseau mobile) en Maroc, Burkina Faso et Congo, utilise des technologies incluant des services mobiles, messagerie et Linux Ubuntu. Aucun lien direct avec les versions de Joomla ou les vulnérabilités mentionnées n'est établi dans le profil de l'entreprise.",
+      "faits_observes": [
+        "Vulnérabilités critiques affectant Joomla versions 1.5.0 à 5.4.11 et 6.0.0 à 6.2.1",
+        "CVE-2026-133347",
+        "Date de publication : 01 décembre 2026",
+        "Niveau de Risque : Critique",
+        "Niveau d'Impact : Critique"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'accès non autorisé au portail d'administration réseau de Wavecome via des vulnérabilités Joomla, en particulier si des applications web ou des portails d'administration utilisent des versions vulnérables du CMS Joomla.",
+      "techniques_mitre": [
+        {
+          "id": "T1078",
+          "nom": "Valid Accounts",
+          "justification": "La vulnérabilité Joomla pourrait permettre l'accès non autorisé via des comptes valides, mais la publication ne mentionne pas de compromission de comptes."
+        },
+        {
+          "id": "T1133",
+          "nom": "External Remote Services",
+          "justification": "L'utilisation d'un service distant exposé pourrait être liée à la vulnérabilité Joomla, mais la publication ne précise pas d'exploitation de services externes."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des connexions non autorisées au portail d'administration réseau",
+        "Analyse des connexions VPN pour des accès étrangers à des systèmes web",
+        "Examen des journaux réseau pour des tentatives de connexion à des ports vulnérables associés à Joomla",
+        "Vérification des applications web et portails d'administration pour des versions de Joomla vulnérables"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification",
+        "Journaux réseau",
+        "Journaux des applications web",
+        "Portails d'administration réseau"
+      ],
+      "indicateurs_recherche": [
+        "CVE-2026-133347"
+      ],
+      "niveau_confiance": "faible",
+      "limites": [
+        "Aucun lien direct entre les versions de Joomla vulnérables et les technologies utilisées par Wavecome (Linux Ubuntu, services mobiles)",
+        "Aucune preuve de compromission de comptes ou d'accès non autorisé à des systèmes web",
+        "La publication ne fournit pas d'indications sur l'utilisation de services externes ou de vulnérabilités spécifiques à l'entreprise",
+        "Les versions de Joomla mentionnées ne correspondent pas aux technologies de l'entreprise (Linux Ubuntu est utilisé, mais Joomla est un CMS web)"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 12,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": [
+      "désaccord : règles 3/3, IA faible"
+    ]
+  },
+  {
+    "publication_id": "INT-HIST-20261230-094",
+    "entreprise": "Wavecome",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-01T21:16:13.654737+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CTI indique des vulnérabilités dans Plesk permettant d'écrire des fichiers arbitraires avec les privilèges root et d'élever ses privilèges au niveau root. L'entreprise Wavecome, fournisseur de réseau mobile en Afrique (MA, BF, CD), utilise des technologies incluant Linux Ubuntu et un portail d'administration réseau. La vulnérabilité concerne un panneau de contrôle d'hébergement largement utilisé pour l'administration de serveurs web, de domaines, de bases de données et de messagerie, ce qui correspond à l'infrastructure de Wavecome (portail d'administration réseau, applications web et messagerie). Cependant, aucune preuve directe de compromission ou d'impact sur Wavecome n'est fournie.",
+      "faits_observes": [
+        "Multiples vulnérabilités dans Plesk",
+        "Permettant à un acteur malveillant d'écrire des fichiers arbitraires avec les privilèges root",
+        "Permettant d'élever ses privilèges au niveau root",
+        "Plesk est un panneau de contrôle d'hébergement largement utilisé pour l'administration de serveurs web, de domaines, de bases de données et de messagerie"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'élevation de privilèges root ou d'écriture de fichiers arbitraires sur les serveurs web et le portail d'administration réseau de Wavecome, en particulier en lien avec les vulnérabilités Plesk. Aucune compromission n'est établie et cette hypothèse nécessite une vérification des journaux d'authentification et des connexions réseau.",
+      "techniques_mitre": [
+        {
+          "id": "T1078",
+          "nom": "Valid Accounts",
+          "justification": "La vulnérabilité permet d'élever ses privilèges au niveau root, ce qui pourrait impliquer l'utilisation de comptes valides pour accéder à des systèmes avec des privilèges élevés."
+        },
+        {
+          "id": "T1133",
+          "nom": "External Remote Services",
+          "justification": "L'écriture de fichiers arbitraires avec les privilèges root pourrait impliquer l'utilisation de services d'accès distant exposés pour compromettre des systèmes."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des tentatives d'élevation de privilèges root",
+        "Analyse des connexions réseau pour des activités suspectes liées au portail d'administration réseau",
+        "Recherche d'activités inhabituelles sur les serveurs web et les bases de données"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification",
+        "Journaux réseau",
+        "Journaux des applications web et de messagerie"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucun indicateur spécifique (IP, URL, etc.) n'est fourni dans la publication CTI",
+        "Aucune preuve directe de compromission ou d'impact sur Wavecome n'est fournie",
+        "La vulnérabilité Plesk n'est pas explicitement liée aux fournisseurs ou technologies spécifiques de Wavecome",
+        "L'entreprise utilise Linux Ubuntu, mais la publication ne précise pas si Plesk est installé sur ce système"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 12,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": []
+  },
+  {
+    "publication_id": "INT-HIST-20261230-091",
+    "entreprise": "Wavecome",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-01T21:25:14.093071+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CTI indique que WordPress et TeamCity ont été corrigés de 5 vulnérabilités critiques permettant une exécution de code à distance. Le Centre de Réponse aux Incidents de Sécurité Informatique (CIRT-CM) a identifié ces failles comme affectant des composants présents dans les serveurs d'entreprise et les postes de travail. Le profil de Wavecome, entreprise de télécommunications fournissant des réseaux mobiles au Cameroun, Burkina Faso et Congo, utilise des technologies incluant Linux Ubuntu, des applications web et un portail d'administration réseau. Aucun lien direct avec l'entreprise n'est établi, mais la menace concerne un secteur (télécommunications) et des technologies (Linux Ubuntu) présentes dans le profil.",
+      "faits_observes": [
+        "WordPress a été corrigé de 5 vulnérabilités critiques permettant une exécution de code à distance",
+        "TeamCity a été corrigé de 5 vulnérabilités critiques permettant une exécution de code à distance",
+        "Les failles concernent des composants présents dans les serveurs d'entreprise et les postes de travail",
+        "Le CIRT-CM a analysé ces annonces"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'exécution de code à distance via des vulnérabilités dans WordPress ou TeamCity sur les serveurs Linux Ubuntu utilisés par Wavecome, en particulier pour le portail d'administration réseau.",
+      "techniques_mitre": [
+        {
+          "id": "T1021",
+          "nom": "Remote Services",
+          "justification": "La publication mentionne des vulnérabilités permettant une exécution de code à distance, ce qui pourrait impliquer l'utilisation de services distants pour accéder à des systèmes (T1021)."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des connexions suspectes sur les serveurs Linux Ubuntu",
+        "Analyse des connexions réseau pour des tentatives d'accès via des services distants",
+        "Recherche d'activités inhabituelles sur le portail d'administration réseau"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification des serveurs Linux Ubuntu",
+        "Journaux réseau pour les connexions suspectes",
+        "Journaux du portail d'administration réseau"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucun indicateur spécifique (IP, URL, etc.) n'est fourni dans la publication CTI",
+        "Aucune preuve directe de compromission ou d'activité malveillante sur Wavecome",
+        "La publication ne précise pas les vulnérabilités spécifiques ou les versions affectées",
+        "Les technologies WordPress et TeamCity ne sont pas explicitement mentionnées dans le profil de l'entreprise"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 12,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": []
+  },
+  {
+    "publication_id": "INT-HIST-20270101-027",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-01T23:23:29.803888+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CTI indique une faille zéro-jour CVE-2024-38856 dans Apache OFBiz (ERP open-source) permettant l'exécution de code à distance. L'entreprise industrielle en production de pièces automobiles utilise des technologies ERP, SCADA et Ubuntu, ce qui crée une correspondance sectorielle et technologique. Cependant, la publication ne mentionne pas de ciblage direct de l'entreprise ou de ses fournisseurs spécifiques.",
+      "faits_observes": [
+        "Zero-Day Flaw in Apache OFBiz open-source ERP allows Remote Code Execution (CVE-2024-38856)",
+        "Published On: Aug 16, 2024 18:59",
+        "Advisory No: TZCERT-SA-24-0015",
+        "Source: Apache OFBiz Software",
+        "Affected: Apache OFBiz",
+        "Overview: Apache OFBiz is vulnerable to a zero-day remote code execution vulnerability",
+        "Source: TZ-CERT - Security Advisories",
+        "URL: https://www.tzcert.go.tz/index.php/advisory/TZCERT-SA-24-0015-zero-day-flaw-in-apache-ofbiz-open-source-erp-allows-remote-code-execution-cve-2024-38856"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'exécution de code à distance via l'ERP Apache OFBiz utilisé par l'entreprise, en particulier dans les environnements de gestion des stocks ou les interfaces SCADA, compte tenu de l'utilisation de technologies ERP et SCADA dans le profil de l'entreprise.",
+      "techniques_mitre": [
+        {
+          "id": "T1021",
+          "nom": "Remote Services",
+          "justification": "La publication décrit une faille permettant l'exécution de code à distance via un ERP open-source, ce qui pourrait impliquer l'utilisation de services distants pour accéder à des systèmes industriels."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des connexions réseau liées à l'ERP (Apache OFBiz) dans les journaux de sécurité",
+        "Analyse des logs d'authentification pour détecter des tentatives d'exécution de code à distance",
+        "Recherche d'activités inhabituelles sur les systèmes SCADA et les applications ERP",
+        "Vérification des connexions VPN pour identifier des accès distants suspects"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification",
+        "Journaux réseau",
+        "Journaux des applications ERP",
+        "Journaux des systèmes SCADA"
+      ],
+      "indicateurs_recherche": [
+        "CVE-2024-38856"
+      ],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucune preuve directe de compromission de l'entreprise ou de ses systèmes",
+        "La publication ne spécifie pas de ciblage direct de l'entreprise ou de ses fournisseurs",
+        "L'entreprise utilise des technologies ERP et SCADA, mais la publication ne mentionne pas de vulnérabilité spécifique à ces systèmes",
+        "Aucun indicateur de compromission explicite (IP, URL, etc.) n'est fourni dans la publication"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 12,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": []
+  },
+  {
+    "publication_id": "INT-HIST-20270101-026",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-01T23:35:35.236240+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CTI identifie des vulnérabilités dans le noyau Linux d'Ubuntu (versions 18.04 ESM et 20.04 ESM) avec une sévérité élevée. L'impact inclut l'atteinte à l'intégrité des données, la confidentialité des données, le contournement de la politique de sécurité, le déni de service, l'exécution de code arbitraire. L'entreprise industrielle en production de pièces automobiles utilise Ubuntu, SCADA, et des technologies réseau (VPN SSL, OpenPLC), ce qui crée une correspondance technologique et sectorielle. Cependant, aucune preuve directe de compromission ou de ciblage spécifique n'est établie.",
+      "faits_observes": [
+        "Multiples vulnérabilités dans le noyau Linux d'Ubuntu",
+        "Autorité Nationale de Cybersécurité (02-09-2025)",
+        "BULLETIN D'ALERTES",
+        "Référence 1384",
+        "Date de Publication 2025-08-22",
+        "Sévérité Elevé",
+        "IMPACT : Atteinte à l'intégrité des données, Atteinte à la confidentialité des données, Contournement de la politique de sécurité, Déni de service, Exécution de code arbitraire",
+        "SYSTÉME AFFECTÉ : Ubuntu 18.04 ESM, Ubuntu 20.04 ESM"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'exécution de code arbitraire ou des accès non autorisés aux systèmes Ubuntu dans les environnements SCADA de l'entreprise, en particulier via des connexions VPN ou des interfaces de supervision, compte tenu de l'utilisation d'Ubuntu et des technologies SCADA dans le profil de l'entreprise.",
+      "techniques_mitre": [
+        {
+          "id": "T1021",
+          "nom": "Remote Services",
+          "justification": "La publication mentionne des vulnérabilités dans le noyau Linux d'Ubuntu affectant des systèmes ESM, ce qui pourrait impliquer l'utilisation de services distants pour accéder à d'autres systèmes, comme les connexions VPN ou les interfaces SCADA."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des connexions non autorisées aux systèmes Ubuntu",
+        "Analyse des connexions VPN pour des accès suspects",
+        "Examen des journaux réseau pour des tentatives d'exécution de code arbitraire",
+        "Recherche d'événements de sécurité liés aux systèmes SCADA"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification des systèmes Ubuntu",
+        "Journaux de connexions VPN",
+        "Journaux réseau des systèmes SCADA"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucune preuve directe de compromission ou d'attaque spécifique à l'entreprise",
+        "Pas de données sur les versions exactes d'Ubuntu utilisées dans l'environnement",
+        "Aucun indicateur spécifique pour les systèmes SCADA ou les connexions VPN",
+        "La publication ne fournit pas d'informations sur les fournisseurs ou les configurations spécifiques des systèmes affectés"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 12,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : ['Ubuntu 18.04 ESM', 'Ubuntu 20.04 ESM']"
+    ]
+  },
+  {
+    "publication_id": "INT-HIST-20270101-025",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-01T23:48:40.021755+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CTI identifie des vulnérabilités dans le noyau Linux d'Ubuntu 14.04 ESM (sevréité élevée) avec un impact sur l'intégrité des données, la confidentialité, le contournement de la politique de sécurité, le déni de service à distance, l'exécution de code arbitraire à distance. L'entreprise industrielle en production de pièces automobiles (pays : MA, BF, BJ) utilise Ubuntu et des systèmes SCADA, ce qui établit une correspondance technologique et sectorielle mais pas de ciblage direct.",
+      "faits_observes": [
+        "Multiples vulnérabilités dans le noyau Linux d'Ubuntu",
+        "Autorité Nationale de Cybersécurité 16-09-2025",
+        "BULLETIN D'ALERTES",
+        "Object : Multiples vulnérabilités dans le noyau Linux d'Ubuntu",
+        "Référence : 1389",
+        "Date de Publication : 2025-09-05",
+        "Sévérité : Elevé",
+        "IMPACT : Atteinte à l'intégrité des données, Atteinte à la confidentialité des données, Contournement de la politique de sécurité, Déni de service à distance, Exécution de code arbitraire à distance",
+        "SYSTÉME AFFECTÉ : Ubuntu 14.04 ESM"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'exécution de code arbitraire à distance ou de déni de service sur les systèmes Ubuntu 14.04 ESM utilisés dans le réseau de l'entreprise, en particulier sur les systèmes SCADA et les applications de supervision.",
+      "techniques_mitre": [
+        {
+          "id": "T1021",
+          "nom": "Remote Services",
+          "justification": "La publication mentionne des vulnérabilités permettant un déni de service à distance et une exécution de code arbitraire à distance, ce qui pourrait impliquer l'utilisation de services distants pour accéder aux systèmes Ubuntu 14.04 ESM."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des connexions SSH ou autres protocoles sur les systèmes Ubuntu 14.04 ESM",
+        "Analyse des connexions VPN pour détecter des accès distants suspects",
+        "Recherche d'événements de sécurité liés à des tentatives de déni de service ou d'exécution de code arbitraire",
+        "Vérification des journaux des applications SCADA pour des comportements inhabituels"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification des systèmes Ubuntu",
+        "Journaux des connexions VPN",
+        "Journaux réseau pour les événements de sécurité",
+        "Journaux des applications SCADA"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucune preuve directe de compromission des systèmes Ubuntu 14.04 ESM de l'entreprise",
+        "Aucun indicateur spécifique (IP, URL, etc.) fourni dans la publication CTI",
+        "La vulnérabilité concerne Ubuntu 14.04 ESM, mais l'entreprise utilise également des systèmes SCADA et des applications de supervision, ce qui nécessite une vérification spécifique",
+        "L'entreprise n'a pas été explicitement mentionnée dans la publication CTI"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 12,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : ['Ubuntu 14.04 ESM']"
+    ]
+  },
+  {
+    "publication_id": "INT-HIST-20270101-023",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-01T23:59:52.200461+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CTI décrit une vulnérabilité affectant Cisco Secure Firewall ASA et FTD permettant à un acteur malveillant non authentifié d'envoyer une requête HTTP spécialement conçue au service VPN SSL d'accès à distance, provoquant un rechargement inattendu de l'équipement. L'entreprise industrielle en production de pièces automobiles utilise des technologies incluant VPN SSL, SCADA, ERP, Ubuntu et OpenPLC, ce qui établit une correspondance sectorielle et technologique avec la vulnérabilité décrite.",
+      "faits_observes": [
+        "Déni de service affectant Cisco Secure Firewall ASA et Cisco Secure Firewall Threat Defense (FTD)",
+        "Service VPN SSL d'accès à distance vulnérable",
+        "Requête HTTP spécialement conçue par un acteur malveillant non authentifié",
+        "Rechargement inattendu de l'équipement",
+        "Origine : bjCSIRT",
+        "Numéro : 2026/ALERTE/082",
+        "Statut : RÉEL",
+        "Fiabilité source : B2",
+        "TLP : TLP:CLEAR"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des connexions VPN SSL anormales ou des requêtes HTTP spécifiques à l'interface SCADA de supervision, en particulier en lien avec les fournisseurs ScadaManager et PreMat, pour identifier des activités suspectes liées à la vulnérabilité décrite.",
+      "techniques_mitre": [
+        {
+          "id": "T1133",
+          "nom": "External Remote Services",
+          "justification": "La vulnérabilité décrit l'utilisation d'un service VPN SSL d'accès à distance vulnérable, ce qui correspond à l'utilisation de services d'accès distant exposés (T1133)."
+        },
+        {
+          "id": "T1021",
+          "nom": "Remote Services",
+          "justification": "L'attaque via un service VPN SSL d'accès à distance permet d'utiliser des services distants pour accéder à d'autres systèmes (T1021)."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des connexions VPN SSL anormales",
+        "Analyse des connexions réseau pour des requêtes HTTP spécifiques à l'interface SCADA de supervision",
+        "Recherche d'activités suspectes sur les fournisseurs ScadaManager et PreMat",
+        "Vérification des journaux des applications SCADA pour des signes de rechargement inattendu"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification",
+        "Journaux réseau",
+        "Journaux des applications SCADA",
+        "Fournisseurs ScadaManager et PreMat"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucune preuve directe de compromission des systèmes Cisco Secure Firewall ASA/FTD dans l'entreprise",
+        "Aucun indicateur spécifique (IP, URL, etc.) fourni dans la publication CTI",
+        "L'entreprise utilise des technologies SCADA et ERP, mais la vulnérabilité décrite ne concerne pas directement ces systèmes",
+        "La vulnérabilité décrite ne permet pas de confirmer l'existence d'une activité de déni de service sur les infrastructures de l'entreprise"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 12,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : [\"Service VPN SSL d'accès à distance\"]"
+    ]
+  },
+  {
+    "publication_id": "INT-HIST-20270101-014",
+    "entreprise": "Wavecome",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-02T00:36:25.881223+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "faible",
+      "resume_analyse": "La publication CTI décrit une vulnérabilité XSS réfléchi affectant le noyau de WordPress, permettant à un acteur malveillant d'exécuter du code arbitraire à distance sur la page d'authentification. L'entreprise Wavecome, fournisseur de réseau mobile en Afrique (MA, BF, CD), utilise des technologies comme WordPress pour son site web, mais la vulnérabilité décrite ne concerne pas spécifiquement ses infrastructures ou ses scénarios prioritaires (accès suspect aux données clients, hameçonnage, etc.). Aucun lien direct avec ses fournisseurs ou systèmes métier n'est établi.",
+      "faits_observes": [
+        "Vulnérabilité de type Cross-Site Scripting (XSS) réfléchi sur la page d’authentification de WordPress",
+        "Origine : bjCSIRT Numéro : 2026/ALERTE/084",
+        "Aperçu : Une vulnérabilité de type XSS réfléchi affectant le noyau de WordPress permettrait à un acteur malveillant d’exécuter du code arbitraire à distance sur la page d’authentification",
+        "WordPress est un système de gestion de contenu (CMS) open source",
+        "Statut : RÉEL",
+        "Fiabilité source : B2",
+        "TLP : CLEAR",
+        "Date de collecte : 2027-01-01T21:33:39+01:00"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'exécution de code arbitraire via la page d'authentification WordPress de Wavecome, en particulier dans les journaux d'authentification et les connexions réseau associés à son site web et portail d'administration réseau.",
+      "techniques_mitre": [
+        {
+          "id": "T1078",
+          "nom": "Valid Accounts",
+          "justification": "La vulnérabilité XSS permettrait d'exécuter du code arbitraire à distance sur la page d'authentification, ce qui pourrait conduire à l'utilisation de comptes valides pour accéder à des systèmes (ex. comptes administratifs)."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des tentatives d'accès à des comptes administratifs via WordPress",
+        "Analyse des connexions réseau pour des requêtes suspectes vers la page d'authentification WordPress",
+        "Recherche d'activités inhabituelles sur le portail d'administration réseau"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification WordPress",
+        "Journaux réseau associés au portail d'administration réseau"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucun indicateur spécifique (URL, IP, etc.) n'est fourni dans la publication CTI",
+        "La vulnérabilité décrite ne concerne pas directement les technologies ou scénarios prioritaires de Wavecome (ex. SIM swap, hameçonnage ciblant les employés)",
+        "Aucune preuve directe de compromission ou d'activité malveillante sur l'entreprise n'est établie"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 12,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : [\"Page d'authentification WordPress\"]",
+      "désaccord : règles 3/3, IA faible"
+    ]
+  },
+  {
+    "publication_id": "INT-HIST-20270101-013",
+    "entreprise": "Wavecome",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-02T00:45:51.106645+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "faible",
+      "resume_analyse": "La publication CTI décrit une vulnérabilité critique dans JCE (Joomla Content Editor) permettant à un acteur malveillant non authentifié de créer un profil d'éditeur et d'exécuter du code PHP malveillant. L'entreprise Wavecome, opérant dans le secteur des télécommunications avec des technologies incluant Linux Ubuntu et des applications web, n'est pas explicitement ciblée par cette vulnérabilité. Aucun lien direct avec les infrastructures ou technologies de Wavecome n'est établi dans la publication.",
+      "faits_observes": [
+        "Exécution de code à distance affectant JCE pour Joomla",
+        "Vulnérabilité critique permettant à un acteur malveillant non authentifié de créer un profil d'éditeur",
+        "Téléverser et exécuter du code PHP malveillant",
+        "Compromission du serveur hébergeant l'instance vulnérable",
+        "JCE (Joomla Content Editor) est un éditeur de contenu avancé intégré à Joomla"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'exécution de code PHP malveillant via des profils d'éditeur non authentifiés sur les serveurs hébergeant des applications web de Wavecome, en particulier sur les systèmes utilisant Joomla ou des éditeurs de contenu similaires.",
+      "techniques_mitre": [
+        {
+          "id": "T1078",
+          "nom": "Valid Accounts",
+          "justification": "La vulnérabilité permet de créer un profil d'éditeur non authentifié, ce qui pourrait impliquer l'utilisation de comptes valides pour accéder à des systèmes (T1078)."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des tentatives de création de profils d'éditeur",
+        "Analyse des connexions réseau pour des activités de téléversement de fichiers PHP",
+        "Recherche d'événements de sécurité liés à des exécutions de code PHP malveillant",
+        "Vérification des journaux des applications web de Wavecome pour des comportements inhabituels"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification",
+        "Journaux réseau",
+        "Journaux des applications web"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "faible",
+      "limites": [
+        "Aucun indicateur spécifique (IP, URL, etc.) n'est fourni dans la publication CTI",
+        "Aucun lien direct avec les technologies ou infrastructures de Wavecome n'est établi",
+        "La vulnérabilité décrite ne concerne pas explicitement les applications web de Wavecome",
+        "Aucune preuve de compromission ou d'activité malveillante n'est confirmée pour l'entreprise"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 12,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": [
+      "désaccord : règles 3/3, IA faible"
+    ]
+  },
+  {
+    "publication_id": "INT-HIST-20270101-011",
+    "entreprise": "Wavecome",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-02T00:56:36.834710+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CTI décrit une vulnérabilité critique dans NGINX Open Source (versions 1.31.x antérieures à 1.31.9 et versions antérieures à 1.30.7) et NGINX Plus (versions 3.1.x à 3.2.x antérieures). L'entreprise Wavecome, opérant dans le secteur des télécommunications (fournisseur de réseau mobile) avec des technologies incluant Linux Ubuntu et des applications web, mobiles et de gestion réseau, pourrait être concernée si ses systèmes utilisent ces versions de NGINX. Cependant, aucune preuve directe de compromission ou de ciblage spécifique n'est établie.",
+      "faits_observes": [
+        "NGINX Open Source versions 1.31.x antérieures à 1.31.9",
+        "NGINX Open Source versions antérieures à 1.30.7",
+        "NGINX Plus versions 3.1.x à 3.2.x antérieures",
+        "Niveau de Risque Critique",
+        "Niveau d'Impact Critique",
+        "Date de publication : 18 novembre 2026",
+        "Source : DGSSI / maCERT — Bulletins de sécurité"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des accès non autorisés à des systèmes NGINX via des vulnérabilités critiques dans les versions antérieures mentionnées, en particulier pour les applications web et le portail d'administration réseau de Wavecome, en raison de la présence de Linux Ubuntu dans son profil technologique.",
+      "techniques_mitre": [
+        {
+          "id": "T1078",
+          "nom": "Valid Accounts",
+          "justification": "La vulnérabilité pourrait permettre l'accès non autorisé à des comptes valides via des vulnérabilités dans NGINX, mais la publication ne mentionne pas explicitement des comptes compromis."
+        },
+        {
+          "id": "T1133",
+          "nom": "External Remote Services",
+          "justification": "Les vulnérabilités dans NGINX pourraient être exploitées pour exposer des services d'accès distant, mais la publication ne précise pas d'utilisation de services externes."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des versions NGINX installées sur les serveurs Linux Ubuntu utilisés pour le site web et le portail d'administration réseau",
+        "Analyse des journaux d'authentification pour des connexions inhabituelles ou des accès non autorisés",
+        "Recherche d'activités réseau liées à des connexions externes ou des services distants exploités via NGINX"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification des systèmes Linux Ubuntu",
+        "Journaux réseau pour les serveurs NGINX",
+        "Journaux des applications web et portail d'administration"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucune preuve directe de compromission ou de ciblage spécifique pour Wavecome",
+        "La publication ne mentionne pas d'exploitation explicite des vulnérabilités dans le contexte de Wavecome",
+        "Les versions NGINX spécifiques ne sont pas confirmées comme utilisées par l'entreprise"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 12,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : ['NGINX Open Source versions 1.31.x antérieures à 1.31.9', 'NGINX Open Source versions antérieures à 1.30.7', 'NGINX Plus versions 3.1.x à 3.2.x antérieures']"
+    ]
+  },
+  {
+    "publication_id": "INT-HIST-20270101-008",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-02T01:08:05.384225+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CTI identifie des vulnérabilités dans le noyau Linux d'Ubuntu (versions 18.04 ESM, 20.04 ESM, 22.04 LTS, 24.04 LTS) avec une sévérité élevée. L'entreprise 'Industrial' opère dans le secteur de la production de pièces automobiles en Afrique (pays : MA, BF, BJ) et utilise Ubuntu, SCADA, ERP et OpenPLC. La publication concerne des systèmes Linux Ubuntu, qui correspondent aux technologies de l'entreprise, mais ne fournit pas de preuve directe de compromission ou de ciblage spécifique.",
+      "faits_observes": [
+        "Multiples vulnérabilités dans le noyau Linux d'Ubuntu",
+        "Autorité Nationale de Cybersécurité (24-02-2026)",
+        "BULLETIN D'ALERTES",
+        "Référence 1423",
+        "Date de Publication 2026-02-24",
+        "Sévérité Elevé",
+        "IMPACT : Atteinte à l'intégrité des données, Atteinte à la confidentialité des données, Contournement de la politique de sécurité, Déni de service",
+        "SYSTÉME AFFECTÉ : Ubuntu 18.04 ESM, Ubuntu 20.04 ESM, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des connexions VPN ou des accès distants non autorisés sur les systèmes Ubuntu utilisés par l'entreprise, en particulier pour identifier des tentatives de compromission des comptes de gestion des systèmes SCADA ou des applications ERP.",
+      "techniques_mitre": [
+        {
+          "id": "T1021",
+          "nom": "Remote Services",
+          "justification": "La publication mentionne des vulnérabilités dans le noyau Linux d'Ubuntu, qui peuvent être exploitées pour accéder à des services distants, et l'entreprise utilise des systèmes SCADA et ERP qui nécessitent des connexions réseau."
+        },
+        {
+          "id": "T1133",
+          "nom": "External Remote Services",
+          "justification": "L'entreprise utilise des services de VPN SSL, ce qui pourrait être exploité pour accéder à des systèmes distants, et la vulnérabilité concernant le noyau Linux d'Ubuntu pourrait permettre l'utilisation de services externes pour compromettre des systèmes industriels."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des connexions non autorisées sur les systèmes Ubuntu",
+        "Analyse des connexions VPN pour des accès suspects",
+        "Examen des journaux réseau pour des tentatives de connexion à des systèmes Ubuntu",
+        "Recherche d'événements de sécurité liés aux systèmes SCADA et ERP"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification des systèmes Ubuntu",
+        "Journaux des connexions VPN",
+        "Journaux réseau des systèmes SCADA",
+        "Journaux des applications ERP"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucune preuve directe de compromission des systèmes de l'entreprise",
+        "La publication ne spécifie pas les vulnérabilités exactes ou les exploits utilisés",
+        "Aucun indicateur spécifique (IP, URL, etc.) n'est fourni dans la publication",
+        "L'entreprise utilise des technologies SCADA et ERP, mais la vulnérabilité ne précise pas leur impact direct"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 12,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : ['Ubuntu 18.04 ESM', 'Ubuntu 20.04 ESM', 'Ubuntu 22.04 LTS', 'Ubuntu 24.04 LTS']"
+    ]
+  },
+  {
+    "publication_id": "INT-HIST-20270102-042",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-02T13:08:39.241143+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CTI identifie des vulnérabilités dans le noyau Linux d'Ubuntu affectant Ubuntu 14.04 ESM à Ubuntu 24.04 LTS. L'entreprise industrielle en production de pièces automobiles (pays : MA, BF, BJ) utilise Ubuntu et OpenPLC, ce qui correspond à la technologie ciblée. Cependant, aucune preuve directe de compromission ou d'impact sur l'entreprise n'est fournie.",
+      "faits_observes": [
+        "Multiples vulnérabilités dans le noyau Linux d'Ubuntu",
+        "Autorité Nationale de Cybersécurité 21-10-2024",
+        "BULLETIN D'ALERTES",
+        "Object : Multiples vulnérabilités dans le noyau Linux d'Ubuntu",
+        "Référence : 1262",
+        "Date de Publication : 2024-10-21",
+        "Sévérité : Elevé",
+        "IMPACT : Atteinte à la confidentialité des données, Contournement de la politique de sécurité, Déni de service",
+        "SYSTÉME AFFECTÉ : Ubuntu 14.04 ESM, Ubuntu 16.04 ESM, Ubuntu 18.04 ESM, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS",
+        "Categorie : institutionnel",
+        "Source : DJ-CERT — Alertes de sécurité",
+        "Statut : RÉEL",
+        "TLP : TLP:CLEAR",
+        "Date de collecte : 2027-01-02T07:11:18+01:00",
+        "Collecte par : Yazid KABRE",
+        "Fiabilite source : B2"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'accès à des systèmes Ubuntu via des services distants, en particulier pour les environnements SCADA et les systèmes de supervision, en raison de la vulnérabilité dans le noyau Linux et de l'utilisation d'Ubuntu par l'entreprise.",
+      "techniques_mitre": [
+        {
+          "id": "T1021",
+          "nom": "Remote Services",
+          "justification": "La publication mentionne des vulnérabilités dans le noyau Linux d'Ubuntu affectant plusieurs versions, ce qui pourrait permettre l'utilisation de services distants pour accéder à des systèmes industriels. L'entreprise utilise Ubuntu et OpenPLC, ce qui justifie une recherche sur l'utilisation de services distants dans le contexte des systèmes SCADA."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des connexions à des systèmes Ubuntu",
+        "Analyse des connexions VPN pour des accès distants vers les systèmes SCADA",
+        "Examen des journaux réseau pour des tentatives de connexion à des ports associés aux vulnérabilités du noyau Linux",
+        "Recherche d'événements de sécurité liés à des modifications non autorisées des paramètres industriels"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification des systèmes Ubuntu",
+        "Journaux réseau des systèmes SCADA",
+        "Journaux des applications SCADA"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucune preuve directe de compromission ou d'impact sur l'entreprise",
+        "Pas de données spécifiques sur les vulnérabilités ciblées dans le noyau Linux",
+        "Aucun indicateur de compromission explicite dans la publication CTI",
+        "L'entreprise utilise des technologies (OpenPLC) qui ne sont pas explicitement mentionnées dans la publication"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 12,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : ['Ubuntu 14.04 ESM', 'Ubuntu 16.04 ESM', 'Ubuntu 18.04 ESM', 'Ubuntu 20.04 LTS', 'Ubuntu 22.04 LTS', 'Ubuntu 24.04 LTS']"
+    ]
+  },
+  {
+    "publication_id": "INT-HIST-20270102-041",
+    "entreprise": "Industrial",
+    "modele": "qwen3:4b",
+    "date_analyse": "2027-01-02T13:18:33.121221+00:00",
+    "statut_validation": "en_attente",
+    "validation_analyste": null,
+    "resultat": {
+      "pertinence_entreprise": "moyenne",
+      "resume_analyse": "La publication CTI indique des vulnérabilités élevées dans le noyau Linux d'Ubuntu 22.04 LTS, permettant l'exécution de code arbitraire à distance et le déni de service. L'entreprise industrielle en production de pièces automobiles utilise Ubuntu et des systèmes SCADA, ce qui crée une correspondance technologique et sectorielle. Cependant, aucune preuve directe de compromission n'est établie.",
+      "faits_observes": [
+        "Multiples vulnérabilités dans le noyau Linux d'Ubuntu",
+        "Sévérité Elevé",
+        "IMPACT : Déni de service, Exécution de code arbitraire",
+        "SYSTÉME AFFECTÉ : Ubuntu 22.04 LTS",
+        "Autorité Nationale de Cybersécurité (26-10-2024)",
+        "BULLETIN D'ALERTES",
+        "Référence 1265",
+        "Date de Publication 2024-10-25"
+      ],
+      "hypothese": "Il serait pertinent de rechercher des tentatives d'exécution de code arbitraire via des vulnérabilités dans le noyau Ubuntu 22.04 LTS, en particulier sur les systèmes SCADA et les applications de supervision de l'entreprise, compte tenu de l'utilisation de cette version d'Ubuntu et des technologies critiques.",
+      "techniques_mitre": [
+        {
+          "id": "T1021",
+          "nom": "Remote Services",
+          "justification": "La publication mentionne des vulnérabilités permettant l'exécution de code arbitraire à distance, ce qui pourrait correspondre à l'utilisation de services distants pour accéder à des systèmes cibles."
+        }
+      ],
+      "pistes_recherche": [
+        "Vérification des journaux d'authentification pour des tentatives d'exécution de code arbitraire",
+        "Analyse des connexions VPN pour des accès distants suspects",
+        "Examen des journaux réseau pour des signes d'activité non autorisée sur les systèmes Ubuntu 22.04 LTS",
+        "Vérification des événements de sécurité liés aux systèmes SCADA"
+      ],
+      "sources_journaux": [
+        "Journaux d'authentification",
+        "Journaux réseau",
+        "Événements de sécurité SCADA"
+      ],
+      "indicateurs_recherche": [],
+      "niveau_confiance": "moyen",
+      "limites": [
+        "Aucune preuve directe de compromission de l'entreprise",
+        "Pas de données spécifiques sur les vulnérabilités exploitées",
+        "Aucun indicateur technique explicite dans la publication pour vérifier l'hypothèse"
+      ],
+      "techniques_rejetees": []
+    },
+    "score_regles": {
+      "scores": {
+        "pertinence": 3,
+        "fiabilite": 2,
+        "criticite": 2
+      },
+      "total": 12,
+      "score_max": 27,
+      "priority": "surveillance",
+      "priority_description": "Information à surveiller et à approfondir.",
+      "explanations": {
+        "pertinence": "Lien direct avec le secteur, les technologies ou les actifs de l'entreprise.",
+        "fiabilite": "Source crédible, mais information qui nécessite une confirmation.",
+        "criticite": "Impact significatif sur certaines activités ou certains actifs."
+      }
+    },
+    "alertes": [
+      "indicateurs inventés retirés : ['Ubuntu 22.04 LTS']"
+    ]
+  }
+]
