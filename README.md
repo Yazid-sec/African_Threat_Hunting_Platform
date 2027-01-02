@@ -34,7 +34,7 @@ La veille et les archives utilisent le même fichier `collectors/collect_etendu.
 | `institutionnel` | Archives de CERT africains et flux institutionnels |
 | `osint` | Articles techniques et actualités publiques sélectionnés selon les profils et la géographie |
 | `flux_cti` | Domaines signalés dans Phishing.Database, filtrés par extension africaine |
-| `telegram` | Aperçu public du canal officiel The Hacker News, sans compte Telegram |
+| `telegram` | Consultation manuelle des aperçus publics et réception privée des notes originales de l’analyste ; collecte automatique désactivée |
 | `telemetrie_reseau` | Observations IODA de perturbations de connectivité Internet par pays |
 
 Le dark web est désactivé dans cette version. La télémétrie réseau est proposée comme cinquième famille à la place de cette collecte. **Le cahier des charges BF-06 demande explicitement le dark web depuis Whonix : l'encadrant doit accepter ce remplacement pour valider cette exigence.** IODA ne remplace pas non plus un inventaire de surface exposée demandé par BF-08.
@@ -67,7 +67,7 @@ Lancer uniquement les archives ou consulter l'état :
 
 `--historique` ne lance que les archives institutionnelles. Pour collecter les autres familles, utiliser la commande sans cette option. `--sans-historique` limite l'exécution à la veille récente.
 
-La veille partage son budget entre le flux CTI, Telegram, IODA et les RSS. Un groupe qui atteint son quota laisse les autres avancer. Les limites empêchent une exécution interminable ; elles ne garantissent pas un volume quotidien de fiches pertinentes.
+La veille partage son budget entre les sources automatiques activées. Un groupe qui atteint son quota laisse les autres avancer. Les limites empêchent une exécution interminable ; elles ne garantissent pas un volume quotidien de fiches pertinentes.
 
 ### Couverture africaine
 
@@ -75,7 +75,7 @@ La veille partage son budget entre le flux CTI, Telegram, IODA et les RSS. Un gr
 - Dix archives sont actives dans neuf pays : Maroc, Bénin, Cameroun, Djibouti, Togo, Tanzanie avec deux archives, Ouganda, Ghana et Maurice. Vingt-six RSS sont configurés. **Une archive n'est pas encore intégrée pour chaque pays.**
 - Les sources de Zambie, du Nigeria, du Rwanda et du Burkina Faso restent désactivées pour les raisons précisées dans la configuration : incohérence de documents, refus HTTP ou lecture non validée.
 - IODA parcourt les pays par groupes de huit, sur une fenêtre de 48 heures. Sa progression est conservée jusqu'à la fin de la fenêtre. Une réponse vide ne prouve pas l'absence de perturbation.
-- Telegram alterne les recherches sur les pays du référentiel et l'Afrique, sur une période maximale de 365 jours. Il s'agit d'une sélection, pas d'un archivage exhaustif de Telegram.
+- Le plan de veille Telegram couvre le référentiel africain et les thèmes des profils. Il liste les canaux candidats, sans les interroger ; la couverture par pays n'est pas garantie.
 - Les noms ambigus, les résumés courts et les langues peuvent provoquer des faux positifs ou des résultats manqués. La qualification humaine reste nécessaire.
 
 ### Qualification et sources
@@ -94,7 +94,25 @@ Cette source remplace OpenPhish pour les nouveaux exports publiés sur GitHub. L
 - [Documentation API IODA](https://api.ioda.inetintel.cc.gatech.edu/v2/docs)
 - [Présentation des mesures IODA](https://www.caida.org/projects/ioda/)
 
-**Telegram.** Le seul canal actif est [The Hacker News](https://t.me/s/thehackernews). Le collecteur conserve le lien exact de la publication et sa date, applique les filtres géographiques et sectoriels, et évite les doublons. Lors de l'essai depuis l'environnement de préparation, le GET a reçu HTTP 403 : la première lecture réussie reste à vérifier depuis le poste Windows. Aucun contournement d'accès n'est prévu.
+**Telegram.** Les [conditions de licence de Telegram](https://telegram.org/tos/content-licensing) restreignent l'accès automatisé aux contenus et interdisent notamment leur moissonnage pour les usages liés à l'IA. Le projet utilisant une IA locale, la collecte automatique Telegram est désactivée dans cette proposition. Une source publique n'est pas une autorisation de copier ou d'analyser massivement ses messages. Le plan de veille propose cinq canaux publics à consulter manuellement, dont Digital Business Africa, Techbuild Africa, INSA Éthiopie et Africa Newsroom ; ce ne sont pas des connecteurs testés. Aucun accès direct à un canal illégitime, téléchargement, compte ou contournement n'est prévu.
+
+#### Revue Telegram en deux étapes (Windows)
+
+```powershell
+.\.venv\Scripts\python.exe -B .\collectors\collect_etendu.py --plan-telegram
+```
+
+Le script affiche les aperçus publics, les thèmes et les pays du référentiel, sans faire de requête réseau. Sélectionner manuellement les observations pertinentes au niveau secteur/pays, rédiger ses propres notes sans nom de victime réelle, adresse personnelle, lien de vente ou texte recopié. Ne conserver que les preuves dont la conservation est autorisée, expurgées et revues. Le lot reste **hors du dépôt et hors du flux IA**.
+
+Préparer un JSON (liste de notes) contenant pour chaque observation : `source_url` (lien exact de la publication publique), `date_publication`, `date_collecte` (AAAA-MM-JJ), `pays` (liste de codes), `resume` (note originale), `capture` (chemin relatif vers une preuve locale conservée dans le dossier du lot), `cotation_amiraute`, `tlp`, et les trois confirmations booléennes `redigee_manuellement`, `sans_donnees_personnelles`, `preuve_revue_et_autorisee`. Ne pas fondre les notes dans un corpus destiné à l'IA. Les validations automatiques ne prouvent pas l'absence de données personnelles ou l'existence d'une autorisation.
+
+```powershell
+.\.venv\Scripts\python.exe -B .\collectors\collect_etendu.py `
+  --importer-notes-telegram "$env:USERPROFILE\Desktop\PIC_reception_telegram\notes.json" `
+  --sortie-telegram "$env:USERPROFILE\Desktop\PIC_reception_telegram\reception.json"
+```
+
+Le dossier de réception doit exister. La commande prépare une liste privée à valider, ignore les URL dupliquées dans le lot et les exports Telegram connus des canaux du plan, et vérifie le lien aux profils YAML, les champs, les dates et la présence des preuves locales. Elle ne crée pas de fiches définitives dans `exports/`, ne fait pas de push et n'écrase aucun fichier. La réception n'est pas une preuve que BF-07 est validé ; l'encadrant doit confirmer le circuit permis, et tout partage ou traitement IA demande une autorisation spécifique.
 
 CISA KEV reste un enrichissement des CVE présentes dans les documents. InternetDB est désactivé et n'est pas compté comme une famille indépendante. Aucun renseignement n'est fabriqué pour atteindre un quota ou remplir une famille.
 
